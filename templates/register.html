@@ -1,0 +1,109 @@
+{% extends 'base.html' %}
+{% block title %}Register — AAMS{% endblock %}
+
+{% block auth_content %}
+<div class="auth-bg">
+  <div class="auth-particles"></div>
+  <div class="auth-card-wrapper">
+
+    <div class="auth-emblem">
+      <i class="bi bi-shield-fill-plus"></i>
+    </div>
+
+    <div class="auth-card">
+      <div class="auth-card-header">
+        <h1 class="auth-title">OPERATOR REGISTRATION</h1>
+        <p class="auth-subtitle">Request System Access</p>
+        <div class="auth-divider"></div>
+      </div>
+
+      <form method="post" action="{% url 'register' %}" id="registerForm" novalidate>
+        {% csrf_token %}
+
+        <div class="mb-3">
+          <label for="name" class="form-label field-label">
+            <i class="bi bi-person-fill me-2"></i>Full Name
+          </label>
+          <input type="text" class="form-control military-input" id="name"
+                 name="name" placeholder="Cpl. John Doe"
+                 value="{{ request.POST.name|default:'' }}" required />
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label field-label">
+            <i class="bi bi-envelope-fill me-2"></i>Email Address
+          </label>
+          <input type="email" class="form-control military-input" id="email"
+                 name="email" placeholder="operator@army.mil"
+                 value="{{ request.POST.email|default:'' }}" required />
+        </div>
+
+        <div class="mb-3">
+          <label for="password" class="form-label field-label">
+            <i class="bi bi-lock-fill me-2"></i>Password
+          </label>
+          <input type="password" class="form-control military-input" id="password"
+                 name="password" placeholder="Min. 6 characters" required />
+          <div class="password-strength mt-1">
+            <div class="strength-bar" id="strengthBar"></div>
+          </div>
+          <small class="text-muted" id="strengthLabel"></small>
+        </div>
+
+        <div class="mb-4">
+          <label for="confirm_password" class="form-label field-label">
+            <i class="bi bi-lock-fill me-2"></i>Confirm Password
+          </label>
+          <input type="password" class="form-control military-input" id="confirm_password"
+                 name="confirm_password" placeholder="Repeat password" required />
+        </div>
+
+        <button type="submit" class="btn btn-military w-100" id="registerBtn">
+          <i class="bi bi-person-check-fill me-2"></i>REGISTER OPERATOR
+        </button>
+      </form>
+
+      <div class="auth-footer">
+        <span class="auth-link-text">Already registered?</span>
+        <a href="{% url 'login' %}" class="auth-link">Login here</a>
+      </div>
+    </div>
+
+    <div class="auth-info-bar">
+      <span><i class="bi bi-shield-lock me-1"></i> ENCRYPTED CONNECTION</span>
+      <span><i class="bi bi-clock me-1"></i> <span id="authClock"></span></span>
+      <span><i class="bi bi-geo-alt me-1"></i> SECURED ZONE</span>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+  // Password strength
+  document.getElementById('password').addEventListener('input', function () {
+    const bar = document.getElementById('strengthBar');
+    const lbl = document.getElementById('strengthLabel');
+    const val = this.value;
+    let score = 0;
+    if (val.length >= 6) score++;
+    if (val.length >= 10) score++;
+    if (/[A-Z]/.test(val)) score++;
+    if (/[0-9]/.test(val)) score++;
+    if (/[^A-Za-z0-9]/.test(val)) score++;
+    const levels = ['', 'Very Weak', 'Weak', 'Moderate', 'Strong', 'Very Strong'];
+    const colors = ['', '#f78166', '#f0a500', '#d29922', '#3fb950', '#388bfd'];
+    bar.style.width = (score * 20) + '%';
+    bar.style.background = colors[score] || '#30363d';
+    lbl.textContent = levels[score] || '';
+    lbl.style.color = colors[score] || '#8b949e';
+  });
+
+  // Clock
+  function tick() {
+    const el = document.getElementById('authClock');
+    if (el) el.textContent = new Date().toUTCString().slice(17, 25) + ' UTC';
+  }
+  tick(); setInterval(tick, 1000);
+</script>
+{% endblock %}

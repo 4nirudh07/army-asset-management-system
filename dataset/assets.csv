@@ -1,0 +1,1201 @@
+asset_id,name,type,status,base_location,maintenance_priority,latitude,longitude,fuel_level,last_updated
+WPN-0001,AK-203 Rifle #95,Weapon,Active,Southern Command HQ,Low,28.175309,87.785935,89.76,2025-02-14 18:27:00
+VEH-0001,BTR-80 APC #28,Vehicle,Active,Northern Command HQ,High,15.272104,87.021706,56.77,2025-04-23 14:37:00
+VEH-0002,T-90 Battle Tank #98,Vehicle,Maintenance,Training Command,Medium,17.168912,74.636442,77.53,2025-02-22 02:24:00
+VEH-0003,LRSAM Launcher #78,Vehicle,Active,Northern Command HQ,High,21.526197,72.057546,92.62,2025-02-10 17:18:00
+EQP-0001,Surveillance Drone #47,Equipment,Active,Western Command HQ,Low,26.37032,90.532448,98.6,2026-03-14 07:55:00
+VEH-0004,Smerch MLRS #59,Vehicle,Active,South Western Command,Low,19.384343,74.47095,30.36,2025-12-16 20:04:00
+WPN-0002,Dragunov SVD Sniper #69,Weapon,Maintenance,Central Command HQ,Medium,19.606931,96.701415,65.8,2025-10-13 07:43:00
+VEH-0005,BMP-2 Infantry Vehicle #30,Vehicle,Maintenance,South Western Command,Medium,16.925781,74.513011,94.58,2026-03-25 22:20:00
+VEH-0006,Nishant UAV Carrier #51,Vehicle,Inactive,Forward Base Alpha,Low,16.857124,75.528884,58.33,2025-05-15 23:37:00
+WPN-0003,L70 AA Gun #52,Weapon,Active,Central Command HQ,High,22.34438,90.039791,86.8,2025-03-20 20:10:00
+EQP-0002,Water Purifier #77,Equipment,Active,Training Command,High,34.406913,83.579759,97.25,2026-03-17 00:43:00
+EQP-0003,CBRN Detection Kit #69,Equipment,Maintenance,South Western Command,Low,17.544003,73.007496,5.31,2026-01-05 23:16:00
+EQP-0004,Encrypted Laptop #23,Equipment,Active,Western Command HQ,High,17.662675,86.710061,62.85,2025-03-20 11:48:00
+VEH-0007,T-90 Battle Tank #77,Vehicle,Active,Northern Command HQ,Low,32.798367,93.543574,84.01,2025-06-07 07:03:00
+VEH-0008,BTR-80 APC #11,Vehicle,Maintenance,Western Command HQ,High,28.880026,72.159157,50.15,2025-10-09 05:16:00
+WPN-0004,L70 AA Gun #55,Weapon,Inactive,Sector 4 Outpost,High,27.056823,88.819046,42.9,2025-12-10 20:23:00
+WPN-0005,RPG-7 Launcher #58,Weapon,Active,Southern Command HQ,Low,18.614053,85.266798,26.86,2025-04-23 00:04:00
+EQP-0005,Satellite Comm Unit #30,Equipment,Active,Northern Command HQ,Medium,12.200576,75.283132,68.55,2025-04-20 17:08:00
+EQP-0006,Bridging Equipment #74,Equipment,Active,Southern Command HQ,Medium,29.879928,73.926683,14.21,2025-08-09 11:27:00
+WPN-0006,Spike ATGM #94,Weapon,Active,Western Command HQ,Low,20.162911,78.170124,86.86,2025-05-08 06:12:00
+WPN-0007,Dragunov SVD Sniper #55,Weapon,Active,Forward Base Alpha,Low,31.487663,70.648469,81.76,2026-03-15 17:06:00
+VEH-0009,T-90 Battle Tank #12,Vehicle,Inactive,Southern Command HQ,Low,20.253937,82.218715,87.14,2025-01-31 05:24:00
+VEH-0010,ATGM Launcher Truck #34,Vehicle,Inactive,Forward Base Alpha,Medium,20.65218,95.783553,99.57,2025-10-12 21:45:00
+WPN-0008,Carl Gustav RR #38,Weapon,Active,Northern Command HQ,High,28.157692,70.237291,34.79,2025-01-26 18:30:00
+WPN-0009,Spike ATGM #68,Weapon,Active,Sector 4 Outpost,Low,30.932221,70.452858,11.46,2026-03-18 07:25:00
+VEH-0011,Kestrel IFV #75,Vehicle,Active,Western Command HQ,Medium,26.276956,84.608967,35.06,2025-05-14 06:42:00
+EQP-0007,JTAC Laser Designator #34,Equipment,Active,Eastern Command HQ,Medium,18.088253,89.928138,11.89,2025-08-23 19:36:00
+EQP-0008,Field Radio Set #69,Equipment,Active,Eastern Command HQ,Low,32.898225,93.604629,88.53,2025-07-09 09:10:00
+WPN-0010,RPG-7 Launcher #91,Weapon,Active,Sector 4 Outpost,Low,26.528717,84.306165,93.52,2025-02-23 04:16:00
+VEH-0012,BRDM-2 Scout Car #96,Vehicle,Active,Eastern Command HQ,Medium,25.015916,88.951947,24.34,2025-11-21 08:32:00
+WPN-0011,Pechora SAM System #07,Weapon,Active,Training Command,Medium,11.558082,78.006361,17.43,2025-05-15 05:47:00
+WPN-0012,Mortar 81mm #55,Weapon,Active,Western Command HQ,Low,33.181223,88.194059,19.16,2025-01-19 11:37:00
+WPN-0013,ATAG Howitzer #17,Weapon,Active,South Western Command,Low,32.074191,74.487181,28.71,2025-02-22 11:49:00
+WPN-0014,Spike ATGM #53,Weapon,Inactive,Central Command HQ,Low,31.250537,96.321872,82.02,2025-07-31 00:11:00
+EQP-0009,Mine Detector #53,Equipment,Maintenance,Southern Command HQ,Medium,14.320748,88.486428,41.34,2025-01-20 15:14:00
+VEH-0013,KA-226T Helicopter #45,Vehicle,Active,Southern Command HQ,Low,11.067946,74.004199,36.18,2026-03-19 02:49:00
+VEH-0014,ATGM Launcher Truck #87,Vehicle,Inactive,Sector 4 Outpost,Medium,33.041691,71.78724,97.19,2025-04-02 18:16:00
+VEH-0015,AAD Missile Vehicle #45,Vehicle,Maintenance,South Western Command,Medium,25.049012,83.075557,41.59,2025-10-23 06:16:00
+VEH-0016,AAD Missile Vehicle #01,Vehicle,Active,Sector 4 Outpost,High,27.76632,89.645577,68.71,2025-07-06 13:04:00
+EQP-0010,Bridging Equipment #43,Equipment,Active,Western Command HQ,High,32.101124,82.952991,68.35,2025-06-17 12:44:00
+VEH-0017,Mi-17 Helicopter #25,Vehicle,Active,Training Command,High,28.455229,73.459779,59.06,2025-07-27 17:53:00
+VEH-0018,Pinaka MLRS #27,Vehicle,Active,South Western Command,Medium,21.102864,87.755376,53.56,2026-02-11 23:10:00
+WPN-0015,MRSAM Battery #66,Weapon,Maintenance,South Western Command,Low,30.142163,89.907437,68.92,2025-04-26 06:09:00
+VEH-0019,Kestrel IFV #61,Vehicle,Active,Western Command HQ,Medium,20.446584,86.448313,23.47,2025-12-23 12:31:00
+VEH-0020,Mi-17 Helicopter #84,Vehicle,Maintenance,Western Command HQ,Medium,15.752187,91.417131,71.11,2025-08-26 01:35:00
+VEH-0021,BRDM-2 Scout Car #59,Vehicle,Active,Forward Base Alpha,High,23.247165,84.429371,35.14,2026-01-22 14:39:00
+EQP-0011,Bridging Equipment #65,Equipment,Active,Sector 4 Outpost,Medium,32.032994,89.69418,50.09,2025-05-13 07:53:00
+WPN-0016,BRAHMOS Launcher #67,Weapon,Active,Southern Command HQ,Medium,21.056942,88.836029,27.28,2025-06-21 10:57:00
+WPN-0017,Dragunov SVD Sniper #20,Weapon,Active,Central Command HQ,High,15.634869,80.323735,36.43,2025-08-27 13:03:00
+VEH-0022,AAD Missile Vehicle #50,Vehicle,Inactive,Northern Command HQ,High,19.629145,68.668038,38.42,2026-01-21 12:54:00
+EQP-0012,Tactical Tent System #54,Equipment,Active,Sector 4 Outpost,High,32.047472,82.41454,30.93,2025-09-06 00:24:00
+VEH-0023,ATGM Launcher Truck #93,Vehicle,Active,Forward Base Alpha,Low,34.037327,83.722523,91.16,2025-10-31 18:42:00
+VEH-0024,AAD Missile Vehicle #18,Vehicle,Maintenance,Central Command HQ,Low,16.743752,77.829551,48.2,2025-06-22 12:17:00
+EQP-0013,Tactical Tent System #54,Equipment,Active,Western Command HQ,Medium,10.965199,83.873443,99.99,2025-06-29 07:41:00
+VEH-0025,BMP-2 Infantry Vehicle #97,Vehicle,Active,Southern Command HQ,Low,30.641492,86.208066,27.66,2025-08-31 21:07:00
+WPN-0018,Carl Gustav RR #60,Weapon,Maintenance,South Western Command,Low,25.041425,95.96644,73.24,2026-02-03 05:19:00
+VEH-0026,T-90 Battle Tank #40,Vehicle,Active,Training Command,Medium,33.095294,74.152399,61.25,2026-03-02 20:15:00
+VEH-0027,Pinaka MLRS #88,Vehicle,Active,Western Command HQ,High,29.283248,78.395307,45.7,2025-07-09 02:32:00
+WPN-0019,AK-203 Rifle #54,Weapon,Maintenance,Western Command HQ,Medium,33.558902,86.614176,83.73,2025-12-29 04:27:00
+VEH-0028,Smerch MLRS #79,Vehicle,Maintenance,Sector 4 Outpost,Medium,21.656971,92.033436,61.29,2025-06-15 07:53:00
+EQP-0014,EOD Robot #58,Equipment,Active,Forward Base Alpha,High,25.147961,79.301195,7.73,2026-03-12 10:11:00
+WPN-0020,Bofors FH-77 Gun #34,Weapon,Active,Eastern Command HQ,High,10.743627,95.519783,13.13,2026-01-04 13:31:00
+WPN-0021,Carl Gustav RR #89,Weapon,Active,Forward Base Alpha,Medium,29.530389,71.15202,26.05,2025-12-21 07:19:00
+WPN-0022,Bofors FH-77 Gun #61,Weapon,Active,South Western Command,Medium,34.419155,84.186071,38.42,2025-08-21 08:19:00
+VEH-0029,BRDM-2 Scout Car #93,Vehicle,Active,Western Command HQ,High,23.360735,90.222404,22.59,2025-04-21 23:30:00
+VEH-0030,Pinaka MLRS #13,Vehicle,Maintenance,Eastern Command HQ,Low,19.161146,77.114626,72.26,2025-03-06 08:02:00
+EQP-0015,Power Generator 25kVA #38,Equipment,Maintenance,Central Command HQ,High,31.343069,82.490043,87.91,2025-10-21 09:30:00
+WPN-0023,Bofors FH-77 Gun #24,Weapon,Inactive,Eastern Command HQ,Medium,13.238091,70.362288,51.72,2025-10-23 20:43:00
+VEH-0031,Mi-17 Helicopter #73,Vehicle,Inactive,Western Command HQ,Low,13.342837,90.286638,62.6,2026-02-09 19:14:00
+EQP-0016,Water Purifier #58,Equipment,Inactive,Eastern Command HQ,High,34.26075,77.203337,64.0,2025-11-09 23:06:00
+EQP-0017,JTAC Laser Designator #81,Equipment,Active,Western Command HQ,Low,16.256764,84.231779,19.87,2025-07-29 14:44:00
+WPN-0024,MRSAM Battery #05,Weapon,Active,Eastern Command HQ,High,31.130562,70.528623,27.18,2025-05-16 20:37:00
+WPN-0025,Pechora SAM System #26,Weapon,Active,Sector 4 Outpost,Low,26.043233,94.389726,83.53,2025-02-06 01:10:00
+EQP-0018,Surveillance Drone #96,Equipment,Maintenance,Eastern Command HQ,Medium,13.484488,88.127323,71.47,2025-05-20 16:34:00
+WPN-0026,INSAS Rifle #77,Weapon,Active,Training Command,High,18.235718,75.635485,13.68,2025-12-12 18:37:00
+EQP-0019,Encrypted Laptop #87,Equipment,Maintenance,Northern Command HQ,Low,21.79202,87.06802,92.03,2025-04-03 18:27:00
+WPN-0027,AAD Interceptor #12,Weapon,Active,Training Command,Medium,18.205398,71.481097,20.28,2025-07-30 22:31:00
+VEH-0032,ATGM Launcher Truck #98,Vehicle,Active,Forward Base Alpha,Low,18.048412,77.713303,97.17,2025-07-26 16:52:00
+EQP-0020,CBRN Detection Kit #70,Equipment,Active,Northern Command HQ,Low,22.942545,86.245065,52.36,2025-08-15 01:13:00
+VEH-0033,Mi-17 Helicopter #37,Vehicle,Active,Forward Base Alpha,Low,11.192867,86.455635,80.93,2025-12-30 05:19:00
+WPN-0028,RPG-7 Launcher #53,Weapon,Active,Western Command HQ,Medium,33.229458,86.959726,19.63,2026-01-02 09:32:00
+EQP-0021,Water Purifier #62,Equipment,Inactive,Southern Command HQ,Medium,23.730362,79.432201,92.58,2025-09-18 23:56:00
+VEH-0034,BTR-80 APC #36,Vehicle,Maintenance,Training Command,Medium,32.921961,82.970524,82.95,2025-05-25 23:19:00
+EQP-0022,Surveillance Drone #85,Equipment,Active,Central Command HQ,Medium,23.425934,78.336032,57.43,2025-10-06 12:29:00
+EQP-0023,Tactical Tent System #25,Equipment,Inactive,Southern Command HQ,High,19.6913,92.89637,44.02,2025-06-12 23:30:00
+EQP-0024,Encrypted Laptop #49,Equipment,Active,Central Command HQ,Medium,33.655787,72.098019,96.71,2025-06-19 03:55:00
+EQP-0025,Field Radio Set #68,Equipment,Inactive,Northern Command HQ,High,13.95973,93.32159,97.15,2025-02-08 15:50:00
+EQP-0026,Mine Detector #80,Equipment,Maintenance,Western Command HQ,Medium,30.956192,92.991252,41.1,2025-06-12 20:45:00
+EQP-0027,Field Hospital Unit #70,Equipment,Active,Western Command HQ,Low,25.647864,94.746479,99.76,2026-01-18 02:27:00
+EQP-0028,Encrypted Laptop #82,Equipment,Maintenance,Western Command HQ,Medium,14.492755,77.034783,7.75,2025-06-16 01:18:00
+VEH-0035,AAD Missile Vehicle #19,Vehicle,Active,Training Command,High,26.863209,73.631621,21.63,2025-11-09 12:39:00
+WPN-0029,AAD Interceptor #75,Weapon,Active,Forward Base Alpha,High,16.595456,75.776811,5.89,2026-02-16 14:57:00
+VEH-0036,HAL Dhruv Chopper #10,Vehicle,Active,South Western Command,High,17.679702,95.917829,70.58,2025-08-22 09:12:00
+EQP-0029,Tactical Tent System #62,Equipment,Active,Training Command,High,19.11502,76.932363,71.43,2025-01-12 21:25:00
+VEH-0037,BMP-2 Infantry Vehicle #78,Vehicle,Maintenance,Eastern Command HQ,Low,25.06956,78.541147,65.48,2025-11-14 08:43:00
+EQP-0030,Encrypted Laptop #85,Equipment,Maintenance,Central Command HQ,High,12.831934,86.382556,8.75,2026-02-08 14:02:00
+WPN-0030,Mortar 81mm #17,Weapon,Active,Eastern Command HQ,Medium,28.439541,73.505742,17.56,2025-10-04 11:33:00
+WPN-0031,MRSAM Battery #22,Weapon,Active,Forward Base Alpha,Medium,28.417424,78.153385,15.94,2025-02-08 04:48:00
+EQP-0031,Tactical Tent System #87,Equipment,Maintenance,Training Command,High,19.278601,91.034436,6.32,2025-10-02 03:29:00
+VEH-0038,Smerch MLRS #75,Vehicle,Active,South Western Command,Low,26.696077,81.937091,63.86,2025-10-15 10:58:00
+WPN-0032,ZU-23 AA System #09,Weapon,Active,Forward Base Alpha,High,17.752564,80.136432,18.28,2025-01-20 09:31:00
+VEH-0039,Kestrel IFV #69,Vehicle,Active,Forward Base Alpha,Medium,26.591669,89.679493,94.87,2025-08-03 18:47:00
+EQP-0032,Bridging Equipment #54,Equipment,Maintenance,Forward Base Alpha,High,20.294781,95.618363,8.11,2025-07-09 06:28:00
+WPN-0033,Carl Gustav RR #47,Weapon,Active,South Western Command,High,32.140709,86.877564,10.75,2025-05-22 06:07:00
+EQP-0033,Tactical Tent System #59,Equipment,Active,Southern Command HQ,High,25.84783,96.176159,9.8,2025-06-20 07:08:00
+EQP-0034,JTAC Laser Designator #09,Equipment,Maintenance,Sector 4 Outpost,Low,24.573194,91.67201,27.13,2026-02-01 04:50:00
+EQP-0035,Satellite Comm Unit #36,Equipment,Maintenance,Central Command HQ,Low,23.465171,91.257644,15.44,2026-03-20 00:08:00
+VEH-0040,Kestrel IFV #76,Vehicle,Active,Central Command HQ,Medium,11.757576,89.638965,54.98,2026-01-17 02:30:00
+WPN-0034,Bofors FH-77 Gun #66,Weapon,Active,Forward Base Alpha,High,15.817194,86.030545,74.09,2026-03-20 21:33:00
+VEH-0041,T-90 Battle Tank #08,Vehicle,Inactive,Training Command,Medium,26.96634,82.472662,91.42,2025-02-07 02:20:00
+WPN-0035,INSAS Rifle #17,Weapon,Active,Sector 4 Outpost,High,18.304451,96.846891,55.4,2025-08-21 16:38:00
+WPN-0036,BRAHMOS Launcher #90,Weapon,Active,Sector 4 Outpost,High,31.271816,80.756993,89.37,2025-07-31 10:52:00
+WPN-0037,ATAG Howitzer #94,Weapon,Active,Training Command,Medium,26.462589,79.167579,19.5,2025-08-31 02:05:00
+EQP-0036,Field Radio Set #56,Equipment,Active,South Western Command,Low,23.852898,85.214255,58.35,2025-06-18 21:07:00
+WPN-0038,Spike ATGM #86,Weapon,Inactive,Training Command,High,11.734706,76.697438,34.68,2025-02-23 18:32:00
+VEH-0042,Nishant UAV Carrier #29,Vehicle,Maintenance,South Western Command,High,19.321465,90.234261,59.54,2026-02-18 13:54:00
+WPN-0039,BRAHMOS Launcher #80,Weapon,Active,Sector 4 Outpost,Low,25.115878,87.24819,70.88,2025-01-15 05:17:00
+EQP-0037,EOD Robot #44,Equipment,Active,Central Command HQ,Low,24.091706,79.922354,18.48,2025-11-21 00:05:00
+EQP-0038,JTAC Laser Designator #49,Equipment,Active,South Western Command,Low,19.381274,89.065485,78.8,2025-10-18 19:05:00
+EQP-0039,Night Vision Goggles #21,Equipment,Maintenance,Northern Command HQ,High,12.457957,81.12872,45.28,2025-11-07 14:26:00
+VEH-0043,BRDM-2 Scout Car #45,Vehicle,Active,Eastern Command HQ,High,26.78367,82.369033,68.38,2025-01-24 07:25:00
+EQP-0040,Satellite Comm Unit #01,Equipment,Active,Southern Command HQ,Low,28.839861,76.749243,16.4,2025-09-12 23:27:00
+VEH-0044,ATGM Launcher Truck #69,Vehicle,Maintenance,Sector 4 Outpost,High,30.500501,91.476705,11.85,2026-03-18 23:02:00
+WPN-0040,AAD Interceptor #10,Weapon,Maintenance,Training Command,High,20.206149,86.744038,32.5,2025-07-27 00:20:00
+VEH-0045,KA-226T Helicopter #89,Vehicle,Inactive,Western Command HQ,Medium,30.767625,75.43452,60.94,2025-09-26 02:25:00
+EQP-0041,GPS Tracker Module #44,Equipment,Active,Central Command HQ,Low,22.751599,71.749759,53.45,2026-02-02 11:22:00
+EQP-0042,Tactical Tent System #83,Equipment,Maintenance,Southern Command HQ,Low,14.014661,74.122246,62.23,2026-01-25 20:04:00
+VEH-0046,Nishant UAV Carrier #60,Vehicle,Maintenance,Forward Base Alpha,High,32.679702,84.588016,65.35,2025-11-16 10:55:00
+EQP-0043,Mine Detector #20,Equipment,Active,Forward Base Alpha,Medium,25.653243,91.195396,61.18,2025-06-30 16:04:00
+VEH-0047,KA-226T Helicopter #05,Vehicle,Active,Eastern Command HQ,Low,25.971995,96.355003,13.58,2025-11-01 16:24:00
+WPN-0041,RPG-7 Launcher #95,Weapon,Inactive,Forward Base Alpha,High,26.144099,77.663513,50.18,2025-03-19 01:28:00
+VEH-0048,Light Strike Vehicle #92,Vehicle,Active,Central Command HQ,Low,16.445849,80.976111,46.75,2025-09-25 19:10:00
+VEH-0049,Pinaka MLRS #50,Vehicle,Active,South Western Command,High,24.849261,90.992968,66.49,2025-02-03 10:06:00
+WPN-0042,ATAG Howitzer #37,Weapon,Active,Central Command HQ,Medium,12.456048,87.412945,92.09,2025-06-08 20:44:00
+WPN-0043,Dragunov SVD Sniper #77,Weapon,Maintenance,Western Command HQ,Medium,23.91413,86.839558,36.21,2025-03-07 21:44:00
+EQP-0044,GPS Tracker Module #88,Equipment,Inactive,Western Command HQ,High,26.590945,82.991922,6.73,2025-06-08 05:13:00
+VEH-0050,Nishant UAV Carrier #25,Vehicle,Active,Central Command HQ,Low,12.351962,92.566209,14.61,2026-01-30 17:53:00
+EQP-0045,Power Generator 25kVA #05,Equipment,Maintenance,Central Command HQ,High,19.541277,73.124046,83.98,2026-01-30 19:51:00
+EQP-0046,GPS Tracker Module #57,Equipment,Active,South Western Command,High,27.770056,96.133275,63.01,2026-01-21 23:50:00
+WPN-0044,RPG-7 Launcher #31,Weapon,Active,Forward Base Alpha,Low,19.328183,95.49321,98.52,2025-08-25 09:49:00
+VEH-0051,AAD Missile Vehicle #21,Vehicle,Maintenance,Central Command HQ,Medium,11.752315,82.196834,40.27,2025-02-22 22:54:00
+WPN-0045,INSAS Rifle #37,Weapon,Active,Central Command HQ,Medium,21.283661,83.130553,83.95,2025-02-16 07:52:00
+WPN-0046,Bofors FH-77 Gun #04,Weapon,Active,Training Command,High,19.475076,79.505734,12.75,2025-04-25 00:20:00
+EQP-0047,Tactical Tent System #92,Equipment,Active,Central Command HQ,Low,11.419277,94.645791,49.88,2026-03-02 04:48:00
+EQP-0048,Field Hospital Unit #79,Equipment,Active,Western Command HQ,Low,16.642174,92.296448,57.14,2026-01-08 19:33:00
+WPN-0047,BRAHMOS Launcher #37,Weapon,Active,Western Command HQ,Low,16.222548,86.710124,64.17,2025-02-02 03:53:00
+EQP-0049,Surveillance Drone #69,Equipment,Active,Sector 4 Outpost,High,16.306515,72.59194,45.78,2025-11-11 11:15:00
+WPN-0048,Dragunov SVD Sniper #86,Weapon,Maintenance,Sector 4 Outpost,Medium,12.124304,83.492694,53.2,2025-09-17 17:01:00
+VEH-0052,Nishant UAV Carrier #06,Vehicle,Active,South Western Command,Medium,28.435598,78.677175,11.42,2025-05-04 23:42:00
+WPN-0049,BRAHMOS Launcher #75,Weapon,Maintenance,South Western Command,Low,11.564057,84.061392,82.28,2025-03-31 21:29:00
+EQP-0050,Field Hospital Unit #81,Equipment,Active,Central Command HQ,Low,27.685081,95.392747,8.51,2025-04-14 01:50:00
+VEH-0053,BMP-2 Infantry Vehicle #41,Vehicle,Inactive,Sector 4 Outpost,Medium,34.238945,83.976375,29.06,2026-01-21 20:12:00
+VEH-0054,BMP-2 Infantry Vehicle #84,Vehicle,Active,Western Command HQ,Medium,20.986833,79.900621,46.77,2025-07-17 10:11:00
+WPN-0050,AAD Interceptor #48,Weapon,Inactive,Sector 4 Outpost,Medium,29.727554,89.221818,12.5,2025-11-05 05:34:00
+VEH-0055,BRDM-2 Scout Car #11,Vehicle,Active,Eastern Command HQ,Medium,21.201978,88.953393,20.83,2025-08-16 11:28:00
+VEH-0056,LRSAM Launcher #79,Vehicle,Inactive,Eastern Command HQ,High,34.020655,95.515275,12.13,2025-11-23 12:23:00
+WPN-0051,Mortar 81mm #87,Weapon,Active,Northern Command HQ,Low,30.868063,87.825533,46.63,2025-03-06 02:15:00
+EQP-0051,Mine Detector #47,Equipment,Active,Northern Command HQ,High,14.182516,81.322793,40.24,2025-08-16 02:36:00
+VEH-0057,LRSAM Launcher #51,Vehicle,Active,Eastern Command HQ,Low,33.552481,69.23853,22.67,2025-09-23 12:58:00
+WPN-0052,MRSAM Battery #34,Weapon,Maintenance,Southern Command HQ,High,17.353845,94.619649,51.66,2025-03-04 04:54:00
+VEH-0058,HAL Dhruv Chopper #92,Vehicle,Active,Western Command HQ,High,33.72147,96.617378,68.44,2025-12-30 02:35:00
+WPN-0053,Pechora SAM System #39,Weapon,Maintenance,Central Command HQ,Medium,22.710138,71.95883,24.09,2025-03-13 07:50:00
+WPN-0054,Bofors FH-77 Gun #71,Weapon,Active,Forward Base Alpha,High,13.61451,93.701024,11.25,2025-07-23 22:46:00
+WPN-0055,ATAG Howitzer #99,Weapon,Active,Western Command HQ,Low,33.837114,86.80665,47.75,2025-12-15 16:22:00
+VEH-0059,HAL Dhruv Chopper #99,Vehicle,Inactive,Training Command,High,32.357095,70.079266,16.8,2025-03-20 09:10:00
+VEH-0060,Kestrel IFV #45,Vehicle,Inactive,Sector 4 Outpost,Medium,30.802409,75.642251,65.33,2025-10-10 08:08:00
+WPN-0056,L70 AA Gun #69,Weapon,Active,Central Command HQ,High,33.098568,72.894537,67.58,2026-01-04 19:21:00
+EQP-0052,Surveillance Drone #06,Equipment,Maintenance,Northern Command HQ,Low,11.591083,86.781431,59.79,2025-11-30 06:49:00
+WPN-0057,L70 AA Gun #82,Weapon,Active,Sector 4 Outpost,Medium,25.905775,77.109682,28.26,2026-02-18 21:25:00
+VEH-0061,BTR-80 APC #89,Vehicle,Active,Forward Base Alpha,Medium,22.122027,74.314656,62.63,2025-06-10 22:20:00
+EQP-0053,Tactical Tent System #45,Equipment,Inactive,Central Command HQ,Medium,22.859523,71.526242,27.97,2025-03-04 08:28:00
+VEH-0062,BRDM-2 Scout Car #07,Vehicle,Active,Training Command,High,20.535234,95.936547,90.72,2026-02-21 10:59:00
+WPN-0058,Bofors FH-77 Gun #25,Weapon,Maintenance,Forward Base Alpha,High,21.703563,93.553656,52.25,2025-02-16 12:32:00
+WPN-0059,Carl Gustav RR #28,Weapon,Active,Northern Command HQ,Low,17.252552,85.529285,85.07,2025-12-11 15:18:00
+WPN-0060,Spike ATGM #14,Weapon,Active,Eastern Command HQ,High,19.278663,79.992741,9.3,2025-01-27 18:35:00
+VEH-0063,Pinaka MLRS #10,Vehicle,Active,Forward Base Alpha,High,17.213296,96.689085,69.64,2025-03-02 04:06:00
+VEH-0064,Light Strike Vehicle #72,Vehicle,Inactive,Central Command HQ,Low,24.959111,79.939532,8.82,2025-01-20 04:45:00
+VEH-0065,Nishant UAV Carrier #67,Vehicle,Active,Sector 4 Outpost,Low,18.37118,85.972441,20.44,2025-11-12 23:53:00
+VEH-0066,Light Strike Vehicle #65,Vehicle,Maintenance,Sector 4 Outpost,Medium,27.509755,77.044031,82.5,2025-07-08 10:43:00
+VEH-0067,AAD Missile Vehicle #75,Vehicle,Active,Northern Command HQ,High,21.890165,96.061515,79.38,2026-02-02 18:36:00
+VEH-0068,BMP-2 Infantry Vehicle #75,Vehicle,Active,Sector 4 Outpost,High,27.808388,90.576275,41.12,2026-02-25 21:15:00
+VEH-0069,BRDM-2 Scout Car #25,Vehicle,Active,South Western Command,Medium,14.13435,88.179257,43.99,2026-02-01 19:58:00
+WPN-0061,Spike ATGM #95,Weapon,Maintenance,Central Command HQ,High,15.476201,77.763912,67.91,2025-09-27 12:20:00
+EQP-0054,Field Hospital Unit #69,Equipment,Active,South Western Command,High,29.027755,89.04635,66.11,2025-12-21 08:39:00
+WPN-0062,Carl Gustav RR #36,Weapon,Active,Southern Command HQ,Medium,29.008182,88.589677,70.57,2025-09-08 10:30:00
+VEH-0070,Smerch MLRS #37,Vehicle,Active,Sector 4 Outpost,Medium,31.998251,79.744175,37.79,2026-01-31 04:18:00
+VEH-0071,BTR-80 APC #45,Vehicle,Inactive,Eastern Command HQ,High,21.997902,74.258938,56.16,2025-10-15 22:17:00
+VEH-0072,Kestrel IFV #32,Vehicle,Active,Sector 4 Outpost,Low,25.81067,69.995997,44.26,2026-01-03 15:06:00
+WPN-0063,Dragunov SVD Sniper #01,Weapon,Inactive,Central Command HQ,Medium,26.169427,93.598453,50.19,2025-11-30 06:48:00
+EQP-0055,Mine Detector #37,Equipment,Active,Western Command HQ,High,24.2792,83.75184,73.7,2025-01-20 05:26:00
+EQP-0056,Night Vision Goggles #05,Equipment,Inactive,Training Command,Medium,14.971479,89.846591,87.87,2025-05-29 01:00:00
+VEH-0073,BRDM-2 Scout Car #43,Vehicle,Active,Sector 4 Outpost,High,22.353898,95.248974,85.85,2025-08-28 08:12:00
+EQP-0057,Mine Detector #21,Equipment,Maintenance,Eastern Command HQ,High,14.968778,89.49361,80.12,2025-10-18 21:48:00
+VEH-0074,ATGM Launcher Truck #55,Vehicle,Active,Western Command HQ,Medium,26.56214,73.766264,18.36,2025-06-15 07:00:00
+VEH-0075,Kestrel IFV #58,Vehicle,Maintenance,South Western Command,Medium,24.479058,84.827004,29.85,2025-07-04 22:15:00
+VEH-0076,BRDM-2 Scout Car #60,Vehicle,Active,Training Command,High,22.560491,94.010874,71.84,2025-06-09 22:07:00
+WPN-0064,MRSAM Battery #48,Weapon,Active,Southern Command HQ,Low,21.976366,81.466892,98.94,2025-07-11 13:44:00
+WPN-0065,AAD Interceptor #97,Weapon,Active,Southern Command HQ,Low,26.828206,85.480712,79.8,2025-09-27 14:33:00
+EQP-0058,Field Radio Set #73,Equipment,Active,Sector 4 Outpost,High,15.351763,83.794815,20.63,2026-03-14 16:28:00
+VEH-0077,Arjun MBT Mk-II #92,Vehicle,Active,Western Command HQ,High,21.191585,70.08562,17.53,2025-08-01 14:36:00
+VEH-0078,KA-226T Helicopter #87,Vehicle,Maintenance,Northern Command HQ,Medium,16.606973,68.585941,25.7,2025-02-07 01:27:00
+VEH-0079,BTR-80 APC #70,Vehicle,Inactive,Western Command HQ,Medium,11.261637,80.152708,78.05,2026-01-28 20:46:00
+WPN-0066,ATAG Howitzer #48,Weapon,Inactive,Training Command,Medium,31.370887,94.342868,40.69,2025-12-16 21:55:00
+WPN-0067,ZU-23 AA System #45,Weapon,Active,Sector 4 Outpost,Medium,23.192221,89.243957,26.16,2025-01-02 00:19:00
+WPN-0068,Mortar 81mm #70,Weapon,Active,Training Command,Low,16.440289,78.365552,31.19,2026-03-25 23:48:00
+VEH-0080,AAD Missile Vehicle #79,Vehicle,Maintenance,Northern Command HQ,Low,15.445959,71.375556,8.19,2025-11-03 21:45:00
+EQP-0059,JTAC Laser Designator #95,Equipment,Active,Forward Base Alpha,Low,23.454235,89.999993,78.73,2025-03-13 16:18:00
+VEH-0081,Light Strike Vehicle #74,Vehicle,Active,South Western Command,Low,17.742346,72.582922,67.72,2025-04-24 13:19:00
+VEH-0082,HAL Dhruv Chopper #81,Vehicle,Maintenance,Sector 4 Outpost,Medium,11.625218,78.315823,66.12,2025-07-15 16:20:00
+WPN-0069,ATAG Howitzer #20,Weapon,Active,Central Command HQ,High,21.864452,92.706217,33.57,2025-12-29 04:51:00
+WPN-0070,AK-203 Rifle #72,Weapon,Active,Training Command,High,23.219804,79.569943,29.22,2025-06-19 20:05:00
+EQP-0060,Tactical Tent System #48,Equipment,Active,Southern Command HQ,Low,16.943078,87.69965,62.28,2026-03-24 02:12:00
+EQP-0061,Surveillance Drone #93,Equipment,Maintenance,Southern Command HQ,Medium,15.513338,94.350436,33.8,2025-01-08 06:59:00
+VEH-0083,BRDM-2 Scout Car #96,Vehicle,Inactive,Forward Base Alpha,Low,27.195031,88.557405,42.68,2025-05-03 17:20:00
+EQP-0062,Water Purifier #60,Equipment,Active,South Western Command,Medium,16.777479,83.115271,52.24,2025-02-20 23:30:00
+EQP-0063,Mine Detector #27,Equipment,Active,Training Command,Low,24.000593,74.806312,18.86,2025-05-14 17:59:00
+WPN-0071,Mortar 81mm #54,Weapon,Active,Southern Command HQ,Medium,16.020447,84.739001,28.34,2025-10-09 20:43:00
+VEH-0084,Nishant UAV Carrier #93,Vehicle,Active,Forward Base Alpha,Medium,14.537608,91.156802,21.08,2026-01-04 17:31:00
+VEH-0085,BMP-2 Infantry Vehicle #68,Vehicle,Active,Western Command HQ,High,11.664345,68.681939,18.06,2025-11-19 07:04:00
+EQP-0064,Satellite Comm Unit #28,Equipment,Active,South Western Command,Low,25.328046,87.50251,63.57,2025-09-05 21:31:00
+VEH-0086,AAD Missile Vehicle #02,Vehicle,Active,Eastern Command HQ,High,33.959504,68.988564,82.25,2025-12-12 13:51:00
+EQP-0065,Night Vision Goggles #14,Equipment,Inactive,Sector 4 Outpost,Low,16.283252,86.163754,28.98,2025-07-01 08:50:00
+VEH-0087,LRSAM Launcher #52,Vehicle,Active,Southern Command HQ,High,15.920574,87.995186,85.55,2025-12-01 20:48:00
+VEH-0088,ATGM Launcher Truck #49,Vehicle,Active,Forward Base Alpha,Low,25.781954,88.531087,12.86,2026-03-09 13:41:00
+EQP-0066,Surveillance Drone #13,Equipment,Inactive,Northern Command HQ,Low,15.574009,93.241331,89.32,2025-09-01 08:02:00
+EQP-0067,CBRN Detection Kit #36,Equipment,Inactive,Northern Command HQ,Low,32.790393,77.462814,96.34,2025-10-28 04:48:00
+EQP-0068,Tactical Tent System #51,Equipment,Inactive,Eastern Command HQ,Low,24.034997,84.650834,85.7,2025-12-13 17:21:00
+VEH-0089,Mi-17 Helicopter #89,Vehicle,Maintenance,Sector 4 Outpost,High,33.88376,70.030348,46.52,2026-03-06 02:21:00
+WPN-0072,L70 AA Gun #77,Weapon,Active,South Western Command,Low,25.718951,90.831122,47.8,2025-04-27 11:35:00
+EQP-0069,Water Purifier #24,Equipment,Maintenance,Training Command,Low,29.032018,76.918315,28.41,2025-02-07 02:17:00
+VEH-0090,Mi-17 Helicopter #95,Vehicle,Active,South Western Command,Low,12.69649,95.374366,47.25,2026-01-25 08:06:00
+VEH-0091,HAL Dhruv Chopper #56,Vehicle,Active,Sector 4 Outpost,High,20.29306,69.248464,38.62,2025-02-17 19:38:00
+EQP-0070,Tactical Tent System #50,Equipment,Active,Training Command,Medium,29.200059,89.15805,58.16,2025-05-05 18:33:00
+VEH-0092,ATGM Launcher Truck #22,Vehicle,Active,Eastern Command HQ,Medium,22.334975,70.303114,46.29,2025-08-04 09:30:00
+EQP-0071,Mine Detector #33,Equipment,Inactive,Forward Base Alpha,High,25.300051,81.549057,17.87,2025-01-04 12:21:00
+EQP-0072,Water Purifier #43,Equipment,Active,Training Command,High,33.881409,72.379547,35.46,2025-12-22 06:30:00
+VEH-0093,ATGM Launcher Truck #41,Vehicle,Active,Forward Base Alpha,High,29.267385,77.787758,31.63,2026-02-07 12:23:00
+VEH-0094,Arjun MBT Mk-II #76,Vehicle,Inactive,Central Command HQ,High,28.92283,69.267109,74.09,2025-12-29 06:28:00
+EQP-0073,Tactical Tent System #89,Equipment,Active,Training Command,High,22.483277,86.550077,27.99,2025-12-04 04:45:00
+WPN-0073,ATAG Howitzer #10,Weapon,Active,Forward Base Alpha,High,20.119322,82.93846,92.44,2025-12-21 13:34:00
+VEH-0095,LRSAM Launcher #90,Vehicle,Inactive,Sector 4 Outpost,High,25.816329,70.921985,78.05,2025-12-03 21:22:00
+VEH-0096,BMP-2 Infantry Vehicle #73,Vehicle,Inactive,Training Command,Medium,33.677203,80.767983,6.0,2025-05-13 07:32:00
+EQP-0074,Power Generator 25kVA #75,Equipment,Maintenance,Southern Command HQ,Medium,19.47887,81.697301,69.56,2025-12-20 16:09:00
+VEH-0097,T-90 Battle Tank #62,Vehicle,Active,Training Command,Low,13.285664,95.309271,18.46,2025-06-09 10:29:00
+EQP-0075,Power Generator 25kVA #62,Equipment,Active,Western Command HQ,Medium,27.827855,81.394745,11.38,2025-01-23 22:07:00
+VEH-0098,Light Strike Vehicle #83,Vehicle,Active,Central Command HQ,High,16.353911,73.471917,20.21,2025-10-14 13:29:00
+VEH-0099,ATGM Launcher Truck #81,Vehicle,Active,Training Command,Medium,11.200615,86.002048,23.75,2025-10-31 13:24:00
+VEH-0100,Arjun MBT Mk-II #27,Vehicle,Active,Western Command HQ,High,12.942049,93.351411,22.76,2025-06-16 06:29:00
+VEH-0101,Nishant UAV Carrier #68,Vehicle,Inactive,South Western Command,High,19.827342,79.687504,15.85,2025-06-30 14:39:00
+VEH-0102,Pinaka MLRS #79,Vehicle,Active,Central Command HQ,Medium,13.32868,77.20333,22.39,2025-12-22 04:32:00
+VEH-0103,Mi-17 Helicopter #74,Vehicle,Active,Central Command HQ,Medium,25.752039,88.262838,66.3,2025-03-30 17:10:00
+WPN-0074,Dragunov SVD Sniper #24,Weapon,Active,Forward Base Alpha,High,11.78667,78.732616,5.91,2025-03-11 06:52:00
+VEH-0104,Nishant UAV Carrier #53,Vehicle,Maintenance,Training Command,High,30.657403,82.427936,12.85,2025-01-16 07:18:00
+VEH-0105,Kestrel IFV #69,Vehicle,Active,Forward Base Alpha,High,28.320438,90.328707,57.22,2025-02-27 18:07:00
+VEH-0106,LRSAM Launcher #70,Vehicle,Maintenance,Northern Command HQ,High,21.092798,74.728445,45.39,2026-01-12 20:48:00
+VEH-0107,BMP-2 Infantry Vehicle #58,Vehicle,Active,Western Command HQ,Medium,31.266971,71.845502,82.13,2025-04-18 23:37:00
+WPN-0075,Spike ATGM #91,Weapon,Active,Training Command,Low,25.287629,90.868205,82.29,2026-02-17 01:36:00
+VEH-0108,Smerch MLRS #77,Vehicle,Active,South Western Command,High,17.523233,84.822964,95.48,2025-09-21 21:52:00
+VEH-0109,AAD Missile Vehicle #08,Vehicle,Inactive,Central Command HQ,High,31.285891,75.615801,72.58,2026-03-01 07:48:00
+EQP-0076,Water Purifier #63,Equipment,Active,Eastern Command HQ,High,20.441402,81.381764,65.19,2026-03-27 02:25:00
+WPN-0076,MRSAM Battery #89,Weapon,Inactive,South Western Command,Medium,33.306098,77.827744,5.23,2026-02-01 23:05:00
+EQP-0077,Field Hospital Unit #82,Equipment,Maintenance,South Western Command,Low,29.59627,79.834902,96.97,2026-02-27 06:31:00
+VEH-0110,Pinaka MLRS #44,Vehicle,Active,Central Command HQ,High,30.958142,90.966654,89.94,2026-01-26 01:02:00
+VEH-0111,KA-226T Helicopter #03,Vehicle,Active,Central Command HQ,Medium,21.456435,96.76739,45.64,2025-12-19 04:56:00
+WPN-0077,Dragunov SVD Sniper #36,Weapon,Active,South Western Command,Medium,12.478093,87.438501,66.65,2025-01-27 12:40:00
+VEH-0112,Kestrel IFV #55,Vehicle,Maintenance,Western Command HQ,Low,15.622108,70.721254,61.4,2025-09-23 21:28:00
+VEH-0113,Light Strike Vehicle #16,Vehicle,Inactive,Training Command,High,13.672204,70.518607,41.39,2026-01-10 03:06:00
+VEH-0114,Pinaka MLRS #18,Vehicle,Active,Central Command HQ,High,34.330564,72.571312,55.4,2025-01-05 19:41:00
+VEH-0115,LRSAM Launcher #93,Vehicle,Active,Central Command HQ,Medium,25.285824,81.10794,25.64,2025-02-21 04:48:00
+VEH-0116,ATGM Launcher Truck #45,Vehicle,Inactive,South Western Command,Low,16.446873,86.871686,28.58,2025-11-04 19:46:00
+WPN-0078,BRAHMOS Launcher #89,Weapon,Active,Eastern Command HQ,Low,22.925979,83.021393,76.05,2025-06-01 20:03:00
+EQP-0078,Encrypted Laptop #31,Equipment,Active,Western Command HQ,Low,22.489981,85.426998,55.19,2025-01-07 11:59:00
+VEH-0117,ATGM Launcher Truck #73,Vehicle,Active,Sector 4 Outpost,High,14.646487,81.923917,98.8,2025-02-07 00:37:00
+VEH-0118,Smerch MLRS #28,Vehicle,Active,Northern Command HQ,Medium,22.658655,86.414265,52.6,2025-08-01 13:44:00
+WPN-0079,ZU-23 AA System #69,Weapon,Active,Central Command HQ,Medium,12.50633,70.752115,92.49,2026-02-18 04:34:00
+VEH-0119,BTR-80 APC #40,Vehicle,Maintenance,Southern Command HQ,Low,16.367514,94.851891,16.02,2025-11-10 19:03:00
+VEH-0120,HAL Dhruv Chopper #16,Vehicle,Active,Central Command HQ,High,10.772414,82.647769,37.94,2025-09-22 23:16:00
+VEH-0121,Mi-17 Helicopter #96,Vehicle,Maintenance,Eastern Command HQ,High,31.773954,90.485763,7.79,2026-02-18 13:17:00
+WPN-0080,MRSAM Battery #92,Weapon,Inactive,Western Command HQ,Medium,21.424747,78.763531,52.46,2025-10-18 05:23:00
+VEH-0122,BRDM-2 Scout Car #74,Vehicle,Maintenance,Western Command HQ,Low,28.278719,68.573202,86.58,2025-01-07 07:02:00
+WPN-0081,ATAG Howitzer #20,Weapon,Active,Northern Command HQ,High,29.774772,88.849593,67.29,2025-04-25 10:15:00
+WPN-0082,Mortar 81mm #41,Weapon,Active,Western Command HQ,High,19.447396,82.808167,90.68,2025-04-02 07:51:00
+WPN-0083,AK-203 Rifle #52,Weapon,Active,Forward Base Alpha,Medium,29.06466,77.354887,13.21,2025-08-22 00:23:00
+VEH-0123,Pinaka MLRS #95,Vehicle,Active,Forward Base Alpha,Medium,24.700582,82.560779,78.4,2025-04-11 23:57:00
+WPN-0084,BRAHMOS Launcher #32,Weapon,Active,Training Command,Low,16.091946,78.373075,84.76,2026-03-26 00:21:00
+VEH-0124,ATGM Launcher Truck #95,Vehicle,Maintenance,Western Command HQ,Low,23.215548,75.287776,51.74,2025-01-31 04:45:00
+VEH-0125,BMP-2 Infantry Vehicle #30,Vehicle,Inactive,Sector 4 Outpost,Medium,27.320326,79.116021,97.58,2025-02-13 18:06:00
+WPN-0085,ZU-23 AA System #51,Weapon,Active,Northern Command HQ,Medium,26.398654,72.225186,32.71,2026-03-12 10:59:00
+EQP-0079,GPS Tracker Module #95,Equipment,Active,Forward Base Alpha,Medium,16.106669,95.391309,17.93,2026-01-30 18:06:00
+VEH-0126,HAL Dhruv Chopper #58,Vehicle,Active,Training Command,Low,23.362189,95.99209,24.73,2025-06-07 14:16:00
+EQP-0080,Field Radio Set #21,Equipment,Maintenance,Eastern Command HQ,High,27.225072,69.6494,84.41,2025-06-17 04:05:00
+EQP-0081,Mine Detector #51,Equipment,Active,Eastern Command HQ,Medium,30.182151,73.45523,95.45,2026-03-14 14:35:00
+EQP-0082,JTAC Laser Designator #13,Equipment,Active,Central Command HQ,Low,10.786966,92.165611,98.34,2025-03-08 06:52:00
+WPN-0086,ZU-23 AA System #81,Weapon,Inactive,Western Command HQ,High,24.56685,94.646715,12.12,2025-02-03 06:57:00
+WPN-0087,BRAHMOS Launcher #17,Weapon,Active,South Western Command,Low,11.524712,81.638355,20.96,2025-10-21 13:52:00
+EQP-0083,Field Hospital Unit #04,Equipment,Active,Training Command,Low,18.994638,94.38667,31.12,2025-08-17 04:02:00
+WPN-0088,L70 AA Gun #32,Weapon,Active,Forward Base Alpha,Medium,31.686686,82.152382,13.33,2025-07-16 04:26:00
+VEH-0127,Kestrel IFV #81,Vehicle,Inactive,Sector 4 Outpost,Low,34.245687,90.784599,39.12,2025-10-06 15:22:00
+EQP-0084,Power Generator 25kVA #42,Equipment,Active,Central Command HQ,Low,18.153062,74.742075,90.1,2026-02-03 08:03:00
+EQP-0085,Field Hospital Unit #68,Equipment,Active,Southern Command HQ,Low,12.903224,87.220636,30.32,2026-02-22 23:03:00
+EQP-0086,JTAC Laser Designator #74,Equipment,Maintenance,Training Command,Medium,32.944945,96.758945,21.5,2025-05-02 18:20:00
+EQP-0087,GPS Tracker Module #46,Equipment,Inactive,Northern Command HQ,High,27.313459,95.505424,58.54,2025-10-16 06:53:00
+EQP-0088,Bridging Equipment #64,Equipment,Active,Central Command HQ,Medium,11.41113,70.100787,62.16,2025-01-11 16:30:00
+VEH-0128,Arjun MBT Mk-II #17,Vehicle,Active,Central Command HQ,Medium,11.929343,72.709793,71.95,2025-03-14 03:54:00
+WPN-0089,Bofors FH-77 Gun #10,Weapon,Active,Training Command,High,12.924772,77.100307,17.96,2025-03-22 23:27:00
+EQP-0089,Field Hospital Unit #84,Equipment,Active,Sector 4 Outpost,High,31.850405,85.990706,38.9,2025-12-07 18:52:00
+VEH-0129,Pinaka MLRS #94,Vehicle,Maintenance,Central Command HQ,Low,27.991943,95.540461,95.13,2025-07-20 18:02:00
+VEH-0130,Light Strike Vehicle #79,Vehicle,Active,Western Command HQ,Medium,13.875441,89.742285,27.61,2025-06-13 05:40:00
+EQP-0090,Field Radio Set #91,Equipment,Maintenance,South Western Command,Medium,10.773495,74.476002,70.85,2025-06-29 08:50:00
+VEH-0131,T-90 Battle Tank #07,Vehicle,Active,Training Command,Low,31.729248,82.552837,40.98,2025-10-07 12:06:00
+EQP-0091,Encrypted Laptop #74,Equipment,Maintenance,Southern Command HQ,Low,21.330898,91.277045,8.17,2025-01-11 10:16:00
+EQP-0092,Field Radio Set #44,Equipment,Active,Training Command,Low,28.067642,84.090818,90.32,2025-02-17 10:38:00
+EQP-0093,Bridging Equipment #62,Equipment,Maintenance,Training Command,High,14.459933,93.857968,19.92,2025-02-21 10:13:00
+EQP-0094,Water Purifier #90,Equipment,Active,Sector 4 Outpost,Medium,26.354349,76.975918,14.11,2025-07-21 18:35:00
+EQP-0095,Night Vision Goggles #07,Equipment,Active,Training Command,Low,17.569187,87.367576,62.02,2025-04-13 03:01:00
+VEH-0132,Pinaka MLRS #11,Vehicle,Active,Western Command HQ,Medium,29.337038,81.921917,90.01,2025-05-16 02:41:00
+WPN-0090,Dragunov SVD Sniper #48,Weapon,Inactive,South Western Command,Low,21.198606,76.003935,49.18,2025-04-26 08:36:00
+VEH-0133,BRDM-2 Scout Car #11,Vehicle,Maintenance,Sector 4 Outpost,Medium,33.796933,85.307204,57.59,2026-03-07 12:52:00
+WPN-0091,RPG-7 Launcher #88,Weapon,Maintenance,Forward Base Alpha,High,31.659693,82.073475,12.5,2026-03-14 22:02:00
+WPN-0092,Pechora SAM System #67,Weapon,Maintenance,Central Command HQ,Low,33.282116,81.297632,95.16,2025-03-27 06:51:00
+VEH-0134,BMP-2 Infantry Vehicle #55,Vehicle,Active,Training Command,Low,34.434461,86.375947,84.24,2025-05-13 10:58:00
+EQP-0096,Encrypted Laptop #09,Equipment,Active,Sector 4 Outpost,Medium,23.749301,92.913789,54.37,2026-03-24 00:50:00
+EQP-0097,Surveillance Drone #67,Equipment,Maintenance,Western Command HQ,Medium,14.091416,84.647927,60.35,2025-02-21 03:36:00
+EQP-0098,Encrypted Laptop #37,Equipment,Maintenance,South Western Command,Medium,16.839279,87.161449,59.34,2025-08-31 01:11:00
+VEH-0135,Mi-17 Helicopter #80,Vehicle,Active,Training Command,Low,19.999026,93.550293,70.6,2025-01-26 23:30:00
+EQP-0099,Bridging Equipment #48,Equipment,Active,Eastern Command HQ,Medium,17.22832,82.511148,71.14,2025-02-20 07:08:00
+VEH-0136,KA-226T Helicopter #42,Vehicle,Active,Training Command,High,25.993315,73.856167,25.08,2026-02-26 13:47:00
+WPN-0093,RPG-7 Launcher #48,Weapon,Maintenance,Sector 4 Outpost,Low,12.074807,88.722728,43.32,2026-02-04 16:56:00
+WPN-0094,Dragunov SVD Sniper #25,Weapon,Inactive,Southern Command HQ,Low,16.487766,81.508787,92.21,2025-12-27 06:17:00
+VEH-0137,KA-226T Helicopter #65,Vehicle,Active,Western Command HQ,High,11.233517,79.115303,61.43,2025-04-01 15:37:00
+WPN-0095,Bofors FH-77 Gun #21,Weapon,Maintenance,Eastern Command HQ,High,30.440885,71.07617,7.61,2025-01-26 05:54:00
+WPN-0096,Carl Gustav RR #29,Weapon,Active,Southern Command HQ,Medium,26.138096,83.128515,87.14,2026-01-28 21:00:00
+WPN-0097,Dragunov SVD Sniper #83,Weapon,Active,Northern Command HQ,Low,16.557371,91.444939,34.02,2025-12-30 20:17:00
+WPN-0098,ATAG Howitzer #45,Weapon,Active,Southern Command HQ,Medium,17.751482,83.33818,64.24,2025-10-27 03:00:00
+WPN-0099,ZU-23 AA System #48,Weapon,Active,Eastern Command HQ,Medium,26.925915,82.229545,36.95,2025-05-22 20:20:00
+EQP-0100,EOD Robot #84,Equipment,Maintenance,Eastern Command HQ,Low,14.098303,90.31602,90.47,2026-02-17 19:25:00
+WPN-0100,ZU-23 AA System #18,Weapon,Maintenance,Forward Base Alpha,Medium,16.726231,80.429122,41.89,2025-01-19 18:45:00
+EQP-0101,Tactical Tent System #25,Equipment,Active,Southern Command HQ,High,23.331242,90.869566,91.12,2025-12-10 11:32:00
+VEH-0138,HAL Dhruv Chopper #85,Vehicle,Inactive,Central Command HQ,Medium,12.842474,72.146408,29.57,2026-02-18 17:48:00
+EQP-0102,CBRN Detection Kit #43,Equipment,Maintenance,Southern Command HQ,Medium,15.85987,93.335819,44.94,2025-06-19 11:16:00
+WPN-0101,AAD Interceptor #16,Weapon,Active,Western Command HQ,Medium,31.846225,82.763605,87.41,2025-07-15 16:19:00
+WPN-0102,Spike ATGM #20,Weapon,Active,Southern Command HQ,Medium,20.320604,84.728002,91.13,2025-08-23 04:20:00
+EQP-0103,Night Vision Goggles #11,Equipment,Active,Central Command HQ,Medium,25.727975,68.634335,30.99,2026-01-25 05:36:00
+EQP-0104,Field Hospital Unit #98,Equipment,Maintenance,Central Command HQ,High,20.909074,80.738177,45.76,2025-09-02 12:00:00
+VEH-0139,Arjun MBT Mk-II #94,Vehicle,Active,Northern Command HQ,Medium,28.664346,83.634463,6.7,2025-01-03 20:46:00
+VEH-0140,LRSAM Launcher #40,Vehicle,Active,Training Command,High,24.628097,73.260075,83.27,2025-06-02 09:29:00
+EQP-0105,Surveillance Drone #68,Equipment,Active,Central Command HQ,Medium,34.407334,82.470093,76.26,2025-03-26 12:01:00
+VEH-0141,Mi-17 Helicopter #28,Vehicle,Maintenance,Sector 4 Outpost,Low,13.455888,88.766638,80.25,2025-07-12 20:16:00
+EQP-0106,Surveillance Drone #07,Equipment,Active,Northern Command HQ,High,13.094723,92.32942,9.58,2025-03-01 13:28:00
+VEH-0142,Smerch MLRS #61,Vehicle,Maintenance,Southern Command HQ,High,26.957761,68.76518,44.98,2025-02-21 21:33:00
+VEH-0143,Mi-17 Helicopter #54,Vehicle,Maintenance,Western Command HQ,High,27.750389,71.855435,15.83,2025-02-24 15:12:00
+WPN-0103,BRAHMOS Launcher #34,Weapon,Maintenance,Southern Command HQ,Medium,27.382482,76.917509,8.74,2025-09-12 06:44:00
+EQP-0107,Mine Detector #31,Equipment,Active,Western Command HQ,Low,30.545572,87.567125,19.17,2025-02-16 16:04:00
+EQP-0108,Field Radio Set #33,Equipment,Active,Forward Base Alpha,Medium,16.839001,69.927286,82.25,2026-03-24 01:54:00
+VEH-0144,Light Strike Vehicle #55,Vehicle,Maintenance,Western Command HQ,Low,10.732136,72.444242,66.48,2025-06-18 11:57:00
+WPN-0104,L70 AA Gun #35,Weapon,Inactive,Western Command HQ,Medium,30.059143,73.711778,43.07,2025-08-22 08:53:00
+VEH-0145,Nishant UAV Carrier #54,Vehicle,Active,Central Command HQ,Low,13.680278,89.202717,98.25,2026-03-09 05:06:00
+WPN-0105,L70 AA Gun #62,Weapon,Maintenance,Forward Base Alpha,Low,25.171756,90.706182,63.08,2026-03-18 21:56:00
+EQP-0109,Bridging Equipment #17,Equipment,Active,Forward Base Alpha,Low,31.802254,81.059605,11.02,2025-12-02 10:00:00
+EQP-0110,CBRN Detection Kit #68,Equipment,Maintenance,Southern Command HQ,High,31.455446,83.294341,70.38,2025-11-13 03:27:00
+WPN-0106,Carl Gustav RR #62,Weapon,Active,Training Command,Low,30.636793,84.412811,98.84,2025-01-28 00:41:00
+EQP-0111,Power Generator 25kVA #61,Equipment,Maintenance,Central Command HQ,Low,28.53432,77.638064,36.44,2025-05-23 01:32:00
+VEH-0146,ATGM Launcher Truck #52,Vehicle,Maintenance,Western Command HQ,Medium,21.160533,84.831496,13.36,2025-09-13 14:20:00
+VEH-0147,Nishant UAV Carrier #96,Vehicle,Maintenance,Western Command HQ,Medium,20.396125,84.378234,5.02,2025-02-16 19:39:00
+WPN-0107,Pechora SAM System #66,Weapon,Active,Forward Base Alpha,Medium,19.220219,70.046844,26.18,2025-08-21 10:35:00
+EQP-0112,Surveillance Drone #61,Equipment,Maintenance,South Western Command,High,21.360779,71.276955,67.6,2025-01-02 10:22:00
+EQP-0113,Encrypted Laptop #38,Equipment,Active,South Western Command,High,13.051734,94.060998,51.78,2026-02-25 22:47:00
+EQP-0114,Field Radio Set #33,Equipment,Active,Southern Command HQ,Low,32.82519,79.69755,48.42,2026-02-05 06:45:00
+VEH-0148,AAD Missile Vehicle #06,Vehicle,Inactive,Western Command HQ,Medium,21.477309,85.295511,52.9,2025-09-13 00:33:00
+EQP-0115,Power Generator 25kVA #56,Equipment,Maintenance,Forward Base Alpha,High,29.245956,94.440172,70.72,2025-03-30 23:52:00
+VEH-0149,ATGM Launcher Truck #85,Vehicle,Active,South Western Command,High,31.653374,80.431945,62.85,2025-12-21 07:17:00
+VEH-0150,Light Strike Vehicle #38,Vehicle,Active,Central Command HQ,Low,20.405891,88.450407,76.1,2025-06-03 22:35:00
+EQP-0116,GPS Tracker Module #95,Equipment,Inactive,Southern Command HQ,Low,15.533105,88.859959,70.23,2025-12-11 04:45:00
+WPN-0108,Dragunov SVD Sniper #65,Weapon,Active,South Western Command,High,13.269726,78.538777,50.64,2025-10-20 21:45:00
+WPN-0109,Mortar 81mm #69,Weapon,Active,Training Command,Low,23.04552,69.220256,18.81,2025-12-10 01:12:00
+VEH-0151,HAL Dhruv Chopper #37,Vehicle,Maintenance,Central Command HQ,Low,27.074276,76.911506,76.59,2025-01-17 11:52:00
+WPN-0110,L70 AA Gun #87,Weapon,Maintenance,Southern Command HQ,High,26.030867,79.58327,53.54,2026-02-12 22:18:00
+WPN-0111,AK-203 Rifle #49,Weapon,Active,South Western Command,High,11.791253,89.694594,24.29,2026-03-21 14:53:00
+VEH-0152,LRSAM Launcher #97,Vehicle,Active,Southern Command HQ,High,33.642956,76.884065,21.86,2025-12-16 02:11:00
+EQP-0117,GPS Tracker Module #66,Equipment,Active,Northern Command HQ,Medium,17.198694,76.030828,20.29,2026-03-10 08:00:00
+VEH-0153,Mi-17 Helicopter #06,Vehicle,Active,South Western Command,High,11.720531,95.072883,63.48,2025-12-05 09:31:00
+EQP-0118,Power Generator 25kVA #46,Equipment,Active,South Western Command,High,15.779088,73.740269,11.48,2025-09-16 05:26:00
+WPN-0112,ATAG Howitzer #12,Weapon,Active,Southern Command HQ,High,18.465204,78.782738,25.75,2026-01-21 19:33:00
+WPN-0113,RPG-7 Launcher #97,Weapon,Inactive,Northern Command HQ,Low,26.554523,81.201517,90.93,2025-11-11 19:15:00
+EQP-0119,CBRN Detection Kit #42,Equipment,Active,Western Command HQ,Medium,16.658173,89.133305,7.35,2025-09-22 11:32:00
+EQP-0120,Field Hospital Unit #63,Equipment,Active,Southern Command HQ,Medium,22.833473,95.524037,20.9,2026-01-31 17:34:00
+VEH-0154,BTR-80 APC #27,Vehicle,Maintenance,Southern Command HQ,High,20.681027,71.461914,56.09,2025-12-26 23:49:00
+WPN-0114,Spike ATGM #10,Weapon,Maintenance,Central Command HQ,Low,21.521406,77.953888,13.31,2025-01-28 05:50:00
+VEH-0155,BTR-80 APC #74,Vehicle,Maintenance,Eastern Command HQ,Medium,19.812782,86.461192,46.14,2025-01-09 12:43:00
+VEH-0156,T-90 Battle Tank #83,Vehicle,Maintenance,Western Command HQ,High,24.554592,88.475138,11.9,2025-09-15 03:18:00
+EQP-0121,EOD Robot #78,Equipment,Active,Forward Base Alpha,Medium,19.982718,87.33061,50.03,2025-10-01 07:08:00
+EQP-0122,Encrypted Laptop #70,Equipment,Active,Central Command HQ,Medium,26.754937,94.553814,80.53,2026-01-09 20:23:00
+EQP-0123,Satellite Comm Unit #71,Equipment,Inactive,Central Command HQ,Low,11.502555,84.82248,42.44,2025-10-08 02:19:00
+VEH-0157,LRSAM Launcher #28,Vehicle,Active,Sector 4 Outpost,Low,14.362905,74.792457,84.3,2025-04-10 03:11:00
+WPN-0115,L70 AA Gun #07,Weapon,Maintenance,Sector 4 Outpost,Medium,25.972188,70.58462,68.81,2025-05-09 03:12:00
+EQP-0124,Field Hospital Unit #43,Equipment,Active,Southern Command HQ,Low,17.343291,70.489553,23.38,2025-09-06 14:21:00
+WPN-0116,MRSAM Battery #89,Weapon,Active,South Western Command,Medium,33.507814,73.306226,34.76,2026-02-07 07:45:00
+EQP-0125,Water Purifier #36,Equipment,Maintenance,Central Command HQ,High,28.091347,93.519746,48.97,2025-07-03 09:31:00
+WPN-0117,Dragunov SVD Sniper #83,Weapon,Active,Eastern Command HQ,Low,31.891129,74.09831,74.69,2025-11-17 02:46:00
+VEH-0158,T-90 Battle Tank #65,Vehicle,Active,Training Command,High,15.606256,69.544705,29.76,2025-10-04 15:41:00
+EQP-0126,Mine Detector #51,Equipment,Active,Eastern Command HQ,Low,21.652827,83.046742,42.69,2025-09-15 00:42:00
+VEH-0159,HAL Dhruv Chopper #97,Vehicle,Active,Forward Base Alpha,Low,14.799484,95.538287,67.64,2025-03-16 23:46:00
+WPN-0118,Bofors FH-77 Gun #06,Weapon,Active,Forward Base Alpha,Low,12.008668,79.028903,9.07,2025-04-16 16:58:00
+EQP-0127,Water Purifier #61,Equipment,Inactive,Northern Command HQ,Low,34.034155,77.736027,71.85,2025-09-24 20:53:00
+VEH-0160,Smerch MLRS #75,Vehicle,Active,Central Command HQ,Medium,26.188208,78.910958,67.07,2026-03-04 02:33:00
+VEH-0161,Kestrel IFV #67,Vehicle,Active,South Western Command,Medium,29.523779,93.7844,5.63,2025-03-13 14:10:00
+VEH-0162,Smerch MLRS #28,Vehicle,Active,Central Command HQ,Medium,24.948487,91.78322,67.81,2025-08-01 10:46:00
+VEH-0163,Nishant UAV Carrier #62,Vehicle,Active,Central Command HQ,High,30.50076,69.139712,9.1,2025-10-21 18:10:00
+VEH-0164,BMP-2 Infantry Vehicle #74,Vehicle,Active,Central Command HQ,Medium,32.638725,83.22426,43.52,2025-10-16 20:01:00
+EQP-0128,GPS Tracker Module #85,Equipment,Maintenance,Western Command HQ,Low,21.280881,96.794111,87.39,2025-03-29 07:53:00
+WPN-0119,Dragunov SVD Sniper #75,Weapon,Maintenance,Central Command HQ,High,26.33157,76.03884,73.8,2025-06-25 14:38:00
+WPN-0120,Carl Gustav RR #49,Weapon,Active,Western Command HQ,Low,15.356365,92.998363,52.91,2025-08-03 04:38:00
+VEH-0165,Nishant UAV Carrier #79,Vehicle,Active,Sector 4 Outpost,High,28.557196,71.155914,67.64,2025-11-05 17:52:00
+VEH-0166,AAD Missile Vehicle #67,Vehicle,Active,Northern Command HQ,High,23.215596,75.040358,81.22,2026-02-09 12:22:00
+WPN-0121,Mortar 81mm #98,Weapon,Maintenance,Western Command HQ,Medium,13.713195,82.098525,27.09,2026-03-16 02:18:00
+WPN-0122,RPG-7 Launcher #53,Weapon,Active,Northern Command HQ,High,28.347496,68.702751,54.64,2025-09-24 00:24:00
+WPN-0123,Mortar 81mm #41,Weapon,Active,Western Command HQ,Low,20.725718,85.18305,29.82,2025-10-02 13:36:00
+VEH-0167,Smerch MLRS #88,Vehicle,Active,Southern Command HQ,Medium,23.750519,84.390536,21.98,2025-10-14 17:30:00
+VEH-0168,Pinaka MLRS #74,Vehicle,Active,Training Command,High,13.813644,93.11917,16.31,2025-04-28 14:50:00
+WPN-0124,Dragunov SVD Sniper #13,Weapon,Active,Training Command,Medium,29.72049,85.999723,70.03,2025-01-27 05:24:00
+EQP-0129,Satellite Comm Unit #12,Equipment,Maintenance,Forward Base Alpha,High,20.949058,70.326293,26.07,2025-02-10 19:02:00
+EQP-0130,Bridging Equipment #52,Equipment,Active,Sector 4 Outpost,Medium,27.57854,85.527968,94.84,2026-02-24 05:40:00
+WPN-0125,AK-203 Rifle #26,Weapon,Maintenance,Sector 4 Outpost,Medium,15.173916,90.842844,53.5,2025-12-24 07:39:00
+VEH-0169,BMP-2 Infantry Vehicle #47,Vehicle,Active,Northern Command HQ,Low,12.584228,76.364201,42.95,2025-12-09 12:25:00
+WPN-0126,RPG-7 Launcher #02,Weapon,Maintenance,Western Command HQ,Low,23.690224,89.194953,58.12,2025-10-26 11:22:00
+EQP-0131,EOD Robot #29,Equipment,Active,Southern Command HQ,Medium,32.813132,84.884842,29.81,2025-07-28 16:06:00
+WPN-0127,RPG-7 Launcher #38,Weapon,Active,Western Command HQ,High,33.461024,93.469222,82.25,2025-10-22 08:44:00
+WPN-0128,ATAG Howitzer #73,Weapon,Active,Southern Command HQ,Medium,33.569729,81.57718,48.77,2025-10-28 00:30:00
+VEH-0170,BTR-80 APC #49,Vehicle,Active,Southern Command HQ,High,27.328226,91.3046,44.18,2025-06-30 16:34:00
+VEH-0171,Smerch MLRS #32,Vehicle,Active,Training Command,High,28.470915,78.246797,57.68,2025-04-02 15:20:00
+VEH-0172,Smerch MLRS #24,Vehicle,Inactive,Southern Command HQ,Medium,28.190694,75.193549,28.0,2025-05-16 06:14:00
+VEH-0173,Kestrel IFV #80,Vehicle,Active,Western Command HQ,Low,32.584515,87.760646,68.03,2025-11-11 00:48:00
+EQP-0132,Satellite Comm Unit #62,Equipment,Active,South Western Command,Medium,32.054909,93.608137,59.58,2025-05-21 15:11:00
+EQP-0133,Bridging Equipment #66,Equipment,Active,Southern Command HQ,High,13.577903,83.48346,45.2,2025-10-04 01:32:00
+VEH-0174,HAL Dhruv Chopper #59,Vehicle,Inactive,Sector 4 Outpost,Medium,18.07563,68.73993,69.04,2025-07-14 18:06:00
+VEH-0175,Smerch MLRS #24,Vehicle,Active,Southern Command HQ,Medium,21.812289,85.972895,39.76,2025-09-13 13:13:00
+WPN-0129,BRAHMOS Launcher #48,Weapon,Active,Training Command,Medium,21.317496,84.785177,98.03,2025-12-18 07:52:00
+VEH-0176,Smerch MLRS #31,Vehicle,Active,Training Command,Low,14.00025,95.835716,19.21,2026-02-17 00:11:00
+WPN-0130,Dragunov SVD Sniper #81,Weapon,Active,South Western Command,Medium,17.70082,84.520946,58.94,2025-07-23 03:44:00
+VEH-0177,Arjun MBT Mk-II #33,Vehicle,Active,Western Command HQ,Medium,28.370237,75.90342,39.23,2025-10-13 08:22:00
+VEH-0178,BRDM-2 Scout Car #45,Vehicle,Maintenance,Southern Command HQ,High,24.321467,87.000232,21.58,2026-02-04 09:22:00
+VEH-0179,Nishant UAV Carrier #95,Vehicle,Active,Western Command HQ,Medium,25.227931,81.716934,95.88,2026-03-21 05:40:00
+EQP-0134,Mine Detector #54,Equipment,Active,Training Command,Low,12.398686,78.293326,34.78,2025-12-01 09:45:00
+VEH-0180,ATGM Launcher Truck #35,Vehicle,Inactive,South Western Command,High,24.586075,96.017492,44.33,2025-04-05 00:08:00
+EQP-0135,CBRN Detection Kit #33,Equipment,Inactive,Western Command HQ,Low,14.505851,71.435765,11.06,2026-03-26 15:35:00
+VEH-0181,ATGM Launcher Truck #68,Vehicle,Maintenance,Western Command HQ,Low,16.798854,72.925319,67.21,2025-07-19 09:14:00
+VEH-0182,Pinaka MLRS #57,Vehicle,Active,Central Command HQ,High,30.624427,69.314282,68.04,2026-03-17 10:55:00
+WPN-0131,Spike ATGM #70,Weapon,Inactive,Sector 4 Outpost,Medium,13.742758,95.531855,56.23,2025-10-30 19:29:00
+WPN-0132,ZU-23 AA System #73,Weapon,Active,Sector 4 Outpost,Medium,32.314156,82.227073,26.58,2025-02-15 14:19:00
+VEH-0183,Smerch MLRS #20,Vehicle,Active,Northern Command HQ,High,30.069115,92.666475,37.67,2025-08-29 17:00:00
+WPN-0133,AAD Interceptor #97,Weapon,Active,Northern Command HQ,Medium,29.651155,85.514607,80.69,2025-10-08 11:12:00
+WPN-0134,RPG-7 Launcher #56,Weapon,Active,Central Command HQ,High,28.190828,79.607113,40.94,2025-05-15 02:27:00
+WPN-0135,RPG-7 Launcher #98,Weapon,Maintenance,Eastern Command HQ,Medium,26.062969,83.660412,30.54,2025-04-07 02:11:00
+VEH-0184,BRDM-2 Scout Car #82,Vehicle,Active,Forward Base Alpha,Medium,27.311342,82.521886,35.46,2025-03-19 01:34:00
+VEH-0185,BRDM-2 Scout Car #37,Vehicle,Active,Forward Base Alpha,High,10.696898,71.070614,6.4,2025-04-22 10:26:00
+VEH-0186,Nishant UAV Carrier #48,Vehicle,Active,Northern Command HQ,Medium,12.425354,89.891233,18.88,2025-05-17 12:04:00
+WPN-0136,Dragunov SVD Sniper #25,Weapon,Inactive,Eastern Command HQ,Medium,30.378049,71.975904,77.97,2025-05-08 12:49:00
+EQP-0136,JTAC Laser Designator #95,Equipment,Inactive,Southern Command HQ,Medium,28.147747,71.177869,68.27,2025-04-17 15:24:00
+WPN-0137,MRSAM Battery #42,Weapon,Active,Northern Command HQ,High,32.998102,83.346398,29.06,2025-11-23 09:12:00
+VEH-0187,BMP-2 Infantry Vehicle #86,Vehicle,Active,Western Command HQ,Low,25.689815,77.748634,20.9,2025-05-22 18:07:00
+VEH-0188,Kestrel IFV #02,Vehicle,Inactive,Forward Base Alpha,High,24.809095,79.084862,13.5,2025-03-22 15:05:00
+WPN-0138,Bofors FH-77 Gun #98,Weapon,Active,Northern Command HQ,Medium,25.969798,88.487852,80.19,2025-03-06 15:14:00
+VEH-0189,LRSAM Launcher #57,Vehicle,Maintenance,Northern Command HQ,High,19.566454,89.145376,28.82,2025-01-21 15:45:00
+WPN-0139,MRSAM Battery #70,Weapon,Maintenance,Southern Command HQ,High,14.979041,78.408443,74.58,2025-05-21 19:58:00
+EQP-0137,Night Vision Goggles #09,Equipment,Active,Forward Base Alpha,Medium,30.166045,83.93577,48.14,2026-02-02 20:32:00
+VEH-0190,HAL Dhruv Chopper #03,Vehicle,Active,South Western Command,High,16.230877,89.048602,67.54,2025-10-03 12:12:00
+WPN-0140,AAD Interceptor #99,Weapon,Active,Eastern Command HQ,Medium,20.335309,77.677686,14.14,2025-12-04 02:02:00
+EQP-0138,Night Vision Goggles #23,Equipment,Inactive,Southern Command HQ,Low,22.148887,71.314477,59.25,2026-03-05 12:42:00
+WPN-0141,L70 AA Gun #90,Weapon,Active,Northern Command HQ,Medium,15.797347,88.958588,6.24,2025-04-17 20:31:00
+EQP-0139,Tactical Tent System #11,Equipment,Active,Northern Command HQ,Medium,23.892477,95.23995,44.52,2025-07-08 22:03:00
+EQP-0140,EOD Robot #68,Equipment,Active,Western Command HQ,Medium,12.370449,74.653152,54.35,2025-02-21 23:14:00
+WPN-0142,Carl Gustav RR #25,Weapon,Active,Southern Command HQ,High,25.507801,73.59859,76.17,2025-08-01 23:06:00
+EQP-0141,Surveillance Drone #46,Equipment,Maintenance,Training Command,Low,14.503424,73.641301,43.15,2025-06-22 21:10:00
+WPN-0143,L70 AA Gun #57,Weapon,Inactive,South Western Command,High,34.295112,77.752642,40.31,2026-01-27 20:27:00
+EQP-0142,Mine Detector #78,Equipment,Active,Sector 4 Outpost,Low,19.501514,84.181803,75.73,2025-07-04 14:28:00
+EQP-0143,Satellite Comm Unit #93,Equipment,Active,Eastern Command HQ,High,10.891259,72.349943,89.58,2025-01-04 09:14:00
+VEH-0191,Light Strike Vehicle #03,Vehicle,Maintenance,Eastern Command HQ,High,22.770516,84.764044,59.3,2025-02-18 01:29:00
+VEH-0192,Mi-17 Helicopter #34,Vehicle,Active,Southern Command HQ,Low,16.649852,77.058619,59.2,2025-10-19 06:46:00
+VEH-0193,Light Strike Vehicle #62,Vehicle,Active,Western Command HQ,High,25.914111,69.56509,81.79,2025-07-15 02:49:00
+VEH-0194,Light Strike Vehicle #45,Vehicle,Inactive,Training Command,Medium,32.825906,71.935405,78.19,2026-01-18 20:54:00
+WPN-0144,AK-203 Rifle #82,Weapon,Maintenance,Training Command,Low,17.814801,69.673694,56.29,2025-03-18 10:32:00
+WPN-0145,Dragunov SVD Sniper #07,Weapon,Maintenance,Training Command,Medium,28.568165,84.894763,13.56,2025-08-10 09:50:00
+VEH-0195,Mi-17 Helicopter #44,Vehicle,Active,Northern Command HQ,High,20.080591,70.924751,52.67,2026-02-01 22:08:00
+EQP-0144,Field Hospital Unit #72,Equipment,Active,Training Command,High,24.211936,84.493277,99.72,2025-09-26 07:15:00
+VEH-0196,AAD Missile Vehicle #42,Vehicle,Maintenance,Western Command HQ,Low,26.621941,80.570907,38.09,2025-06-14 11:38:00
+WPN-0146,BRAHMOS Launcher #40,Weapon,Active,South Western Command,High,30.218017,91.379687,64.2,2025-08-14 01:59:00
+EQP-0145,JTAC Laser Designator #88,Equipment,Active,Western Command HQ,Low,28.249959,75.426877,64.0,2025-03-17 09:00:00
+VEH-0197,BRDM-2 Scout Car #40,Vehicle,Active,Northern Command HQ,Medium,15.516229,83.833156,24.36,2025-09-25 08:35:00
+WPN-0147,Mortar 81mm #19,Weapon,Maintenance,Northern Command HQ,Medium,24.492119,87.410558,9.13,2025-03-29 01:18:00
+VEH-0198,Smerch MLRS #07,Vehicle,Active,Northern Command HQ,Low,19.827484,76.232346,85.95,2025-12-04 11:55:00
+VEH-0199,Pinaka MLRS #84,Vehicle,Active,Training Command,High,33.938687,71.338706,34.97,2026-03-20 19:34:00
+VEH-0200,Arjun MBT Mk-II #65,Vehicle,Inactive,Sector 4 Outpost,High,11.015723,75.550676,55.29,2025-06-20 15:25:00
+EQP-0146,Satellite Comm Unit #45,Equipment,Maintenance,South Western Command,High,17.755829,96.885841,97.97,2025-05-22 01:40:00
+VEH-0201,ATGM Launcher Truck #04,Vehicle,Inactive,Eastern Command HQ,Low,14.140996,94.069496,67.41,2025-02-14 23:24:00
+WPN-0148,ZU-23 AA System #79,Weapon,Inactive,Southern Command HQ,Medium,16.268659,72.853351,97.2,2025-11-06 10:28:00
+WPN-0149,Carl Gustav RR #84,Weapon,Active,Sector 4 Outpost,High,29.702521,93.083748,34.35,2025-12-28 16:58:00
+VEH-0202,Mi-17 Helicopter #84,Vehicle,Inactive,Central Command HQ,Medium,12.127537,83.689404,73.35,2025-04-05 10:53:00
+EQP-0147,GPS Tracker Module #04,Equipment,Maintenance,Training Command,Medium,17.780355,89.749877,83.06,2025-11-23 23:17:00
+VEH-0203,Arjun MBT Mk-II #14,Vehicle,Active,Northern Command HQ,High,25.306716,85.759729,63.17,2025-11-02 07:14:00
+WPN-0150,Bofors FH-77 Gun #11,Weapon,Maintenance,Forward Base Alpha,Low,22.55579,85.734285,72.64,2025-07-11 05:54:00
+VEH-0204,Nishant UAV Carrier #18,Vehicle,Active,Southern Command HQ,Low,20.30614,96.11123,92.92,2025-07-31 07:47:00
+WPN-0151,Carl Gustav RR #97,Weapon,Active,Central Command HQ,Medium,31.311096,82.463373,35.87,2025-08-23 07:27:00
+WPN-0152,AK-203 Rifle #78,Weapon,Maintenance,Training Command,High,18.00954,85.927889,75.53,2025-11-01 17:33:00
+WPN-0153,Mortar 81mm #05,Weapon,Active,Forward Base Alpha,Medium,30.348242,69.708854,99.6,2025-09-23 17:25:00
+EQP-0148,Satellite Comm Unit #72,Equipment,Active,Northern Command HQ,Low,17.488305,79.844137,33.93,2026-02-28 09:29:00
+VEH-0205,Pinaka MLRS #79,Vehicle,Inactive,Sector 4 Outpost,Low,21.625895,86.913893,13.59,2025-09-14 03:11:00
+EQP-0149,Bridging Equipment #90,Equipment,Active,Training Command,Medium,18.263062,69.209995,48.1,2025-12-31 06:56:00
+WPN-0154,MRSAM Battery #42,Weapon,Maintenance,Central Command HQ,High,28.098296,71.09895,72.09,2025-11-21 11:05:00
+WPN-0155,ATAG Howitzer #94,Weapon,Maintenance,Sector 4 Outpost,High,33.294093,79.292341,41.16,2026-01-29 05:58:00
+VEH-0206,Mi-17 Helicopter #21,Vehicle,Maintenance,Central Command HQ,High,11.731452,77.279773,74.37,2025-08-17 09:40:00
+VEH-0207,Mi-17 Helicopter #26,Vehicle,Active,Eastern Command HQ,Low,21.507424,92.879215,56.63,2025-01-03 19:56:00
+WPN-0156,Carl Gustav RR #76,Weapon,Maintenance,Forward Base Alpha,Medium,21.105009,85.634672,5.62,2025-10-08 08:39:00
+WPN-0157,Spike ATGM #27,Weapon,Active,Central Command HQ,Low,26.178645,69.54655,86.11,2025-12-08 18:53:00
+WPN-0158,Bofors FH-77 Gun #12,Weapon,Active,Training Command,Low,14.372045,76.604846,67.79,2025-12-25 19:36:00
+EQP-0150,Night Vision Goggles #59,Equipment,Maintenance,South Western Command,Low,12.735031,77.029893,40.01,2025-07-14 02:48:00
+WPN-0159,RPG-7 Launcher #09,Weapon,Active,Central Command HQ,Low,27.170867,76.320928,55.07,2025-09-26 06:44:00
+VEH-0208,BMP-2 Infantry Vehicle #14,Vehicle,Active,Sector 4 Outpost,Low,22.107912,88.126647,93.72,2025-12-28 09:27:00
+WPN-0160,Bofors FH-77 Gun #34,Weapon,Active,South Western Command,Low,25.24296,82.647312,74.27,2025-09-12 15:51:00
+VEH-0209,Kestrel IFV #91,Vehicle,Active,Southern Command HQ,Low,13.336971,81.749241,80.69,2026-01-13 06:51:00
+WPN-0161,ATAG Howitzer #53,Weapon,Active,South Western Command,High,29.845044,74.551631,65.86,2025-12-20 09:16:00
+EQP-0151,EOD Robot #39,Equipment,Active,South Western Command,Low,13.232082,77.998562,42.62,2025-10-19 19:01:00
+EQP-0152,JTAC Laser Designator #43,Equipment,Maintenance,Forward Base Alpha,Medium,29.634105,86.901088,50.74,2025-11-18 14:57:00
+EQP-0153,Bridging Equipment #43,Equipment,Active,Training Command,High,11.844535,83.350587,58.67,2025-12-14 10:35:00
+WPN-0162,Carl Gustav RR #74,Weapon,Maintenance,South Western Command,Low,33.770719,76.493111,7.96,2025-07-12 20:34:00
+EQP-0154,Surveillance Drone #78,Equipment,Active,Western Command HQ,Medium,27.426388,77.463233,8.0,2025-07-31 02:31:00
+EQP-0155,Mine Detector #58,Equipment,Maintenance,Eastern Command HQ,Low,23.10241,73.487863,40.55,2025-01-20 06:58:00
+VEH-0210,T-90 Battle Tank #62,Vehicle,Inactive,Central Command HQ,Low,18.662782,82.27895,88.02,2025-06-08 10:09:00
+EQP-0156,Field Radio Set #67,Equipment,Maintenance,Central Command HQ,Low,27.889695,81.592,72.8,2025-09-25 03:00:00
+VEH-0211,BMP-2 Infantry Vehicle #88,Vehicle,Maintenance,Western Command HQ,Medium,21.705022,69.814983,54.45,2025-12-04 23:19:00
+VEH-0212,Pinaka MLRS #82,Vehicle,Inactive,South Western Command,Low,15.121095,76.384512,35.32,2025-08-14 21:07:00
+VEH-0213,HAL Dhruv Chopper #36,Vehicle,Active,Sector 4 Outpost,High,12.957007,83.962068,57.19,2025-05-19 04:45:00
+EQP-0157,Surveillance Drone #32,Equipment,Active,Eastern Command HQ,High,31.913835,83.906447,9.82,2025-01-15 15:57:00
+WPN-0163,INSAS Rifle #50,Weapon,Active,Training Command,Medium,14.795592,85.489459,61.31,2026-03-05 22:44:00
+WPN-0164,Bofors FH-77 Gun #40,Weapon,Active,Southern Command HQ,High,28.701661,91.565045,12.46,2026-01-22 14:36:00
+VEH-0214,KA-226T Helicopter #13,Vehicle,Active,Forward Base Alpha,Medium,16.060661,74.878142,86.8,2025-11-12 08:58:00
+VEH-0215,HAL Dhruv Chopper #90,Vehicle,Inactive,South Western Command,Medium,21.378794,69.362528,50.16,2025-06-29 15:29:00
+EQP-0158,EOD Robot #99,Equipment,Active,Central Command HQ,High,12.970373,91.800257,80.69,2025-06-16 17:41:00
+VEH-0216,Pinaka MLRS #69,Vehicle,Active,Training Command,Low,25.400996,84.116547,97.52,2025-07-16 02:21:00
+VEH-0217,AAD Missile Vehicle #56,Vehicle,Active,South Western Command,High,27.159196,73.432935,68.61,2026-01-14 22:36:00
+EQP-0159,Field Radio Set #76,Equipment,Active,South Western Command,High,12.843694,81.188663,34.26,2025-07-27 02:38:00
+VEH-0218,ATGM Launcher Truck #42,Vehicle,Active,Northern Command HQ,Low,15.722683,72.459127,60.17,2026-01-22 20:51:00
+VEH-0219,Mi-17 Helicopter #85,Vehicle,Active,Sector 4 Outpost,Medium,19.859584,84.971045,23.59,2025-12-15 10:19:00
+WPN-0165,Pechora SAM System #87,Weapon,Active,Training Command,High,34.081927,78.311542,13.48,2025-01-05 19:32:00
+WPN-0166,Dragunov SVD Sniper #38,Weapon,Active,Sector 4 Outpost,Low,10.52024,84.460862,97.98,2025-02-26 09:55:00
+VEH-0220,AAD Missile Vehicle #90,Vehicle,Active,South Western Command,High,19.686951,79.374604,56.79,2025-12-06 05:30:00
+VEH-0221,ATGM Launcher Truck #47,Vehicle,Maintenance,Central Command HQ,Medium,34.438945,87.596883,17.76,2025-02-06 20:01:00
+VEH-0222,Nishant UAV Carrier #85,Vehicle,Active,Central Command HQ,Low,13.793286,91.469336,86.71,2026-02-08 22:38:00
+EQP-0160,Surveillance Drone #24,Equipment,Active,Training Command,High,30.181714,79.464369,26.45,2025-08-06 19:00:00
+WPN-0167,Spike ATGM #94,Weapon,Active,Sector 4 Outpost,Medium,20.360108,84.065738,39.86,2025-01-20 18:30:00
+EQP-0161,Field Radio Set #75,Equipment,Active,Western Command HQ,Low,28.024451,83.50263,86.64,2026-01-20 08:29:00
+WPN-0168,RPG-7 Launcher #79,Weapon,Active,Forward Base Alpha,High,28.300467,95.871715,12.42,2025-11-21 17:51:00
+WPN-0169,L70 AA Gun #07,Weapon,Inactive,Sector 4 Outpost,Low,21.752851,83.110899,49.58,2026-01-11 10:26:00
+VEH-0223,Pinaka MLRS #38,Vehicle,Active,Eastern Command HQ,High,29.340517,75.922629,64.78,2025-10-24 05:36:00
+VEH-0224,Pinaka MLRS #95,Vehicle,Active,Eastern Command HQ,Medium,12.480244,82.909489,85.89,2025-05-23 08:08:00
+WPN-0170,MRSAM Battery #33,Weapon,Active,Western Command HQ,High,14.690732,85.365449,19.36,2025-08-17 11:51:00
+VEH-0225,Kestrel IFV #63,Vehicle,Active,Sector 4 Outpost,Low,18.728352,70.905442,18.78,2026-02-25 04:53:00
+WPN-0171,ATAG Howitzer #99,Weapon,Active,Forward Base Alpha,High,25.801792,74.509417,74.76,2025-06-26 01:41:00
+VEH-0226,BRDM-2 Scout Car #07,Vehicle,Active,Training Command,Medium,17.732811,89.765291,76.48,2025-09-30 07:24:00
+WPN-0172,ATAG Howitzer #61,Weapon,Active,Sector 4 Outpost,Medium,10.784713,94.925842,47.64,2025-12-14 10:33:00
+WPN-0173,AK-203 Rifle #13,Weapon,Inactive,South Western Command,Medium,25.151654,87.083879,30.9,2025-05-19 08:51:00
+VEH-0227,ATGM Launcher Truck #60,Vehicle,Maintenance,Southern Command HQ,High,26.625356,90.459173,54.4,2025-12-13 22:11:00
+VEH-0228,T-90 Battle Tank #87,Vehicle,Active,Western Command HQ,Low,20.36997,83.470032,70.12,2025-06-29 07:46:00
+VEH-0229,Arjun MBT Mk-II #05,Vehicle,Active,Western Command HQ,Low,33.024131,87.213257,84.37,2025-11-03 20:07:00
+EQP-0162,Field Radio Set #12,Equipment,Maintenance,Central Command HQ,Medium,26.253471,94.147071,58.78,2025-04-05 03:44:00
+VEH-0230,Pinaka MLRS #60,Vehicle,Maintenance,Western Command HQ,High,21.38265,96.86455,78.09,2025-12-21 21:49:00
+EQP-0163,EOD Robot #21,Equipment,Maintenance,Eastern Command HQ,Low,19.687176,77.98066,10.71,2026-02-21 08:11:00
+WPN-0174,AAD Interceptor #26,Weapon,Active,Central Command HQ,High,22.309375,72.600369,78.03,2025-04-22 19:41:00
+VEH-0231,KA-226T Helicopter #92,Vehicle,Active,Northern Command HQ,Low,12.189896,89.235037,78.84,2025-01-10 15:09:00
+WPN-0175,AK-203 Rifle #05,Weapon,Maintenance,Eastern Command HQ,Low,27.301325,94.2816,59.59,2025-09-21 22:49:00
+WPN-0176,ATAG Howitzer #52,Weapon,Maintenance,Western Command HQ,High,15.920324,79.45608,70.48,2026-02-04 15:07:00
+WPN-0177,Pechora SAM System #46,Weapon,Active,Eastern Command HQ,Medium,11.824672,96.91495,66.47,2025-07-07 17:54:00
+EQP-0164,Field Radio Set #59,Equipment,Maintenance,Eastern Command HQ,High,15.374891,84.302551,96.91,2025-12-05 06:19:00
+WPN-0178,Pechora SAM System #14,Weapon,Active,South Western Command,Medium,12.5367,86.534551,74.86,2025-03-13 01:12:00
+VEH-0232,Kestrel IFV #63,Vehicle,Active,Sector 4 Outpost,High,17.885541,83.717291,84.25,2025-08-19 00:02:00
+VEH-0233,Light Strike Vehicle #93,Vehicle,Active,Western Command HQ,Low,29.870489,87.518518,48.55,2025-12-14 17:09:00
+EQP-0165,JTAC Laser Designator #10,Equipment,Active,Central Command HQ,Medium,26.191957,81.92976,92.21,2025-01-24 07:44:00
+WPN-0179,AK-203 Rifle #23,Weapon,Active,Eastern Command HQ,Low,21.44843,73.364648,61.15,2026-02-23 03:07:00
+WPN-0180,BRAHMOS Launcher #79,Weapon,Active,Southern Command HQ,Medium,18.596235,92.323035,75.1,2025-07-25 10:07:00
+EQP-0166,Surveillance Drone #70,Equipment,Active,Southern Command HQ,Low,24.734046,78.061856,16.47,2025-03-14 13:10:00
+WPN-0181,RPG-7 Launcher #22,Weapon,Active,Northern Command HQ,Low,12.899228,92.649951,63.18,2026-02-03 05:01:00
+EQP-0167,Field Radio Set #01,Equipment,Active,Western Command HQ,High,26.142139,93.777082,44.54,2026-02-18 15:44:00
+VEH-0234,Mi-17 Helicopter #82,Vehicle,Active,Forward Base Alpha,Medium,16.24209,73.474645,70.71,2025-11-02 05:45:00
+WPN-0182,INSAS Rifle #81,Weapon,Maintenance,Eastern Command HQ,Medium,20.550861,84.394746,23.23,2025-09-29 03:39:00
+VEH-0235,Kestrel IFV #60,Vehicle,Maintenance,Southern Command HQ,Medium,11.773656,71.711355,19.18,2026-03-09 15:31:00
+VEH-0236,BMP-2 Infantry Vehicle #07,Vehicle,Active,Eastern Command HQ,Low,20.932119,78.027397,81.49,2026-01-24 14:02:00
+VEH-0237,BMP-2 Infantry Vehicle #69,Vehicle,Active,Northern Command HQ,Medium,22.857689,70.519496,27.35,2025-08-16 18:37:00
+VEH-0238,Arjun MBT Mk-II #96,Vehicle,Maintenance,South Western Command,Low,29.195407,77.794768,14.32,2026-01-13 13:55:00
+VEH-0239,Kestrel IFV #10,Vehicle,Active,Forward Base Alpha,Low,31.871732,72.630826,93.15,2025-08-21 05:24:00
+VEH-0240,KA-226T Helicopter #93,Vehicle,Active,South Western Command,Medium,15.353061,72.125535,70.76,2025-01-31 08:08:00
+VEH-0241,KA-226T Helicopter #59,Vehicle,Active,South Western Command,Low,31.773815,85.703626,80.01,2025-11-23 19:57:00
+VEH-0242,Kestrel IFV #12,Vehicle,Active,Sector 4 Outpost,Medium,31.192777,74.668614,49.98,2025-08-25 08:00:00
+EQP-0168,GPS Tracker Module #32,Equipment,Active,Training Command,High,15.837759,94.933171,94.89,2025-10-21 00:26:00
+EQP-0169,Satellite Comm Unit #61,Equipment,Maintenance,Sector 4 Outpost,Low,20.716743,79.738124,81.92,2025-12-23 03:28:00
+WPN-0183,INSAS Rifle #72,Weapon,Maintenance,Training Command,Low,13.685088,76.930027,66.53,2025-02-16 00:30:00
+WPN-0184,Dragunov SVD Sniper #91,Weapon,Active,Northern Command HQ,Medium,21.630255,72.450782,71.8,2025-04-05 11:40:00
+WPN-0185,ZU-23 AA System #01,Weapon,Maintenance,Western Command HQ,Medium,31.942427,77.987825,8.11,2025-08-07 08:44:00
+EQP-0170,Power Generator 25kVA #74,Equipment,Maintenance,Western Command HQ,High,31.640334,89.469182,10.21,2025-12-12 11:56:00
+VEH-0243,ATGM Launcher Truck #47,Vehicle,Active,Northern Command HQ,Medium,19.294392,86.972921,71.96,2025-10-15 22:49:00
+VEH-0244,Light Strike Vehicle #31,Vehicle,Active,Forward Base Alpha,High,33.03955,85.033402,96.11,2025-04-18 23:48:00
+VEH-0245,LRSAM Launcher #35,Vehicle,Active,Training Command,Medium,11.80704,79.125193,47.98,2025-09-14 16:53:00
+VEH-0246,Pinaka MLRS #58,Vehicle,Active,Western Command HQ,Low,31.905677,81.549412,12.62,2025-04-02 09:04:00
+VEH-0247,Smerch MLRS #15,Vehicle,Maintenance,Forward Base Alpha,Low,31.499835,83.339598,64.59,2025-05-31 13:43:00
+WPN-0186,Dragunov SVD Sniper #61,Weapon,Active,Forward Base Alpha,High,25.972427,76.808229,10.98,2026-03-23 07:53:00
+EQP-0171,CBRN Detection Kit #43,Equipment,Active,South Western Command,High,26.005229,77.799733,61.37,2025-12-23 16:53:00
+WPN-0187,AAD Interceptor #39,Weapon,Active,Eastern Command HQ,Low,29.442425,74.963285,40.33,2025-05-28 01:09:00
+VEH-0248,KA-226T Helicopter #22,Vehicle,Active,Central Command HQ,High,23.3476,73.694995,21.66,2025-12-29 22:57:00
+WPN-0188,Dragunov SVD Sniper #21,Weapon,Active,Northern Command HQ,Medium,24.288604,81.065326,40.12,2025-04-16 17:45:00
+VEH-0249,Light Strike Vehicle #45,Vehicle,Active,Forward Base Alpha,High,33.911176,83.708824,16.54,2025-01-13 12:59:00
+WPN-0189,Dragunov SVD Sniper #59,Weapon,Inactive,Central Command HQ,Low,33.783604,84.065149,53.2,2025-11-28 22:18:00
+WPN-0190,MRSAM Battery #97,Weapon,Inactive,Central Command HQ,High,27.985051,94.785325,37.18,2025-02-27 23:30:00
+EQP-0172,Night Vision Goggles #87,Equipment,Active,Eastern Command HQ,Low,20.139118,92.464992,47.37,2025-02-17 10:03:00
+WPN-0191,Carl Gustav RR #75,Weapon,Active,Eastern Command HQ,Low,11.041168,83.84475,47.32,2025-12-10 02:32:00
+VEH-0250,Nishant UAV Carrier #41,Vehicle,Active,Sector 4 Outpost,Low,32.302727,78.790349,19.05,2026-03-14 13:23:00
+VEH-0251,T-90 Battle Tank #37,Vehicle,Active,Eastern Command HQ,Medium,31.483242,70.996561,74.15,2025-08-16 23:26:00
+EQP-0173,EOD Robot #21,Equipment,Maintenance,Training Command,High,32.014292,72.477679,60.78,2025-02-14 04:13:00
+VEH-0252,Light Strike Vehicle #09,Vehicle,Inactive,Training Command,Low,10.658853,86.705971,30.97,2025-03-31 17:29:00
+EQP-0174,Encrypted Laptop #18,Equipment,Active,Training Command,Medium,23.792806,69.703638,83.49,2026-03-04 18:19:00
+WPN-0192,Mortar 81mm #60,Weapon,Active,Northern Command HQ,Low,16.804249,95.746758,84.25,2025-08-30 03:41:00
+WPN-0193,MRSAM Battery #54,Weapon,Active,Southern Command HQ,Low,13.364512,76.400685,99.46,2025-02-04 19:47:00
+VEH-0253,Nishant UAV Carrier #73,Vehicle,Active,Eastern Command HQ,High,26.961908,96.266374,82.74,2025-07-11 16:46:00
+WPN-0194,Spike ATGM #34,Weapon,Active,Northern Command HQ,Low,18.172347,93.532042,17.87,2025-03-25 01:17:00
+VEH-0254,LRSAM Launcher #07,Vehicle,Active,Sector 4 Outpost,High,32.971608,83.145195,77.81,2025-04-04 03:38:00
+EQP-0175,Power Generator 25kVA #42,Equipment,Inactive,Eastern Command HQ,Medium,26.950649,88.117879,14.1,2025-10-24 11:52:00
+VEH-0255,Mi-17 Helicopter #67,Vehicle,Active,Forward Base Alpha,Medium,18.667514,94.457457,14.73,2025-03-21 16:14:00
+EQP-0176,Encrypted Laptop #72,Equipment,Active,Sector 4 Outpost,High,27.601131,88.514549,81.25,2025-08-02 14:58:00
+VEH-0256,Mi-17 Helicopter #03,Vehicle,Active,Eastern Command HQ,High,19.201646,91.785603,89.52,2025-11-02 16:48:00
+EQP-0177,Night Vision Goggles #91,Equipment,Active,Western Command HQ,Low,13.589147,88.285961,70.36,2025-06-07 04:13:00
+VEH-0257,BTR-80 APC #55,Vehicle,Maintenance,Western Command HQ,Low,10.951354,82.301265,45.97,2025-04-11 03:02:00
+EQP-0178,Power Generator 25kVA #76,Equipment,Active,Western Command HQ,Medium,11.538756,77.096905,5.98,2025-02-19 03:58:00
+WPN-0195,L70 AA Gun #26,Weapon,Active,South Western Command,Low,12.678704,92.607053,94.48,2025-10-24 11:22:00
+VEH-0258,Kestrel IFV #65,Vehicle,Active,Western Command HQ,High,28.817857,83.571904,73.0,2025-05-25 05:57:00
+EQP-0179,Satellite Comm Unit #93,Equipment,Active,Southern Command HQ,High,30.931123,82.029392,71.32,2025-04-05 14:43:00
+EQP-0180,Night Vision Goggles #46,Equipment,Inactive,Training Command,Low,22.842024,80.115972,77.33,2025-06-10 03:29:00
+VEH-0259,Mi-17 Helicopter #64,Vehicle,Maintenance,Eastern Command HQ,High,27.831278,70.844066,51.9,2025-07-17 09:29:00
+WPN-0196,MRSAM Battery #88,Weapon,Inactive,Forward Base Alpha,Low,23.793981,76.781796,86.26,2025-04-07 02:57:00
+EQP-0181,Field Hospital Unit #87,Equipment,Active,Northern Command HQ,High,22.299561,71.497399,46.62,2025-12-04 21:05:00
+VEH-0260,ATGM Launcher Truck #52,Vehicle,Maintenance,Western Command HQ,High,32.706968,96.36882,11.15,2025-04-12 10:12:00
+WPN-0197,ATAG Howitzer #16,Weapon,Active,Training Command,High,22.478643,90.297285,77.77,2025-10-31 08:48:00
+EQP-0182,CBRN Detection Kit #52,Equipment,Active,Training Command,Medium,22.773948,72.700162,48.19,2025-03-04 08:31:00
+WPN-0198,ZU-23 AA System #18,Weapon,Active,Northern Command HQ,Low,22.455238,69.262343,22.01,2025-11-06 21:20:00
+VEH-0261,BRDM-2 Scout Car #98,Vehicle,Active,Sector 4 Outpost,Medium,29.525554,74.255055,67.9,2025-09-09 16:16:00
+WPN-0199,BRAHMOS Launcher #70,Weapon,Active,Northern Command HQ,Medium,31.623016,71.895322,47.76,2026-03-13 12:28:00
+WPN-0200,AK-203 Rifle #23,Weapon,Active,Eastern Command HQ,High,14.439462,80.774412,34.68,2025-07-19 15:48:00
+VEH-0262,Nishant UAV Carrier #85,Vehicle,Active,Sector 4 Outpost,High,21.775641,84.524279,19.85,2025-01-29 12:16:00
+WPN-0201,ATAG Howitzer #79,Weapon,Maintenance,Eastern Command HQ,Medium,11.974175,85.328207,17.18,2025-07-07 11:51:00
+EQP-0183,Satellite Comm Unit #98,Equipment,Inactive,South Western Command,Medium,12.836401,78.336576,38.95,2025-06-29 01:42:00
+VEH-0263,Kestrel IFV #83,Vehicle,Active,Western Command HQ,High,12.072006,77.190005,37.07,2025-01-11 17:20:00
+VEH-0264,AAD Missile Vehicle #73,Vehicle,Active,Training Command,Medium,10.989655,81.886447,7.11,2025-06-12 12:36:00
+VEH-0265,BRDM-2 Scout Car #63,Vehicle,Active,Southern Command HQ,Medium,22.421554,91.62653,68.4,2025-03-27 19:19:00
+VEH-0266,AAD Missile Vehicle #26,Vehicle,Active,Western Command HQ,High,15.637923,76.05692,33.25,2025-10-21 12:51:00
+VEH-0267,BTR-80 APC #92,Vehicle,Maintenance,Western Command HQ,High,18.584113,70.417189,81.11,2025-09-01 13:13:00
+VEH-0268,BTR-80 APC #84,Vehicle,Maintenance,Sector 4 Outpost,Medium,20.889852,83.888506,24.01,2025-07-25 08:39:00
+WPN-0202,ZU-23 AA System #98,Weapon,Active,Northern Command HQ,High,27.379959,93.087229,59.8,2025-04-20 21:52:00
+EQP-0184,Field Hospital Unit #35,Equipment,Inactive,Sector 4 Outpost,High,30.966592,94.344821,93.79,2026-01-08 20:03:00
+WPN-0203,Bofors FH-77 Gun #60,Weapon,Active,Central Command HQ,High,26.947359,77.057857,46.36,2025-06-13 02:40:00
+VEH-0269,AAD Missile Vehicle #35,Vehicle,Maintenance,Central Command HQ,Medium,26.984518,75.2297,27.66,2025-03-18 06:01:00
+VEH-0270,Pinaka MLRS #60,Vehicle,Active,Training Command,Medium,26.026129,69.554606,20.14,2025-03-11 00:16:00
+EQP-0185,EOD Robot #85,Equipment,Active,Northern Command HQ,High,22.160207,69.067399,86.66,2025-02-12 10:38:00
+VEH-0271,BTR-80 APC #53,Vehicle,Inactive,Western Command HQ,Medium,33.135891,89.140682,18.35,2025-02-27 18:47:00
+WPN-0204,INSAS Rifle #67,Weapon,Maintenance,Sector 4 Outpost,Medium,22.414826,71.07209,61.98,2026-01-31 10:21:00
+EQP-0186,GPS Tracker Module #50,Equipment,Maintenance,Southern Command HQ,Medium,15.732201,71.544199,25.34,2025-05-21 14:26:00
+VEH-0272,BMP-2 Infantry Vehicle #63,Vehicle,Active,Western Command HQ,Medium,23.597881,82.033343,28.4,2025-05-23 04:23:00
+WPN-0205,Bofors FH-77 Gun #40,Weapon,Active,Northern Command HQ,High,26.393362,95.314176,70.61,2026-02-08 21:15:00
+VEH-0273,ATGM Launcher Truck #40,Vehicle,Active,South Western Command,High,13.42929,93.208159,86.48,2025-07-18 00:58:00
+EQP-0187,Bridging Equipment #33,Equipment,Active,Southern Command HQ,Medium,15.549276,93.872032,92.01,2025-11-20 10:56:00
+EQP-0188,CBRN Detection Kit #53,Equipment,Maintenance,Eastern Command HQ,Low,30.256747,95.304119,49.75,2025-07-31 10:45:00
+WPN-0206,Pechora SAM System #13,Weapon,Maintenance,Eastern Command HQ,High,12.092814,80.49481,74.28,2025-10-08 23:20:00
+WPN-0207,AK-203 Rifle #98,Weapon,Active,Central Command HQ,High,21.141719,86.771316,5.29,2025-04-13 20:19:00
+VEH-0274,BTR-80 APC #15,Vehicle,Active,Sector 4 Outpost,High,33.77195,92.172709,77.5,2026-03-10 19:43:00
+WPN-0208,Bofors FH-77 Gun #58,Weapon,Active,Central Command HQ,Medium,14.663497,85.401082,36.12,2025-05-25 06:05:00
+WPN-0209,Dragunov SVD Sniper #51,Weapon,Inactive,Southern Command HQ,Low,33.254621,94.808702,66.48,2025-11-17 07:58:00
+VEH-0275,KA-226T Helicopter #26,Vehicle,Active,Central Command HQ,Low,20.124838,80.723746,29.71,2025-02-15 11:10:00
+EQP-0189,Field Radio Set #02,Equipment,Maintenance,Training Command,Medium,30.354179,82.583247,26.33,2025-04-15 06:55:00
+EQP-0190,EOD Robot #37,Equipment,Maintenance,Training Command,Low,20.851406,74.38827,25.48,2026-02-26 09:46:00
+WPN-0210,ATAG Howitzer #24,Weapon,Active,Central Command HQ,Low,17.464631,75.961285,63.68,2025-05-08 11:37:00
+WPN-0211,AAD Interceptor #11,Weapon,Active,Central Command HQ,Medium,33.88558,79.830309,25.16,2025-07-16 22:27:00
+EQP-0191,EOD Robot #10,Equipment,Active,Northern Command HQ,Low,18.488701,75.192981,91.28,2025-11-07 21:51:00
+WPN-0212,Mortar 81mm #06,Weapon,Active,Sector 4 Outpost,High,19.642504,96.35943,68.77,2025-03-09 17:02:00
+WPN-0213,MRSAM Battery #22,Weapon,Active,South Western Command,Medium,13.666069,77.543546,55.39,2025-03-14 08:07:00
+VEH-0276,Mi-17 Helicopter #64,Vehicle,Inactive,Eastern Command HQ,High,19.154213,80.757452,90.77,2025-05-15 19:53:00
+EQP-0192,EOD Robot #67,Equipment,Active,Central Command HQ,Medium,28.184862,82.501331,95.25,2025-10-12 21:40:00
+EQP-0193,Satellite Comm Unit #25,Equipment,Active,Southern Command HQ,Low,11.360694,75.916383,72.07,2025-08-12 03:57:00
+EQP-0194,Satellite Comm Unit #57,Equipment,Active,Sector 4 Outpost,Medium,21.486233,71.70599,73.38,2025-03-17 03:22:00
+VEH-0277,Pinaka MLRS #24,Vehicle,Maintenance,Sector 4 Outpost,Medium,24.017937,87.399424,25.18,2025-01-03 16:49:00
+WPN-0214,ATAG Howitzer #10,Weapon,Active,Forward Base Alpha,High,12.763325,77.866747,32.01,2025-12-15 03:25:00
+VEH-0278,BRDM-2 Scout Car #42,Vehicle,Active,Western Command HQ,Medium,30.436781,87.296871,48.14,2025-05-18 19:42:00
+VEH-0279,BMP-2 Infantry Vehicle #84,Vehicle,Active,Forward Base Alpha,Medium,33.238042,96.994902,91.15,2026-02-13 18:08:00
+VEH-0280,BMP-2 Infantry Vehicle #83,Vehicle,Active,Northern Command HQ,High,12.197378,95.629155,41.23,2025-07-24 08:11:00
+VEH-0281,ATGM Launcher Truck #12,Vehicle,Active,Southern Command HQ,Low,19.82407,79.968293,66.48,2025-12-01 04:07:00
+VEH-0282,AAD Missile Vehicle #95,Vehicle,Maintenance,Eastern Command HQ,High,24.984327,78.732761,14.13,2025-07-08 16:12:00
+WPN-0215,Pechora SAM System #50,Weapon,Active,Training Command,Low,28.655775,91.613339,63.32,2025-08-11 20:27:00
+VEH-0283,Light Strike Vehicle #60,Vehicle,Maintenance,Central Command HQ,Medium,23.154689,86.945924,12.98,2025-08-28 13:05:00
+EQP-0195,Field Hospital Unit #39,Equipment,Active,Central Command HQ,High,32.169687,92.483832,54.69,2025-06-01 18:03:00
+WPN-0216,Pechora SAM System #06,Weapon,Active,Sector 4 Outpost,Medium,20.412466,81.74271,73.43,2026-02-21 08:22:00
+VEH-0284,BTR-80 APC #99,Vehicle,Active,Western Command HQ,High,26.37788,73.617238,22.31,2025-07-21 01:05:00
+WPN-0217,Mortar 81mm #39,Weapon,Active,Forward Base Alpha,High,21.29875,91.523271,37.43,2026-03-23 05:13:00
+VEH-0285,Smerch MLRS #87,Vehicle,Active,Sector 4 Outpost,Low,10.64033,71.82533,21.31,2025-09-02 14:44:00
+WPN-0218,ZU-23 AA System #96,Weapon,Active,Forward Base Alpha,Medium,25.343985,96.256774,39.27,2025-12-11 22:43:00
+VEH-0286,Pinaka MLRS #12,Vehicle,Active,Northern Command HQ,Low,13.1859,68.95273,97.2,2026-03-16 00:13:00
+WPN-0219,Dragunov SVD Sniper #84,Weapon,Active,Sector 4 Outpost,Low,12.566245,90.437053,19.08,2025-08-05 00:07:00
+VEH-0287,Mi-17 Helicopter #95,Vehicle,Maintenance,Forward Base Alpha,Medium,10.971067,81.311214,28.05,2025-05-31 18:53:00
+EQP-0196,Satellite Comm Unit #43,Equipment,Active,Training Command,Medium,30.86679,89.506732,61.6,2025-10-11 09:02:00
+WPN-0220,AAD Interceptor #66,Weapon,Active,Forward Base Alpha,Low,27.642968,83.556801,45.09,2025-06-11 17:04:00
+VEH-0288,AAD Missile Vehicle #61,Vehicle,Active,South Western Command,Medium,27.240347,69.092997,32.36,2025-04-09 15:22:00
+WPN-0221,RPG-7 Launcher #29,Weapon,Active,South Western Command,High,30.982891,88.883176,49.5,2025-05-31 23:45:00
+VEH-0289,AAD Missile Vehicle #87,Vehicle,Maintenance,South Western Command,Medium,29.694121,92.569142,64.08,2025-05-25 22:47:00
+VEH-0290,Nishant UAV Carrier #17,Vehicle,Active,Central Command HQ,High,22.312458,91.11425,94.59,2025-09-10 09:15:00
+VEH-0291,BMP-2 Infantry Vehicle #03,Vehicle,Active,Eastern Command HQ,Medium,26.746269,73.479372,86.65,2025-09-15 01:51:00
+VEH-0292,AAD Missile Vehicle #15,Vehicle,Active,Western Command HQ,High,15.878295,75.847931,37.33,2025-07-01 01:49:00
+EQP-0197,EOD Robot #20,Equipment,Maintenance,Sector 4 Outpost,High,26.567661,88.63254,93.03,2025-08-13 14:53:00
+EQP-0198,Field Radio Set #79,Equipment,Active,Western Command HQ,High,11.507266,71.504216,64.84,2026-03-22 06:58:00
+VEH-0293,Pinaka MLRS #91,Vehicle,Active,Sector 4 Outpost,Medium,28.081245,71.329886,66.47,2025-06-21 04:07:00
+EQP-0199,Field Hospital Unit #54,Equipment,Maintenance,Northern Command HQ,Low,30.535521,81.999405,32.24,2025-03-29 02:17:00
+VEH-0294,AAD Missile Vehicle #47,Vehicle,Active,Southern Command HQ,Low,28.57695,83.595033,79.79,2025-03-12 13:26:00
+EQP-0200,Bridging Equipment #59,Equipment,Inactive,Sector 4 Outpost,High,19.182585,69.348243,18.83,2025-01-06 22:51:00
+WPN-0222,INSAS Rifle #11,Weapon,Active,Training Command,Low,20.917735,79.708089,8.52,2025-11-25 04:57:00
+WPN-0223,ZU-23 AA System #92,Weapon,Maintenance,Sector 4 Outpost,Medium,20.563327,93.744811,71.58,2026-03-24 09:46:00
+EQP-0201,Bridging Equipment #45,Equipment,Active,Eastern Command HQ,High,25.149626,72.685562,43.37,2025-11-26 06:56:00
+WPN-0224,BRAHMOS Launcher #80,Weapon,Maintenance,South Western Command,High,20.208137,74.122929,33.65,2025-01-19 17:21:00
+VEH-0295,Mi-17 Helicopter #67,Vehicle,Inactive,Eastern Command HQ,Low,12.72767,84.225897,54.53,2026-01-23 20:10:00
+VEH-0296,Smerch MLRS #31,Vehicle,Maintenance,Eastern Command HQ,High,20.645901,82.900326,74.54,2026-03-07 11:16:00
+WPN-0225,Bofors FH-77 Gun #16,Weapon,Active,Western Command HQ,Medium,17.651067,89.500473,48.05,2025-05-01 23:37:00
+WPN-0226,Pechora SAM System #81,Weapon,Maintenance,Southern Command HQ,Medium,17.680839,87.507288,82.43,2025-10-21 21:08:00
+EQP-0202,Power Generator 25kVA #95,Equipment,Active,South Western Command,High,24.476857,91.951018,39.32,2025-02-20 04:45:00
+WPN-0227,ATAG Howitzer #11,Weapon,Active,Training Command,Low,21.930074,81.215676,40.08,2025-09-27 12:37:00
+WPN-0228,BRAHMOS Launcher #51,Weapon,Inactive,Forward Base Alpha,High,20.662133,81.042279,93.45,2025-09-08 23:26:00
+EQP-0203,Night Vision Goggles #65,Equipment,Active,Forward Base Alpha,Low,33.732763,83.125786,55.27,2025-12-22 06:29:00
+WPN-0229,Mortar 81mm #21,Weapon,Inactive,South Western Command,Low,24.938405,80.145666,16.48,2025-10-20 09:02:00
+WPN-0230,INSAS Rifle #48,Weapon,Active,South Western Command,Medium,17.555551,69.297367,18.57,2026-02-06 18:26:00
+VEH-0297,Pinaka MLRS #37,Vehicle,Active,Forward Base Alpha,Low,13.43587,78.436495,87.69,2025-08-02 15:36:00
+VEH-0298,KA-226T Helicopter #44,Vehicle,Maintenance,Forward Base Alpha,High,30.508403,72.285074,18.16,2025-11-22 14:48:00
+WPN-0231,AAD Interceptor #20,Weapon,Maintenance,South Western Command,Low,29.695479,87.438316,43.91,2025-04-30 12:21:00
+WPN-0232,ZU-23 AA System #57,Weapon,Maintenance,Western Command HQ,Low,27.473007,84.801852,80.64,2025-12-29 09:35:00
+WPN-0233,ZU-23 AA System #72,Weapon,Active,Sector 4 Outpost,High,28.682764,95.782845,54.57,2026-01-20 15:32:00
+EQP-0204,Field Radio Set #85,Equipment,Inactive,Central Command HQ,Low,17.099101,74.365442,83.82,2026-03-06 18:28:00
+VEH-0299,Light Strike Vehicle #52,Vehicle,Active,Forward Base Alpha,Low,18.658957,73.644478,7.29,2025-09-28 10:24:00
+VEH-0300,BRDM-2 Scout Car #13,Vehicle,Active,Eastern Command HQ,Low,14.884054,90.396684,19.65,2025-07-28 21:10:00
+VEH-0301,Light Strike Vehicle #24,Vehicle,Active,Northern Command HQ,Medium,19.858553,77.621182,44.22,2025-06-15 08:24:00
+EQP-0205,Bridging Equipment #16,Equipment,Active,Southern Command HQ,High,24.564698,82.549914,76.48,2025-07-17 03:17:00
+VEH-0302,KA-226T Helicopter #71,Vehicle,Active,Forward Base Alpha,Low,20.279851,75.161603,89.18,2025-05-18 17:37:00
+WPN-0234,Carl Gustav RR #98,Weapon,Active,Central Command HQ,Medium,24.137895,81.210494,85.4,2025-09-14 06:50:00
+EQP-0206,Mine Detector #70,Equipment,Inactive,Southern Command HQ,High,33.362703,95.898535,57.74,2025-01-22 00:52:00
+WPN-0235,Spike ATGM #80,Weapon,Active,Central Command HQ,Low,11.944201,94.771605,30.96,2025-05-09 21:24:00
+EQP-0207,Tactical Tent System #81,Equipment,Active,Sector 4 Outpost,Medium,11.591634,89.566714,58.49,2025-06-03 02:25:00
+WPN-0236,Spike ATGM #18,Weapon,Maintenance,Eastern Command HQ,Medium,15.560404,82.887377,81.2,2025-12-16 10:40:00
+VEH-0303,KA-226T Helicopter #35,Vehicle,Active,South Western Command,Medium,15.554973,95.831291,36.2,2025-12-21 04:41:00
+EQP-0208,Surveillance Drone #61,Equipment,Active,Northern Command HQ,High,14.664864,84.340034,71.17,2025-09-08 12:34:00
+VEH-0304,BTR-80 APC #69,Vehicle,Active,Forward Base Alpha,High,13.461974,96.203112,40.76,2025-11-04 11:24:00
+VEH-0305,T-90 Battle Tank #16,Vehicle,Active,Southern Command HQ,Medium,10.724719,89.679617,77.05,2025-12-15 22:22:00
+VEH-0306,Pinaka MLRS #92,Vehicle,Active,Forward Base Alpha,Medium,11.383105,82.545879,71.88,2025-11-07 06:00:00
+VEH-0307,ATGM Launcher Truck #15,Vehicle,Maintenance,Sector 4 Outpost,Medium,14.59145,74.022452,75.19,2025-12-11 21:38:00
+WPN-0237,INSAS Rifle #76,Weapon,Active,Western Command HQ,Low,16.730988,84.742244,26.66,2025-09-25 23:50:00
+VEH-0308,T-90 Battle Tank #89,Vehicle,Maintenance,Eastern Command HQ,High,23.942783,81.436895,94.1,2025-11-25 21:41:00
+VEH-0309,Light Strike Vehicle #56,Vehicle,Maintenance,Training Command,Medium,13.421225,83.271415,52.08,2025-09-22 01:56:00
+EQP-0209,Satellite Comm Unit #36,Equipment,Inactive,Sector 4 Outpost,Medium,18.089807,79.667978,36.8,2026-03-27 18:51:00
+VEH-0310,Kestrel IFV #89,Vehicle,Active,Western Command HQ,Low,15.225044,77.882902,10.97,2025-11-17 03:01:00
+WPN-0238,BRAHMOS Launcher #04,Weapon,Active,South Western Command,Medium,16.431686,81.996931,96.09,2026-03-03 01:52:00
+VEH-0311,Kestrel IFV #10,Vehicle,Maintenance,Forward Base Alpha,Low,25.50837,84.999632,13.13,2025-02-01 01:24:00
+VEH-0312,BTR-80 APC #17,Vehicle,Active,Forward Base Alpha,Low,17.735306,86.346279,11.25,2025-12-13 01:35:00
+VEH-0313,ATGM Launcher Truck #52,Vehicle,Active,Training Command,Low,31.249986,90.943032,64.28,2025-08-21 12:29:00
+EQP-0210,Bridging Equipment #80,Equipment,Active,South Western Command,High,33.002036,90.81348,48.14,2025-06-18 18:12:00
+VEH-0314,T-90 Battle Tank #77,Vehicle,Maintenance,Southern Command HQ,High,13.523559,83.003593,38.76,2025-09-04 23:39:00
+WPN-0239,Carl Gustav RR #18,Weapon,Maintenance,Northern Command HQ,Low,17.980005,80.921672,96.18,2026-01-22 11:19:00
+WPN-0240,RPG-7 Launcher #19,Weapon,Active,Eastern Command HQ,High,18.729608,79.011655,5.77,2025-10-28 21:43:00
+VEH-0315,Kestrel IFV #65,Vehicle,Maintenance,Sector 4 Outpost,Low,20.629467,74.069103,24.04,2025-04-14 02:21:00
+VEH-0316,Nishant UAV Carrier #89,Vehicle,Maintenance,Forward Base Alpha,High,27.117932,92.782247,58.78,2025-06-21 19:19:00
+WPN-0241,Dragunov SVD Sniper #14,Weapon,Active,Northern Command HQ,Medium,15.765741,68.605367,26.19,2025-04-28 14:39:00
+VEH-0317,Nishant UAV Carrier #95,Vehicle,Maintenance,South Western Command,High,19.521883,79.908908,83.48,2025-01-04 11:00:00
+VEH-0318,T-90 Battle Tank #72,Vehicle,Active,Eastern Command HQ,Medium,15.165683,85.192062,77.73,2025-01-23 00:12:00
+VEH-0319,HAL Dhruv Chopper #29,Vehicle,Inactive,Central Command HQ,Medium,30.84082,75.509981,23.62,2025-04-01 08:58:00
+VEH-0320,Mi-17 Helicopter #49,Vehicle,Maintenance,Western Command HQ,Medium,32.966739,77.194563,27.81,2026-02-19 11:42:00
+VEH-0321,AAD Missile Vehicle #92,Vehicle,Active,Central Command HQ,Low,29.577555,73.962917,40.93,2025-07-11 10:38:00
+WPN-0242,ZU-23 AA System #32,Weapon,Inactive,Southern Command HQ,High,17.560386,72.734157,28.48,2025-11-19 08:55:00
+VEH-0322,Nishant UAV Carrier #27,Vehicle,Maintenance,Forward Base Alpha,High,25.257275,73.271856,41.87,2025-11-27 16:23:00
+WPN-0243,AAD Interceptor #23,Weapon,Active,South Western Command,High,27.168232,88.896021,52.01,2025-05-18 18:25:00
+WPN-0244,BRAHMOS Launcher #75,Weapon,Active,Southern Command HQ,Low,31.977231,81.384282,27.27,2025-04-22 09:27:00
+EQP-0211,Surveillance Drone #21,Equipment,Inactive,South Western Command,Medium,23.713247,72.328414,12.98,2025-08-16 16:22:00
+VEH-0323,BMP-2 Infantry Vehicle #60,Vehicle,Active,South Western Command,Medium,21.327629,80.826411,39.91,2025-09-12 10:17:00
+VEH-0324,HAL Dhruv Chopper #57,Vehicle,Active,Western Command HQ,Medium,32.13542,76.893758,52.67,2025-10-07 20:05:00
+EQP-0212,Bridging Equipment #30,Equipment,Active,Western Command HQ,Medium,11.418753,74.208738,23.68,2025-06-18 08:19:00
+EQP-0213,Encrypted Laptop #88,Equipment,Maintenance,Southern Command HQ,High,24.996817,72.429156,86.22,2026-01-02 23:34:00
+EQP-0214,Satellite Comm Unit #99,Equipment,Active,South Western Command,Medium,33.19956,91.923048,76.99,2025-01-07 15:41:00
+WPN-0245,BRAHMOS Launcher #20,Weapon,Maintenance,Southern Command HQ,Low,27.860061,74.481438,27.2,2025-10-28 17:48:00
+WPN-0246,Spike ATGM #60,Weapon,Active,Western Command HQ,Medium,30.79924,80.7206,94.48,2025-08-02 06:28:00
+WPN-0247,RPG-7 Launcher #04,Weapon,Active,Central Command HQ,Medium,33.140496,68.775913,81.99,2026-03-04 11:21:00
+VEH-0325,AAD Missile Vehicle #88,Vehicle,Maintenance,Sector 4 Outpost,Medium,18.325908,69.162335,79.61,2025-03-13 04:21:00
+WPN-0248,BRAHMOS Launcher #78,Weapon,Inactive,Training Command,Medium,15.400911,79.63313,55.78,2025-04-07 15:06:00
+VEH-0326,KA-226T Helicopter #82,Vehicle,Inactive,Western Command HQ,Low,13.003516,84.257843,8.05,2025-12-19 19:31:00
+VEH-0327,Arjun MBT Mk-II #09,Vehicle,Inactive,Training Command,Medium,15.441415,76.796508,54.82,2025-08-21 01:23:00
+WPN-0249,Dragunov SVD Sniper #42,Weapon,Maintenance,Training Command,Medium,14.268851,71.656203,55.96,2025-09-02 23:04:00
+VEH-0328,Arjun MBT Mk-II #17,Vehicle,Inactive,Eastern Command HQ,Medium,30.129506,87.44659,20.08,2025-10-22 09:37:00
+VEH-0329,KA-226T Helicopter #36,Vehicle,Active,Central Command HQ,Medium,12.035281,79.878252,81.72,2025-09-27 10:58:00
+WPN-0250,AAD Interceptor #59,Weapon,Active,Northern Command HQ,High,12.686464,86.919525,92.3,2025-06-27 22:53:00
+EQP-0215,EOD Robot #51,Equipment,Active,Central Command HQ,Medium,16.479236,94.148992,74.66,2025-08-23 12:58:00
+WPN-0251,Mortar 81mm #73,Weapon,Active,Northern Command HQ,Low,31.753004,73.001068,88.84,2025-10-03 09:42:00
+EQP-0216,GPS Tracker Module #93,Equipment,Maintenance,Southern Command HQ,Medium,20.370676,90.213033,16.52,2025-07-08 02:48:00
+VEH-0330,Light Strike Vehicle #53,Vehicle,Active,Eastern Command HQ,Low,22.64555,81.671773,11.95,2025-12-22 21:47:00
+WPN-0252,Bofors FH-77 Gun #96,Weapon,Active,Southern Command HQ,Medium,11.406592,75.642263,72.36,2025-03-11 10:42:00
+EQP-0217,Field Hospital Unit #60,Equipment,Active,Sector 4 Outpost,High,16.315047,95.575525,18.32,2026-02-25 08:53:00
+VEH-0331,T-90 Battle Tank #78,Vehicle,Active,Eastern Command HQ,Low,23.331692,79.639211,12.37,2026-01-26 00:43:00
+VEH-0332,KA-226T Helicopter #46,Vehicle,Active,Northern Command HQ,High,23.275171,81.098657,9.54,2025-11-22 16:41:00
+WPN-0253,ZU-23 AA System #14,Weapon,Active,Eastern Command HQ,Medium,11.757966,68.632973,78.38,2026-01-28 06:59:00
+VEH-0333,Kestrel IFV #26,Vehicle,Active,Training Command,Low,34.242975,78.107824,23.25,2025-12-09 02:14:00
+EQP-0218,Field Radio Set #86,Equipment,Active,Central Command HQ,Low,20.47632,71.568989,36.08,2025-10-15 20:12:00
+WPN-0254,Pechora SAM System #70,Weapon,Active,Training Command,Low,16.077795,71.517731,35.72,2025-01-08 12:41:00
+VEH-0334,ATGM Launcher Truck #28,Vehicle,Active,Western Command HQ,High,30.062037,87.023432,40.05,2025-02-04 06:26:00
+VEH-0335,Nishant UAV Carrier #14,Vehicle,Maintenance,Central Command HQ,Medium,33.516833,85.596214,98.23,2025-12-23 12:43:00
+EQP-0219,Encrypted Laptop #89,Equipment,Active,Central Command HQ,High,28.781191,88.097315,97.91,2025-12-08 15:04:00
+VEH-0336,KA-226T Helicopter #49,Vehicle,Active,Southern Command HQ,High,24.599245,96.668855,27.1,2025-11-12 03:19:00
+VEH-0337,AAD Missile Vehicle #97,Vehicle,Active,Western Command HQ,Low,13.801332,82.713705,24.19,2025-07-12 06:41:00
+VEH-0338,KA-226T Helicopter #95,Vehicle,Inactive,Central Command HQ,Medium,18.120928,90.92867,8.76,2026-02-10 13:41:00
+EQP-0220,Encrypted Laptop #04,Equipment,Active,South Western Command,Medium,16.313976,83.870385,91.13,2025-12-07 07:51:00
+WPN-0255,Mortar 81mm #29,Weapon,Active,Training Command,High,18.219288,81.107285,5.57,2026-03-22 15:04:00
+EQP-0221,Satellite Comm Unit #82,Equipment,Inactive,Southern Command HQ,Low,12.702225,85.389974,83.97,2025-04-15 07:32:00
+VEH-0339,KA-226T Helicopter #40,Vehicle,Active,Southern Command HQ,Low,20.676403,85.76676,33.79,2025-10-23 14:40:00
+VEH-0340,Nishant UAV Carrier #11,Vehicle,Inactive,South Western Command,Medium,19.56522,81.915334,45.16,2025-11-09 23:27:00
+EQP-0222,Tactical Tent System #62,Equipment,Active,Training Command,Medium,30.997013,90.127462,92.55,2025-11-01 17:09:00
+WPN-0256,Dragunov SVD Sniper #33,Weapon,Active,Eastern Command HQ,Medium,17.297418,84.52105,50.68,2025-06-20 04:45:00
+WPN-0257,Dragunov SVD Sniper #25,Weapon,Active,Sector 4 Outpost,High,27.908289,82.506431,92.94,2025-07-22 23:23:00
+VEH-0341,Pinaka MLRS #83,Vehicle,Inactive,Western Command HQ,Medium,31.73999,96.785465,16.83,2025-10-17 05:12:00
+EQP-0223,EOD Robot #99,Equipment,Inactive,South Western Command,High,27.519083,86.596923,39.98,2025-01-30 20:24:00
+EQP-0224,GPS Tracker Module #32,Equipment,Active,Northern Command HQ,Medium,25.642865,87.77813,71.26,2025-11-27 04:16:00
+WPN-0258,ZU-23 AA System #19,Weapon,Active,Central Command HQ,Low,13.301535,71.130715,72.6,2025-07-16 12:45:00
+WPN-0259,Pechora SAM System #11,Weapon,Active,Southern Command HQ,Medium,14.479767,80.665837,70.72,2025-09-14 17:42:00
+EQP-0225,Surveillance Drone #40,Equipment,Maintenance,Western Command HQ,Low,25.768326,90.635697,37.72,2025-03-15 08:47:00
+VEH-0342,ATGM Launcher Truck #90,Vehicle,Active,Central Command HQ,Medium,10.537886,70.490483,71.15,2025-09-26 13:41:00
+VEH-0343,AAD Missile Vehicle #22,Vehicle,Active,Central Command HQ,High,13.723969,82.364431,52.75,2025-02-26 14:36:00
+EQP-0226,Night Vision Goggles #26,Equipment,Active,Central Command HQ,Low,16.724446,94.214789,43.84,2025-11-17 19:06:00
+EQP-0227,Night Vision Goggles #11,Equipment,Active,Training Command,Low,17.142293,78.25133,60.64,2025-09-02 15:43:00
+EQP-0228,Satellite Comm Unit #08,Equipment,Active,Northern Command HQ,High,24.478691,96.647137,14.2,2025-09-25 00:24:00
+WPN-0260,BRAHMOS Launcher #35,Weapon,Inactive,Forward Base Alpha,Medium,25.004917,78.091681,69.78,2025-06-25 10:52:00
+VEH-0344,LRSAM Launcher #86,Vehicle,Active,Northern Command HQ,Medium,31.453858,91.478701,5.29,2026-03-22 22:25:00
+EQP-0229,Bridging Equipment #18,Equipment,Active,Western Command HQ,High,17.207221,88.429042,82.43,2025-07-08 14:39:00
+WPN-0261,Spike ATGM #61,Weapon,Active,Southern Command HQ,Low,34.168354,95.790094,82.2,2025-01-09 20:23:00
+EQP-0230,Encrypted Laptop #95,Equipment,Active,Forward Base Alpha,Low,25.062312,79.904708,63.2,2025-02-11 11:27:00
+EQP-0231,Bridging Equipment #61,Equipment,Inactive,Western Command HQ,High,19.736605,85.804454,72.63,2026-03-22 16:56:00
+WPN-0262,Spike ATGM #92,Weapon,Active,Central Command HQ,Medium,29.623698,77.088427,68.94,2025-10-08 14:10:00
+EQP-0232,Field Radio Set #62,Equipment,Maintenance,Southern Command HQ,Low,15.57938,89.967697,67.68,2025-02-15 03:27:00
+EQP-0233,Satellite Comm Unit #21,Equipment,Inactive,South Western Command,Medium,28.891412,74.780717,29.47,2025-09-01 21:07:00
+WPN-0263,Pechora SAM System #69,Weapon,Active,Forward Base Alpha,Low,29.592971,77.984832,26.26,2025-10-22 19:04:00
+WPN-0264,ATAG Howitzer #92,Weapon,Maintenance,Training Command,High,25.910453,84.514148,86.33,2026-02-18 07:14:00
+VEH-0345,Pinaka MLRS #12,Vehicle,Active,South Western Command,High,24.712812,73.862457,94.49,2025-10-21 11:08:00
+EQP-0234,Water Purifier #74,Equipment,Maintenance,Eastern Command HQ,Low,24.661435,73.910944,41.87,2025-08-05 10:49:00
+VEH-0346,Mi-17 Helicopter #67,Vehicle,Maintenance,Southern Command HQ,Low,19.987497,83.841349,48.76,2025-03-16 09:53:00
+VEH-0347,KA-226T Helicopter #19,Vehicle,Active,Central Command HQ,High,26.468417,91.336815,71.78,2025-11-03 10:19:00
+WPN-0265,Mortar 81mm #16,Weapon,Active,Forward Base Alpha,High,30.388495,82.608227,71.89,2025-07-12 01:51:00
+VEH-0348,Arjun MBT Mk-II #94,Vehicle,Inactive,Southern Command HQ,High,28.157414,94.809999,78.72,2026-03-15 15:46:00
+VEH-0349,HAL Dhruv Chopper #03,Vehicle,Active,South Western Command,Medium,26.769568,96.723958,76.98,2025-07-20 02:33:00
+EQP-0235,EOD Robot #90,Equipment,Inactive,Sector 4 Outpost,Medium,12.83567,77.71743,80.17,2026-03-20 01:54:00
+EQP-0236,EOD Robot #59,Equipment,Maintenance,Central Command HQ,Medium,27.202933,76.795825,18.76,2025-04-22 23:12:00
+EQP-0237,Satellite Comm Unit #47,Equipment,Maintenance,Western Command HQ,High,29.351982,92.965277,40.77,2025-08-07 21:53:00
+VEH-0350,BMP-2 Infantry Vehicle #13,Vehicle,Active,Forward Base Alpha,Low,33.181517,71.844385,53.97,2025-06-23 18:27:00
+EQP-0238,CBRN Detection Kit #93,Equipment,Active,Northern Command HQ,Low,16.28053,82.425838,70.36,2025-03-30 20:47:00
+VEH-0351,BTR-80 APC #60,Vehicle,Maintenance,Training Command,Medium,25.676004,81.185871,6.1,2025-03-01 02:07:00
+WPN-0266,ZU-23 AA System #66,Weapon,Active,Forward Base Alpha,Medium,27.14942,71.194767,61.32,2025-07-16 15:41:00
+EQP-0239,EOD Robot #74,Equipment,Active,South Western Command,Low,27.630436,93.072999,56.06,2025-07-27 22:01:00
+VEH-0352,Nishant UAV Carrier #09,Vehicle,Active,Sector 4 Outpost,High,30.151863,87.073469,76.58,2025-04-17 21:57:00
+VEH-0353,HAL Dhruv Chopper #01,Vehicle,Active,South Western Command,Low,11.439436,84.889809,67.0,2025-02-14 17:16:00
+EQP-0240,Satellite Comm Unit #11,Equipment,Inactive,Sector 4 Outpost,Medium,19.225431,84.016174,45.19,2025-12-03 00:15:00
+VEH-0354,Pinaka MLRS #85,Vehicle,Active,Central Command HQ,High,22.270628,77.418677,91.52,2025-06-30 19:34:00
+WPN-0267,Mortar 81mm #13,Weapon,Maintenance,Northern Command HQ,Low,11.381615,72.537519,86.33,2025-04-21 04:38:00
+WPN-0268,L70 AA Gun #46,Weapon,Active,Training Command,Low,23.696367,75.929222,66.73,2025-03-25 12:29:00
+VEH-0355,Smerch MLRS #87,Vehicle,Active,Central Command HQ,High,15.39031,86.442694,30.59,2025-11-21 22:41:00
+VEH-0356,LRSAM Launcher #73,Vehicle,Maintenance,Sector 4 Outpost,High,14.437034,91.914682,35.05,2026-02-08 13:24:00
+VEH-0357,Kestrel IFV #10,Vehicle,Active,Sector 4 Outpost,Low,26.915502,80.093266,36.29,2025-02-15 11:58:00
+VEH-0358,Smerch MLRS #19,Vehicle,Maintenance,Southern Command HQ,Medium,10.73672,79.248945,97.03,2025-07-13 03:50:00
+EQP-0241,Night Vision Goggles #68,Equipment,Maintenance,Eastern Command HQ,High,30.212238,82.45413,55.25,2025-12-25 18:55:00
+VEH-0359,Smerch MLRS #78,Vehicle,Active,Northern Command HQ,Low,18.131913,89.928378,22.16,2026-02-17 23:43:00
+EQP-0242,Power Generator 25kVA #71,Equipment,Active,Training Command,Medium,24.715443,75.883239,70.23,2026-01-01 04:42:00
+VEH-0360,ATGM Launcher Truck #73,Vehicle,Maintenance,Northern Command HQ,High,25.840644,79.049295,78.87,2025-12-14 19:26:00
+EQP-0243,Night Vision Goggles #57,Equipment,Inactive,Forward Base Alpha,High,17.383672,95.649565,54.46,2026-01-03 07:19:00
+WPN-0269,INSAS Rifle #40,Weapon,Active,South Western Command,Low,25.73224,70.685757,27.8,2025-02-17 05:36:00
+VEH-0361,Pinaka MLRS #71,Vehicle,Inactive,Northern Command HQ,Medium,26.748794,95.07458,17.96,2025-09-12 16:43:00
+EQP-0244,Bridging Equipment #69,Equipment,Maintenance,Training Command,Low,25.290879,94.460263,75.86,2026-01-01 13:44:00
+WPN-0270,Bofors FH-77 Gun #32,Weapon,Inactive,Sector 4 Outpost,High,25.120647,85.810146,96.64,2025-12-12 16:57:00
+VEH-0362,BTR-80 APC #47,Vehicle,Maintenance,Sector 4 Outpost,Medium,33.359606,80.547585,41.01,2025-07-11 03:21:00
+EQP-0245,JTAC Laser Designator #70,Equipment,Maintenance,Western Command HQ,Medium,17.680272,76.866034,25.24,2026-01-13 20:36:00
+VEH-0363,Pinaka MLRS #83,Vehicle,Active,Northern Command HQ,Medium,31.919854,92.678026,10.46,2025-01-04 19:29:00
+VEH-0364,LRSAM Launcher #14,Vehicle,Active,Central Command HQ,Medium,19.008776,71.388127,51.74,2025-02-13 16:32:00
+EQP-0246,Water Purifier #16,Equipment,Inactive,Northern Command HQ,Low,28.966743,75.62884,49.72,2025-07-11 09:23:00
+WPN-0271,Dragunov SVD Sniper #69,Weapon,Maintenance,Western Command HQ,Medium,26.250711,81.021666,18.29,2026-01-18 13:00:00
+VEH-0365,Arjun MBT Mk-II #15,Vehicle,Active,Northern Command HQ,Low,19.969104,89.701834,90.59,2025-03-24 21:12:00
+EQP-0247,CBRN Detection Kit #35,Equipment,Active,Forward Base Alpha,High,22.393622,87.92949,17.11,2026-01-20 12:32:00
+EQP-0248,GPS Tracker Module #50,Equipment,Active,Western Command HQ,Low,13.526966,78.307436,6.3,2025-12-17 07:03:00
+WPN-0272,Bofors FH-77 Gun #55,Weapon,Inactive,Northern Command HQ,Medium,22.024632,76.543366,12.85,2025-08-08 07:39:00
+VEH-0366,HAL Dhruv Chopper #32,Vehicle,Active,Western Command HQ,Medium,34.362169,75.5496,82.96,2025-04-12 15:45:00
+EQP-0249,Field Radio Set #90,Equipment,Maintenance,Central Command HQ,Low,34.32124,85.349092,65.28,2025-04-28 03:08:00
+WPN-0273,MRSAM Battery #25,Weapon,Inactive,Training Command,Low,25.295217,71.09166,9.84,2025-07-28 16:19:00
+EQP-0250,JTAC Laser Designator #29,Equipment,Active,Forward Base Alpha,Low,22.736729,86.850385,33.91,2025-05-18 11:17:00
+EQP-0251,GPS Tracker Module #54,Equipment,Active,Northern Command HQ,Low,11.481339,69.985723,75.75,2025-04-19 09:30:00
+VEH-0367,BRDM-2 Scout Car #56,Vehicle,Active,Forward Base Alpha,Medium,18.522772,71.678565,68.55,2025-12-16 17:49:00
+EQP-0252,Mine Detector #47,Equipment,Maintenance,South Western Command,High,29.191399,83.572569,40.3,2025-11-29 08:13:00
+WPN-0274,INSAS Rifle #14,Weapon,Active,Western Command HQ,Low,24.577475,94.49704,67.16,2025-04-08 06:45:00
+WPN-0275,INSAS Rifle #10,Weapon,Inactive,South Western Command,Medium,27.908416,96.704872,24.19,2026-01-05 04:02:00
+VEH-0368,AAD Missile Vehicle #71,Vehicle,Maintenance,Sector 4 Outpost,Medium,31.977913,81.281743,73.15,2025-08-12 02:30:00
+WPN-0276,Pechora SAM System #65,Weapon,Maintenance,Central Command HQ,High,17.079567,96.073378,32.52,2025-10-17 01:50:00
+EQP-0253,JTAC Laser Designator #95,Equipment,Maintenance,Forward Base Alpha,High,23.279276,83.134399,12.12,2025-08-13 16:24:00
+WPN-0277,ATAG Howitzer #52,Weapon,Active,Southern Command HQ,Low,10.586413,84.799092,61.25,2025-01-05 16:29:00
+WPN-0278,Mortar 81mm #68,Weapon,Active,Southern Command HQ,Medium,27.498113,84.236301,21.26,2025-01-24 17:15:00
+VEH-0369,Mi-17 Helicopter #36,Vehicle,Inactive,Eastern Command HQ,Low,25.917915,75.59673,83.22,2025-10-01 03:00:00
+WPN-0279,ZU-23 AA System #78,Weapon,Inactive,South Western Command,Low,33.214268,93.693612,30.08,2025-03-10 13:57:00
+WPN-0280,Bofors FH-77 Gun #08,Weapon,Active,Northern Command HQ,Medium,15.76271,96.008983,21.79,2025-01-09 17:42:00
+EQP-0254,Encrypted Laptop #75,Equipment,Active,Training Command,High,16.676284,86.347545,62.41,2025-04-16 14:14:00
+VEH-0370,Arjun MBT Mk-II #75,Vehicle,Active,Training Command,Low,21.205342,89.299639,46.22,2025-03-17 15:05:00
+WPN-0281,AAD Interceptor #24,Weapon,Maintenance,Central Command HQ,Low,24.171792,95.385619,22.14,2025-05-25 00:19:00
+VEH-0371,HAL Dhruv Chopper #51,Vehicle,Maintenance,Southern Command HQ,Low,13.944537,80.652258,48.23,2025-11-27 12:06:00
+EQP-0255,Night Vision Goggles #94,Equipment,Maintenance,Northern Command HQ,High,12.893519,79.443731,15.45,2025-01-07 20:59:00
+VEH-0372,Kestrel IFV #99,Vehicle,Active,Central Command HQ,High,24.891292,91.083412,5.89,2026-02-10 03:34:00
+EQP-0256,Mine Detector #91,Equipment,Active,Central Command HQ,Medium,28.732122,93.933123,82.47,2025-06-07 10:30:00
+VEH-0373,BMP-2 Infantry Vehicle #70,Vehicle,Maintenance,Sector 4 Outpost,Low,11.00899,69.768987,56.74,2025-02-22 16:56:00
+EQP-0257,Night Vision Goggles #01,Equipment,Inactive,Northern Command HQ,Low,20.75125,72.700231,67.26,2025-04-26 21:24:00
+WPN-0282,Mortar 81mm #15,Weapon,Active,Western Command HQ,Low,12.94167,95.741698,38.94,2025-11-12 10:07:00
+VEH-0374,BTR-80 APC #06,Vehicle,Active,Central Command HQ,Medium,23.231535,85.588927,69.55,2025-03-18 21:43:00
+VEH-0375,Pinaka MLRS #45,Vehicle,Inactive,Eastern Command HQ,Medium,26.381561,95.087132,82.02,2025-12-31 02:50:00
+VEH-0376,Mi-17 Helicopter #84,Vehicle,Active,Central Command HQ,Medium,21.220689,91.210246,97.75,2026-02-22 02:07:00
+WPN-0283,Mortar 81mm #36,Weapon,Active,South Western Command,Low,14.864936,79.472996,35.33,2025-08-06 15:44:00
+EQP-0258,Surveillance Drone #82,Equipment,Active,Southern Command HQ,Medium,20.547831,82.667415,55.71,2025-09-30 17:52:00
+VEH-0377,BTR-80 APC #75,Vehicle,Maintenance,Sector 4 Outpost,High,29.138221,91.621824,25.84,2025-02-14 07:23:00
+VEH-0378,T-90 Battle Tank #47,Vehicle,Active,Central Command HQ,Low,11.929857,78.456405,85.63,2026-03-20 04:18:00
+WPN-0284,Spike ATGM #71,Weapon,Inactive,Training Command,Low,15.557697,74.900735,75.96,2025-03-02 22:45:00
+VEH-0379,T-90 Battle Tank #90,Vehicle,Inactive,South Western Command,Low,27.333642,87.388299,12.01,2026-03-05 19:55:00
+VEH-0380,Mi-17 Helicopter #47,Vehicle,Active,Southern Command HQ,Low,10.799465,92.185438,44.57,2026-01-27 05:30:00
+EQP-0259,GPS Tracker Module #68,Equipment,Maintenance,Eastern Command HQ,Medium,20.37654,78.114104,79.23,2025-12-22 00:18:00
+VEH-0381,BMP-2 Infantry Vehicle #83,Vehicle,Active,Central Command HQ,High,14.348371,79.797135,45.24,2026-03-25 14:35:00
+EQP-0260,EOD Robot #74,Equipment,Active,Southern Command HQ,Medium,32.854806,76.247087,13.73,2025-07-13 04:47:00
+VEH-0382,BMP-2 Infantry Vehicle #29,Vehicle,Active,Sector 4 Outpost,High,30.701112,91.771927,49.5,2025-06-10 20:41:00
+WPN-0285,ATAG Howitzer #22,Weapon,Active,South Western Command,High,20.681325,76.192707,14.92,2025-07-05 19:49:00
+EQP-0261,Satellite Comm Unit #31,Equipment,Active,Sector 4 Outpost,Low,12.06766,85.517657,76.87,2025-06-08 06:35:00
+VEH-0383,BMP-2 Infantry Vehicle #31,Vehicle,Active,Northern Command HQ,High,34.175855,82.288499,9.56,2025-02-17 09:00:00
+EQP-0262,Encrypted Laptop #37,Equipment,Inactive,Sector 4 Outpost,Low,18.047339,79.633277,38.8,2025-03-08 22:43:00
+VEH-0384,AAD Missile Vehicle #95,Vehicle,Active,Sector 4 Outpost,Low,11.068447,91.187975,50.31,2026-03-21 01:18:00
+VEH-0385,KA-226T Helicopter #11,Vehicle,Inactive,Western Command HQ,High,16.057682,74.645945,69.74,2025-03-14 22:10:00
+EQP-0263,Power Generator 25kVA #67,Equipment,Inactive,Sector 4 Outpost,Medium,21.239525,72.239131,32.63,2025-11-16 13:02:00
+EQP-0264,Encrypted Laptop #88,Equipment,Active,Southern Command HQ,High,25.065049,95.803446,58.86,2025-09-12 03:51:00
+VEH-0386,Pinaka MLRS #71,Vehicle,Maintenance,Western Command HQ,Medium,12.758736,77.440983,93.74,2025-03-24 02:17:00
+WPN-0286,Bofors FH-77 Gun #12,Weapon,Active,Forward Base Alpha,Medium,34.167439,96.386787,77.5,2025-08-15 20:59:00
+VEH-0387,BRDM-2 Scout Car #73,Vehicle,Active,South Western Command,Medium,20.122541,92.924527,92.13,2025-03-08 14:23:00
+WPN-0287,L70 AA Gun #41,Weapon,Active,Training Command,High,21.302215,93.506146,99.17,2025-01-22 19:41:00
+VEH-0388,Kestrel IFV #90,Vehicle,Maintenance,Northern Command HQ,Low,30.973435,76.783827,20.03,2025-07-24 02:14:00
+VEH-0389,KA-226T Helicopter #86,Vehicle,Active,Forward Base Alpha,Medium,25.919628,94.153606,49.16,2025-02-13 05:46:00
+VEH-0390,ATGM Launcher Truck #99,Vehicle,Active,Training Command,Medium,12.047317,78.259071,62.42,2025-04-19 22:47:00
+WPN-0288,MRSAM Battery #59,Weapon,Active,Central Command HQ,Medium,13.992331,74.583899,58.98,2025-11-04 12:03:00
+EQP-0265,Mine Detector #56,Equipment,Inactive,Southern Command HQ,Low,15.575829,69.153868,77.07,2025-08-05 08:16:00
+WPN-0289,INSAS Rifle #19,Weapon,Active,Training Command,Low,17.660083,88.797891,87.77,2025-09-26 06:42:00
+EQP-0266,Night Vision Goggles #07,Equipment,Active,Training Command,Medium,33.620778,76.961792,23.87,2025-08-03 15:30:00
+WPN-0290,BRAHMOS Launcher #21,Weapon,Inactive,Training Command,Medium,32.402348,84.754031,83.19,2025-10-15 19:12:00
+VEH-0391,Mi-17 Helicopter #42,Vehicle,Maintenance,South Western Command,Low,14.112151,81.571783,19.01,2026-03-19 10:07:00
+EQP-0267,CBRN Detection Kit #53,Equipment,Active,Northern Command HQ,Medium,33.13977,92.932111,65.26,2025-11-24 18:06:00
+VEH-0392,Arjun MBT Mk-II #54,Vehicle,Maintenance,Central Command HQ,High,19.561358,78.420438,95.48,2025-12-14 18:00:00
+VEH-0393,LRSAM Launcher #03,Vehicle,Active,Eastern Command HQ,High,30.157236,72.055243,52.42,2025-08-22 13:26:00
+VEH-0394,AAD Missile Vehicle #67,Vehicle,Inactive,South Western Command,Low,32.732373,81.576472,40.45,2025-10-11 19:10:00
+WPN-0291,ATAG Howitzer #37,Weapon,Maintenance,Training Command,High,17.297961,86.18073,92.89,2026-03-15 03:05:00
+EQP-0268,Field Radio Set #12,Equipment,Active,Training Command,Low,22.413718,89.924213,93.09,2025-02-21 20:28:00
+WPN-0292,BRAHMOS Launcher #05,Weapon,Maintenance,Training Command,Low,15.849105,81.456952,41.2,2025-04-11 15:07:00
+VEH-0395,KA-226T Helicopter #53,Vehicle,Inactive,Training Command,Low,33.050803,90.792588,53.22,2025-05-18 21:16:00
+VEH-0396,AAD Missile Vehicle #87,Vehicle,Active,Training Command,Low,10.872722,72.871197,40.57,2026-02-23 16:52:00
+EQP-0269,Mine Detector #43,Equipment,Active,Training Command,Low,23.83775,79.653828,63.55,2025-07-21 01:51:00
+EQP-0270,Water Purifier #17,Equipment,Inactive,Training Command,High,14.669214,94.268884,54.14,2025-08-12 07:06:00
+EQP-0271,Night Vision Goggles #65,Equipment,Active,Training Command,High,32.499969,92.36413,20.11,2025-06-15 06:05:00
+VEH-0397,AAD Missile Vehicle #02,Vehicle,Active,Central Command HQ,Low,25.334391,83.994666,97.38,2025-10-20 12:01:00
+EQP-0272,Night Vision Goggles #59,Equipment,Active,South Western Command,Low,16.253325,94.090413,33.21,2025-10-02 07:46:00
+EQP-0273,Encrypted Laptop #49,Equipment,Maintenance,Northern Command HQ,Medium,12.491121,72.597432,7.2,2025-10-24 03:07:00
+WPN-0293,L70 AA Gun #16,Weapon,Active,Eastern Command HQ,Medium,31.970515,71.144149,51.95,2025-07-05 06:25:00
+VEH-0398,T-90 Battle Tank #53,Vehicle,Active,Western Command HQ,Low,26.996074,79.19475,34.79,2025-08-19 05:11:00
+VEH-0399,HAL Dhruv Chopper #85,Vehicle,Active,Northern Command HQ,Low,33.921981,96.821578,50.97,2025-11-11 19:34:00
+VEH-0400,Smerch MLRS #16,Vehicle,Active,Northern Command HQ,High,11.052916,83.084725,19.47,2026-03-20 11:07:00
+EQP-0274,Satellite Comm Unit #42,Equipment,Active,Western Command HQ,High,27.098441,72.107537,31.0,2025-04-13 02:22:00
+EQP-0275,CBRN Detection Kit #38,Equipment,Active,Forward Base Alpha,Medium,22.803757,79.898351,23.34,2025-03-30 06:43:00
+EQP-0276,GPS Tracker Module #36,Equipment,Inactive,Western Command HQ,High,29.535678,85.245998,20.74,2025-04-16 23:31:00
+WPN-0294,AAD Interceptor #55,Weapon,Active,Eastern Command HQ,Medium,25.449863,85.807926,45.78,2025-10-18 11:23:00
+EQP-0277,Tactical Tent System #09,Equipment,Active,Northern Command HQ,High,16.573528,80.179536,62.37,2026-03-26 20:33:00
+VEH-0401,T-90 Battle Tank #15,Vehicle,Active,South Western Command,Medium,29.481513,78.695719,11.9,2025-12-03 11:23:00
+VEH-0402,Light Strike Vehicle #16,Vehicle,Active,Northern Command HQ,High,18.392865,81.763234,80.55,2025-04-30 17:04:00
+VEH-0403,Arjun MBT Mk-II #68,Vehicle,Active,Sector 4 Outpost,Medium,27.690375,95.468725,81.71,2025-12-10 02:36:00
+EQP-0278,Water Purifier #88,Equipment,Maintenance,South Western Command,Medium,15.25561,69.915303,51.92,2025-01-24 08:26:00
+VEH-0404,KA-226T Helicopter #22,Vehicle,Active,Training Command,Low,24.333932,76.623552,66.15,2026-03-15 18:00:00
+EQP-0279,EOD Robot #17,Equipment,Maintenance,Training Command,Low,31.999909,94.663983,8.72,2025-11-27 00:04:00
+WPN-0295,Spike ATGM #54,Weapon,Maintenance,Eastern Command HQ,Medium,28.588615,79.909814,57.86,2025-06-10 15:39:00
+VEH-0405,Pinaka MLRS #90,Vehicle,Inactive,Forward Base Alpha,High,33.711661,71.960269,40.52,2025-11-13 03:01:00
+VEH-0406,T-90 Battle Tank #18,Vehicle,Active,South Western Command,High,27.882081,74.950726,13.36,2026-01-06 11:52:00
+EQP-0280,Satellite Comm Unit #89,Equipment,Maintenance,Eastern Command HQ,Low,13.159286,95.493629,12.13,2025-06-18 22:39:00
+EQP-0281,Water Purifier #35,Equipment,Maintenance,Central Command HQ,High,21.55665,72.099228,86.88,2026-01-21 18:56:00
+EQP-0282,Bridging Equipment #53,Equipment,Active,Western Command HQ,High,23.162134,84.969715,67.82,2025-05-24 10:49:00
+EQP-0283,JTAC Laser Designator #12,Equipment,Active,Eastern Command HQ,High,12.487063,84.417684,87.92,2025-12-04 20:47:00
+EQP-0284,GPS Tracker Module #10,Equipment,Active,Forward Base Alpha,Low,15.599411,87.60922,49.47,2025-07-17 06:31:00
+VEH-0407,Arjun MBT Mk-II #76,Vehicle,Maintenance,Sector 4 Outpost,Medium,28.751711,77.387025,48.13,2025-03-20 16:06:00
+EQP-0285,JTAC Laser Designator #47,Equipment,Active,Forward Base Alpha,High,22.823137,90.7306,22.86,2025-05-23 13:10:00
+WPN-0296,Spike ATGM #74,Weapon,Active,Central Command HQ,Medium,31.52871,89.733241,27.85,2025-08-24 05:17:00
+VEH-0408,KA-226T Helicopter #46,Vehicle,Active,Sector 4 Outpost,Low,19.006244,74.543882,42.71,2025-08-09 16:21:00
+VEH-0409,Smerch MLRS #48,Vehicle,Active,Training Command,High,32.772479,74.027051,23.0,2025-04-01 19:17:00
+WPN-0297,AAD Interceptor #67,Weapon,Active,Northern Command HQ,High,16.474662,71.66586,15.94,2025-01-19 18:17:00
+VEH-0410,BRDM-2 Scout Car #36,Vehicle,Active,Training Command,Medium,19.92925,74.766816,83.29,2025-12-21 08:31:00
+VEH-0411,Arjun MBT Mk-II #45,Vehicle,Active,Eastern Command HQ,High,10.574565,73.774747,91.24,2025-11-15 15:47:00
+VEH-0412,Kestrel IFV #22,Vehicle,Active,Western Command HQ,Low,14.996266,94.146273,18.47,2025-01-07 21:30:00
+WPN-0298,AK-203 Rifle #23,Weapon,Inactive,Western Command HQ,Low,26.800871,92.813056,61.43,2025-08-31 18:00:00
+WPN-0299,Carl Gustav RR #61,Weapon,Active,Northern Command HQ,High,26.82111,76.783769,26.69,2025-09-15 05:48:00
+VEH-0413,BRDM-2 Scout Car #13,Vehicle,Active,South Western Command,Medium,22.275884,78.49726,56.84,2025-12-06 15:16:00
+VEH-0414,T-90 Battle Tank #46,Vehicle,Active,South Western Command,High,29.088631,92.923251,90.71,2025-11-02 15:07:00
+VEH-0415,T-90 Battle Tank #19,Vehicle,Inactive,Southern Command HQ,High,34.35809,78.680041,7.94,2025-10-23 23:44:00
+EQP-0286,Mine Detector #27,Equipment,Maintenance,Southern Command HQ,Medium,25.82961,96.015412,88.33,2025-12-14 17:57:00
+EQP-0287,Bridging Equipment #68,Equipment,Active,South Western Command,Medium,19.884629,80.392887,99.42,2025-06-08 06:02:00
+WPN-0300,Mortar 81mm #44,Weapon,Maintenance,Western Command HQ,Medium,29.58799,84.649879,80.29,2025-06-27 09:07:00
+EQP-0288,Field Hospital Unit #88,Equipment,Active,Central Command HQ,High,33.700115,86.278161,68.11,2025-06-05 15:18:00
+VEH-0416,Pinaka MLRS #02,Vehicle,Active,Southern Command HQ,Medium,30.311294,72.017919,51.39,2025-01-03 13:22:00
+WPN-0301,AK-203 Rifle #07,Weapon,Active,South Western Command,Medium,29.346319,82.806807,96.06,2025-10-15 04:05:00
+EQP-0289,Night Vision Goggles #94,Equipment,Active,Western Command HQ,Medium,15.752586,81.985566,38.69,2026-02-20 21:40:00
+VEH-0417,ATGM Launcher Truck #13,Vehicle,Inactive,Eastern Command HQ,High,17.957659,84.571367,69.5,2025-06-15 18:08:00
+WPN-0302,Carl Gustav RR #33,Weapon,Active,Sector 4 Outpost,Low,17.725494,70.939541,58.83,2025-11-18 14:34:00
+VEH-0418,AAD Missile Vehicle #13,Vehicle,Active,Forward Base Alpha,High,18.018251,95.144075,72.7,2025-08-28 11:27:00
+WPN-0303,ATAG Howitzer #60,Weapon,Active,Sector 4 Outpost,Low,33.479802,80.496181,76.81,2025-11-11 09:50:00
+VEH-0419,LRSAM Launcher #17,Vehicle,Active,Eastern Command HQ,Low,28.628044,79.690791,43.28,2025-01-04 14:51:00
+EQP-0290,Power Generator 25kVA #59,Equipment,Maintenance,Western Command HQ,Low,16.984196,96.605945,15.17,2025-11-01 03:52:00
+VEH-0420,Nishant UAV Carrier #89,Vehicle,Active,Northern Command HQ,Low,28.271351,87.72077,75.24,2025-01-28 22:13:00
+WPN-0304,RPG-7 Launcher #95,Weapon,Inactive,Central Command HQ,Low,31.981256,86.730542,19.7,2025-11-18 09:46:00
+EQP-0291,Satellite Comm Unit #63,Equipment,Active,Southern Command HQ,Low,12.111409,72.861129,88.59,2025-09-24 03:15:00
+VEH-0421,Nishant UAV Carrier #04,Vehicle,Maintenance,Forward Base Alpha,Medium,11.835676,71.971625,43.43,2025-04-05 07:53:00
+EQP-0292,EOD Robot #79,Equipment,Maintenance,Western Command HQ,Medium,14.009913,69.11725,18.46,2026-01-17 21:15:00
+VEH-0422,Arjun MBT Mk-II #61,Vehicle,Active,Eastern Command HQ,High,12.900472,85.279768,39.9,2025-05-21 12:24:00
+WPN-0305,INSAS Rifle #60,Weapon,Active,Training Command,Low,11.171296,81.526845,58.6,2025-01-06 18:19:00
+VEH-0423,KA-226T Helicopter #06,Vehicle,Inactive,South Western Command,Low,21.729771,89.10736,31.31,2025-03-23 11:32:00
+EQP-0293,Power Generator 25kVA #27,Equipment,Active,Sector 4 Outpost,Medium,22.813084,73.473161,19.38,2025-12-02 23:36:00
+VEH-0424,Mi-17 Helicopter #36,Vehicle,Maintenance,Eastern Command HQ,Medium,12.137043,92.420777,50.96,2025-08-30 19:42:00
+VEH-0425,Smerch MLRS #17,Vehicle,Maintenance,South Western Command,High,25.319401,80.007555,9.27,2026-03-13 23:10:00
+VEH-0426,BRDM-2 Scout Car #64,Vehicle,Inactive,Forward Base Alpha,Medium,28.737823,96.467859,81.81,2026-01-11 07:06:00
+EQP-0294,Night Vision Goggles #94,Equipment,Inactive,Training Command,Low,11.986239,75.63879,8.55,2026-01-19 02:28:00
+EQP-0295,Surveillance Drone #81,Equipment,Maintenance,Central Command HQ,Medium,13.083864,81.311024,17.66,2025-11-23 18:35:00
+VEH-0427,Smerch MLRS #63,Vehicle,Active,Eastern Command HQ,Low,15.328626,73.119553,82.31,2026-02-19 06:05:00
+WPN-0306,ZU-23 AA System #86,Weapon,Active,Northern Command HQ,Low,31.938984,78.747489,43.76,2025-10-07 02:21:00
+VEH-0428,Nishant UAV Carrier #25,Vehicle,Maintenance,Forward Base Alpha,High,18.950545,86.126648,58.08,2025-03-12 02:28:00
+WPN-0307,ATAG Howitzer #10,Weapon,Active,Central Command HQ,High,17.657448,71.860934,26.9,2025-11-04 17:21:00
+VEH-0429,Pinaka MLRS #33,Vehicle,Active,South Western Command,Low,31.438621,72.999096,32.37,2025-10-01 18:15:00
+EQP-0296,Bridging Equipment #79,Equipment,Active,Training Command,High,11.859557,88.37926,15.53,2025-08-30 08:41:00
+VEH-0430,Light Strike Vehicle #54,Vehicle,Active,South Western Command,Low,13.842927,84.091989,74.72,2026-01-23 21:58:00
+EQP-0297,JTAC Laser Designator #64,Equipment,Active,Northern Command HQ,Medium,34.045345,95.572372,61.82,2025-11-10 02:56:00
+WPN-0308,Dragunov SVD Sniper #35,Weapon,Maintenance,Western Command HQ,Low,22.418321,74.919484,38.27,2025-09-02 09:50:00
+EQP-0298,JTAC Laser Designator #03,Equipment,Inactive,Northern Command HQ,Low,23.320461,93.018392,69.78,2026-01-13 00:35:00
+WPN-0309,ATAG Howitzer #99,Weapon,Active,Central Command HQ,Medium,27.332107,84.16203,15.98,2025-03-02 19:57:00
+VEH-0431,Arjun MBT Mk-II #44,Vehicle,Active,Northern Command HQ,Low,16.068802,85.275598,26.58,2026-01-18 17:36:00
+VEH-0432,T-90 Battle Tank #93,Vehicle,Active,Northern Command HQ,Low,11.85971,80.998843,31.85,2025-06-10 11:38:00
+WPN-0310,Carl Gustav RR #38,Weapon,Active,Training Command,Medium,26.281988,87.212823,12.26,2025-10-06 06:31:00
+EQP-0299,Tactical Tent System #46,Equipment,Inactive,Southern Command HQ,Medium,27.615213,95.330669,79.12,2025-05-30 20:15:00
+WPN-0311,MRSAM Battery #41,Weapon,Maintenance,Sector 4 Outpost,Low,11.795941,94.162123,72.02,2025-11-15 15:17:00
+VEH-0433,Mi-17 Helicopter #67,Vehicle,Active,Sector 4 Outpost,Low,13.445953,89.159957,79.85,2025-01-19 07:44:00
+WPN-0312,BRAHMOS Launcher #59,Weapon,Inactive,Northern Command HQ,Medium,30.571805,76.203509,60.88,2025-06-03 02:03:00
+VEH-0434,ATGM Launcher Truck #64,Vehicle,Active,Training Command,Medium,21.156474,74.896781,41.04,2025-12-04 13:34:00
+VEH-0435,Pinaka MLRS #05,Vehicle,Active,South Western Command,Low,32.341296,90.002625,36.94,2026-03-01 08:51:00
+EQP-0300,JTAC Laser Designator #97,Equipment,Active,Training Command,Medium,29.282704,94.964145,76.48,2026-02-18 03:35:00
+VEH-0436,Pinaka MLRS #69,Vehicle,Active,Sector 4 Outpost,Medium,14.401173,79.366795,75.84,2025-05-02 04:58:00
+VEH-0437,Smerch MLRS #11,Vehicle,Inactive,Sector 4 Outpost,Medium,18.600776,79.746134,63.48,2025-07-05 08:42:00
+VEH-0438,T-90 Battle Tank #16,Vehicle,Active,South Western Command,Medium,30.842224,81.148548,6.64,2025-01-05 14:02:00
+EQP-0301,Field Hospital Unit #82,Equipment,Maintenance,Southern Command HQ,Medium,11.906036,95.256776,31.26,2025-11-09 17:20:00
+EQP-0302,Field Hospital Unit #24,Equipment,Active,Eastern Command HQ,Medium,31.357329,72.125841,64.88,2025-03-17 19:41:00
+VEH-0439,BRDM-2 Scout Car #84,Vehicle,Active,Sector 4 Outpost,Medium,24.417377,69.695734,73.15,2025-02-01 22:16:00
+EQP-0303,Satellite Comm Unit #87,Equipment,Maintenance,South Western Command,High,27.739663,85.616497,38.22,2025-02-09 16:28:00
+VEH-0440,BTR-80 APC #31,Vehicle,Active,South Western Command,High,20.483272,86.79378,88.21,2025-03-15 00:20:00
+WPN-0313,Bofors FH-77 Gun #43,Weapon,Inactive,South Western Command,Medium,33.119509,76.880797,7.96,2025-07-08 01:18:00
+EQP-0304,Bridging Equipment #76,Equipment,Active,Southern Command HQ,Medium,22.759107,90.754902,53.28,2025-10-25 22:22:00
+EQP-0305,Water Purifier #75,Equipment,Active,Central Command HQ,Medium,28.802684,87.002544,95.74,2025-04-25 18:32:00
+EQP-0306,CBRN Detection Kit #71,Equipment,Maintenance,Sector 4 Outpost,High,13.409817,93.536669,80.83,2025-11-07 15:42:00
+WPN-0314,AAD Interceptor #41,Weapon,Active,Eastern Command HQ,Low,18.388428,91.27167,97.86,2025-04-29 14:20:00
+EQP-0307,Field Radio Set #89,Equipment,Active,Training Command,Medium,12.412562,84.473028,12.26,2025-07-05 20:30:00
+WPN-0315,AAD Interceptor #54,Weapon,Active,Central Command HQ,High,16.378654,94.414074,69.04,2025-12-07 04:38:00
+VEH-0441,Pinaka MLRS #44,Vehicle,Active,Western Command HQ,Medium,20.604542,96.522561,59.72,2025-11-20 06:57:00
+VEH-0442,KA-226T Helicopter #02,Vehicle,Active,Training Command,Medium,28.872229,88.774383,49.64,2025-02-21 04:55:00
+VEH-0443,AAD Missile Vehicle #04,Vehicle,Maintenance,Western Command HQ,Low,22.85753,83.585326,41.87,2025-08-05 11:08:00
+WPN-0316,RPG-7 Launcher #31,Weapon,Maintenance,Western Command HQ,Medium,32.038232,94.103086,61.19,2025-11-12 03:46:00
+VEH-0444,LRSAM Launcher #58,Vehicle,Inactive,Forward Base Alpha,High,30.535312,76.744798,50.33,2025-03-10 23:11:00
+EQP-0308,Surveillance Drone #66,Equipment,Active,Northern Command HQ,High,24.733159,87.706352,48.09,2025-06-14 14:11:00
+WPN-0317,L70 AA Gun #36,Weapon,Inactive,Western Command HQ,Low,17.636365,78.221841,58.59,2025-09-26 18:32:00
+EQP-0309,Water Purifier #37,Equipment,Active,South Western Command,Low,33.384328,69.695131,94.78,2026-01-10 06:27:00
+WPN-0318,L70 AA Gun #79,Weapon,Active,South Western Command,Medium,14.474221,76.70353,51.23,2025-04-25 05:18:00
+EQP-0310,EOD Robot #78,Equipment,Maintenance,Southern Command HQ,High,17.187089,71.235316,57.46,2025-09-18 05:01:00
+WPN-0319,AK-203 Rifle #70,Weapon,Active,Southern Command HQ,Low,22.220781,91.938349,40.11,2025-05-25 18:27:00
+EQP-0311,Power Generator 25kVA #17,Equipment,Maintenance,Eastern Command HQ,Low,27.690022,94.696735,16.39,2025-08-10 15:16:00
+VEH-0445,Mi-17 Helicopter #36,Vehicle,Maintenance,Western Command HQ,Medium,29.787386,89.71191,26.13,2025-02-08 10:10:00
+WPN-0320,MRSAM Battery #59,Weapon,Active,Sector 4 Outpost,High,29.149094,88.644079,34.91,2025-01-20 13:06:00
+EQP-0312,Encrypted Laptop #67,Equipment,Active,Sector 4 Outpost,High,30.603241,86.343303,95.17,2025-11-18 00:15:00
+VEH-0446,ATGM Launcher Truck #29,Vehicle,Maintenance,Eastern Command HQ,Medium,14.134395,91.695262,74.69,2025-05-25 04:12:00
+WPN-0321,INSAS Rifle #67,Weapon,Maintenance,Southern Command HQ,Low,20.923651,82.484698,63.07,2025-12-30 05:02:00
+WPN-0322,MRSAM Battery #79,Weapon,Active,Southern Command HQ,High,18.868891,83.618142,95.66,2026-03-26 09:53:00
+VEH-0447,Pinaka MLRS #86,Vehicle,Active,Training Command,High,19.071069,82.207333,14.17,2025-02-27 09:26:00
+EQP-0313,Mine Detector #32,Equipment,Maintenance,Western Command HQ,Low,21.653662,77.58882,15.79,2025-12-23 12:45:00
+VEH-0448,Nishant UAV Carrier #63,Vehicle,Active,Southern Command HQ,Low,17.482326,82.963391,89.53,2026-02-05 13:03:00
+WPN-0323,Bofors FH-77 Gun #34,Weapon,Maintenance,Training Command,Medium,29.916733,80.618179,29.77,2025-01-28 08:31:00
+EQP-0314,Mine Detector #82,Equipment,Maintenance,Eastern Command HQ,Medium,20.335477,84.816412,20.82,2025-04-16 20:07:00
+EQP-0315,Surveillance Drone #79,Equipment,Active,Sector 4 Outpost,Low,33.306686,69.101854,41.02,2026-02-04 22:21:00
+EQP-0316,Encrypted Laptop #99,Equipment,Active,Northern Command HQ,High,15.551121,83.760971,98.6,2026-03-06 17:25:00
+EQP-0317,JTAC Laser Designator #38,Equipment,Maintenance,South Western Command,Medium,20.421487,84.259108,28.63,2025-01-07 01:54:00
+VEH-0449,BRDM-2 Scout Car #65,Vehicle,Active,Forward Base Alpha,Low,14.266692,77.091793,26.85,2026-01-31 22:15:00
+VEH-0450,BRDM-2 Scout Car #49,Vehicle,Maintenance,Central Command HQ,High,31.538919,93.066535,12.27,2025-09-16 23:45:00
+EQP-0318,Water Purifier #03,Equipment,Active,Sector 4 Outpost,High,32.55539,71.223365,60.88,2025-07-20 06:53:00
+WPN-0324,MRSAM Battery #42,Weapon,Active,Northern Command HQ,Medium,17.077194,74.276001,30.11,2025-12-02 18:30:00
+VEH-0451,AAD Missile Vehicle #12,Vehicle,Active,Training Command,High,17.18539,76.606055,71.77,2025-09-17 07:24:00
+VEH-0452,Nishant UAV Carrier #94,Vehicle,Active,South Western Command,High,27.64989,81.389705,59.9,2025-01-13 12:49:00
+VEH-0453,LRSAM Launcher #62,Vehicle,Active,Eastern Command HQ,Medium,13.95051,86.452544,12.95,2025-10-15 05:13:00
+EQP-0319,Field Hospital Unit #76,Equipment,Active,Central Command HQ,Medium,25.295723,81.995168,73.69,2025-10-18 07:03:00
+EQP-0320,EOD Robot #53,Equipment,Active,South Western Command,Low,11.376233,88.136432,61.88,2026-03-23 00:17:00
+WPN-0325,BRAHMOS Launcher #72,Weapon,Maintenance,Sector 4 Outpost,Medium,18.012388,87.082246,35.57,2025-12-29 15:32:00
+WPN-0326,Mortar 81mm #94,Weapon,Active,Western Command HQ,Medium,27.282134,79.207052,76.9,2025-03-24 16:47:00
+VEH-0454,Arjun MBT Mk-II #57,Vehicle,Maintenance,Western Command HQ,Low,31.752068,82.612759,64.49,2025-09-26 15:08:00
+EQP-0321,Power Generator 25kVA #54,Equipment,Active,Eastern Command HQ,Low,20.951506,76.885374,92.59,2025-12-13 08:33:00
+VEH-0455,LRSAM Launcher #73,Vehicle,Maintenance,Central Command HQ,Medium,23.05803,74.327162,63.33,2026-01-01 11:33:00
+WPN-0327,AAD Interceptor #60,Weapon,Active,South Western Command,High,27.783126,92.793291,17.86,2025-09-26 22:53:00
+WPN-0328,Bofors FH-77 Gun #54,Weapon,Active,Forward Base Alpha,Low,34.339448,68.659669,71.64,2025-04-13 22:06:00
+WPN-0329,Bofors FH-77 Gun #13,Weapon,Active,Forward Base Alpha,High,14.254873,78.487905,58.12,2025-04-26 11:40:00
+VEH-0456,Arjun MBT Mk-II #36,Vehicle,Active,Training Command,High,28.003755,78.967332,77.86,2025-05-11 17:34:00
+WPN-0330,Carl Gustav RR #10,Weapon,Active,Western Command HQ,High,15.694595,73.58227,58.55,2025-03-06 16:37:00
+WPN-0331,ATAG Howitzer #43,Weapon,Active,Eastern Command HQ,High,31.412078,87.552162,49.97,2025-03-28 00:50:00
+VEH-0457,Arjun MBT Mk-II #12,Vehicle,Inactive,Central Command HQ,Low,14.455641,93.426502,35.72,2025-01-27 04:32:00
+EQP-0322,Water Purifier #86,Equipment,Active,Eastern Command HQ,High,28.740178,75.362027,42.36,2026-02-01 12:45:00
+WPN-0332,MRSAM Battery #67,Weapon,Active,Western Command HQ,High,30.712589,95.727764,94.82,2026-03-03 08:45:00
+VEH-0458,AAD Missile Vehicle #72,Vehicle,Active,Eastern Command HQ,High,13.385755,94.143221,66.95,2025-04-02 00:55:00
+VEH-0459,KA-226T Helicopter #99,Vehicle,Maintenance,Training Command,Low,25.307381,93.474403,92.46,2025-04-08 12:23:00
+VEH-0460,T-90 Battle Tank #26,Vehicle,Active,Sector 4 Outpost,Low,10.634749,77.346135,13.94,2025-07-08 08:32:00
+EQP-0323,Surveillance Drone #35,Equipment,Active,Eastern Command HQ,High,21.989637,69.751646,71.07,2025-05-10 08:40:00
+VEH-0461,T-90 Battle Tank #92,Vehicle,Inactive,Forward Base Alpha,Medium,14.670503,89.873176,66.52,2025-10-07 03:02:00
+VEH-0462,Mi-17 Helicopter #91,Vehicle,Maintenance,Central Command HQ,Low,20.569742,92.605389,10.32,2025-11-23 22:03:00
+VEH-0463,Smerch MLRS #25,Vehicle,Maintenance,Northern Command HQ,Medium,30.594565,92.674556,35.07,2025-12-30 05:57:00
+EQP-0324,GPS Tracker Module #47,Equipment,Active,Training Command,Medium,30.6052,87.584773,11.17,2026-02-27 16:09:00
+EQP-0325,Field Radio Set #23,Equipment,Active,Eastern Command HQ,High,15.268402,82.905776,21.43,2026-01-18 00:19:00
+VEH-0464,LRSAM Launcher #16,Vehicle,Active,Western Command HQ,High,32.826548,71.012616,92.21,2025-04-04 23:05:00
+VEH-0465,T-90 Battle Tank #99,Vehicle,Active,Northern Command HQ,Low,25.810695,81.619949,88.33,2025-05-07 09:53:00
+WPN-0333,Pechora SAM System #25,Weapon,Maintenance,Central Command HQ,Medium,11.780047,88.618548,21.91,2025-03-13 18:20:00
+WPN-0334,Spike ATGM #25,Weapon,Active,Southern Command HQ,Low,34.002677,75.891592,46.76,2025-02-17 15:22:00
+WPN-0335,Bofors FH-77 Gun #99,Weapon,Active,Forward Base Alpha,High,26.988957,73.358527,95.22,2025-10-27 12:09:00
+WPN-0336,Carl Gustav RR #90,Weapon,Active,Eastern Command HQ,Low,18.712348,96.101978,57.4,2026-01-16 08:05:00
+WPN-0337,Carl Gustav RR #34,Weapon,Active,Eastern Command HQ,Low,32.626065,83.23535,64.96,2025-09-01 04:29:00
+WPN-0338,Bofors FH-77 Gun #73,Weapon,Active,Northern Command HQ,Medium,27.330919,86.439954,87.59,2025-01-05 05:26:00
+WPN-0339,Bofors FH-77 Gun #83,Weapon,Inactive,Central Command HQ,Medium,17.850615,81.804975,22.69,2025-01-12 14:51:00
+WPN-0340,L70 AA Gun #74,Weapon,Maintenance,Training Command,Medium,30.518314,75.698381,40.46,2025-06-22 15:43:00
+WPN-0341,AK-203 Rifle #30,Weapon,Maintenance,Sector 4 Outpost,Low,20.603664,90.561065,95.63,2025-07-25 18:01:00
+VEH-0466,HAL Dhruv Chopper #39,Vehicle,Inactive,Sector 4 Outpost,Low,33.335853,84.687666,18.26,2025-12-06 10:50:00
+EQP-0326,Field Radio Set #40,Equipment,Maintenance,Central Command HQ,Medium,21.509124,73.212249,5.08,2025-03-17 06:56:00
+VEH-0467,Pinaka MLRS #11,Vehicle,Active,Southern Command HQ,Medium,12.664005,75.474877,70.05,2026-03-09 11:00:00
+WPN-0342,Bofors FH-77 Gun #13,Weapon,Active,Training Command,High,15.599805,81.96072,40.75,2025-08-26 22:15:00
+EQP-0327,Field Radio Set #50,Equipment,Active,Central Command HQ,Medium,29.058251,94.093607,82.88,2026-01-09 13:38:00
+VEH-0468,BTR-80 APC #45,Vehicle,Active,Northern Command HQ,Low,31.754115,73.577561,27.34,2025-07-05 10:32:00
+EQP-0328,Surveillance Drone #77,Equipment,Maintenance,Western Command HQ,High,16.021763,82.748566,9.2,2025-06-04 13:05:00
+VEH-0469,HAL Dhruv Chopper #55,Vehicle,Active,Eastern Command HQ,Medium,26.70655,82.198584,29.8,2025-08-04 05:10:00
+VEH-0470,BRDM-2 Scout Car #60,Vehicle,Maintenance,South Western Command,High,28.084096,87.192255,43.42,2026-02-18 00:10:00
+VEH-0471,ATGM Launcher Truck #88,Vehicle,Active,Forward Base Alpha,High,33.538105,79.948547,78.28,2025-06-05 13:16:00
+EQP-0329,Field Radio Set #78,Equipment,Maintenance,Forward Base Alpha,High,19.447808,81.996098,36.83,2025-10-01 11:07:00
+EQP-0330,Water Purifier #69,Equipment,Maintenance,Western Command HQ,Low,10.666961,95.523735,72.22,2025-05-13 06:32:00
+EQP-0331,GPS Tracker Module #59,Equipment,Active,Forward Base Alpha,Medium,11.456267,93.235056,48.72,2025-01-26 19:43:00
+VEH-0472,AAD Missile Vehicle #44,Vehicle,Maintenance,Northern Command HQ,High,16.913652,76.857331,44.62,2025-08-17 10:19:00
+WPN-0343,L70 AA Gun #15,Weapon,Active,Northern Command HQ,High,28.228327,75.585861,12.98,2025-02-18 04:46:00
+VEH-0473,Nishant UAV Carrier #56,Vehicle,Inactive,South Western Command,Medium,27.035807,75.45687,83.43,2026-03-04 23:52:00
+WPN-0344,AAD Interceptor #06,Weapon,Active,South Western Command,Low,14.022011,96.340035,65.59,2025-02-21 12:32:00
+EQP-0332,Field Radio Set #44,Equipment,Inactive,Eastern Command HQ,Medium,20.11775,73.742015,75.94,2026-01-05 20:47:00
+EQP-0333,Tactical Tent System #56,Equipment,Inactive,Southern Command HQ,High,16.763418,77.14124,53.83,2026-03-14 07:44:00
+EQP-0334,Mine Detector #74,Equipment,Active,Training Command,Medium,28.424875,90.681806,31.3,2025-12-10 01:38:00
+VEH-0474,HAL Dhruv Chopper #87,Vehicle,Active,Northern Command HQ,Medium,15.471272,90.788441,67.44,2025-05-21 08:29:00
+WPN-0345,ZU-23 AA System #41,Weapon,Active,Southern Command HQ,Low,27.516204,74.800145,63.08,2026-01-08 22:38:00
+EQP-0335,Surveillance Drone #54,Equipment,Active,South Western Command,High,19.836948,95.001372,6.19,2025-06-24 10:22:00
+EQP-0336,Night Vision Goggles #60,Equipment,Maintenance,Forward Base Alpha,Low,23.273769,73.345382,42.06,2025-07-26 01:42:00
+EQP-0337,Field Radio Set #81,Equipment,Active,South Western Command,Low,15.481229,96.568755,40.07,2025-05-30 10:28:00
+WPN-0346,AK-203 Rifle #20,Weapon,Active,Central Command HQ,High,18.939033,80.798628,99.6,2025-01-12 09:35:00
+EQP-0338,JTAC Laser Designator #49,Equipment,Inactive,Central Command HQ,Medium,25.070922,92.715543,14.21,2025-04-22 06:07:00
+WPN-0347,Dragunov SVD Sniper #21,Weapon,Maintenance,Training Command,High,20.304388,89.911506,44.73,2025-11-03 08:20:00
+EQP-0339,CBRN Detection Kit #14,Equipment,Maintenance,South Western Command,High,23.355049,79.676941,86.61,2025-09-11 14:18:00
+EQP-0340,Field Hospital Unit #21,Equipment,Inactive,Central Command HQ,Medium,17.421787,83.680973,36.74,2025-08-26 20:11:00
+WPN-0348,INSAS Rifle #50,Weapon,Active,Training Command,Medium,20.347051,86.637881,63.79,2025-03-12 19:39:00
+WPN-0349,INSAS Rifle #77,Weapon,Active,Training Command,Low,18.300487,75.623311,59.08,2025-08-30 21:05:00
+EQP-0341,Satellite Comm Unit #96,Equipment,Active,Training Command,High,22.772051,74.0014,91.75,2025-08-23 11:46:00
+EQP-0342,Night Vision Goggles #61,Equipment,Inactive,Southern Command HQ,Medium,13.683601,70.347165,7.93,2025-10-23 14:29:00
+VEH-0475,KA-226T Helicopter #31,Vehicle,Maintenance,Forward Base Alpha,High,25.893102,91.405079,84.6,2026-03-23 05:15:00
+WPN-0350,INSAS Rifle #01,Weapon,Maintenance,Training Command,High,34.392829,93.071816,11.68,2025-08-02 08:56:00
+EQP-0343,Field Radio Set #92,Equipment,Maintenance,Sector 4 Outpost,High,11.069283,82.203016,73.97,2025-05-30 12:53:00
+EQP-0344,Encrypted Laptop #06,Equipment,Active,Sector 4 Outpost,High,26.091115,80.714773,16.79,2025-03-16 08:48:00
+EQP-0345,Encrypted Laptop #15,Equipment,Maintenance,South Western Command,Medium,26.256888,72.545578,28.09,2025-09-05 06:16:00
+VEH-0476,BTR-80 APC #59,Vehicle,Inactive,Forward Base Alpha,Low,28.667534,78.259623,70.47,2025-06-19 14:44:00
+VEH-0477,Smerch MLRS #77,Vehicle,Active,Central Command HQ,Low,23.022703,69.239304,88.62,2025-10-16 11:45:00
+VEH-0478,HAL Dhruv Chopper #73,Vehicle,Active,Forward Base Alpha,High,21.056696,76.904069,75.65,2025-12-22 04:09:00
+WPN-0351,Spike ATGM #50,Weapon,Active,Southern Command HQ,Low,30.92206,85.122066,19.09,2025-01-07 08:23:00
+EQP-0346,GPS Tracker Module #67,Equipment,Active,Central Command HQ,Medium,25.952436,85.23336,52.6,2025-09-25 11:24:00
+EQP-0347,Field Hospital Unit #83,Equipment,Active,Sector 4 Outpost,Medium,14.709297,94.068308,6.35,2025-02-03 10:14:00
+VEH-0479,Kestrel IFV #20,Vehicle,Active,Western Command HQ,High,15.226613,82.715522,59.09,2025-11-23 00:53:00
+EQP-0348,Tactical Tent System #68,Equipment,Inactive,Southern Command HQ,Medium,26.441858,79.857,14.39,2025-06-18 16:04:00
+VEH-0480,BTR-80 APC #08,Vehicle,Active,Sector 4 Outpost,Low,16.372614,91.222191,22.36,2025-11-30 07:14:00
+WPN-0352,AAD Interceptor #23,Weapon,Active,Eastern Command HQ,High,17.159437,89.678648,74.67,2025-02-02 04:33:00
+VEH-0481,Arjun MBT Mk-II #30,Vehicle,Active,Forward Base Alpha,Medium,12.858486,93.62676,9.85,2026-02-09 20:04:00
+VEH-0482,BRDM-2 Scout Car #57,Vehicle,Active,Southern Command HQ,Low,23.516852,74.627327,51.29,2025-10-19 00:37:00
+WPN-0353,Pechora SAM System #15,Weapon,Maintenance,Forward Base Alpha,High,15.17517,91.464327,63.37,2025-08-22 00:16:00
+EQP-0349,Surveillance Drone #35,Equipment,Active,Central Command HQ,Medium,22.675032,83.154707,95.39,2025-06-03 08:55:00
+WPN-0354,Bofors FH-77 Gun #36,Weapon,Maintenance,Sector 4 Outpost,Medium,25.522121,71.676897,76.88,2025-04-04 15:00:00
+VEH-0483,Nishant UAV Carrier #64,Vehicle,Active,Western Command HQ,Medium,26.651429,71.195187,86.89,2025-06-25 20:43:00
+WPN-0355,Dragunov SVD Sniper #25,Weapon,Maintenance,Southern Command HQ,Low,17.872808,77.203439,77.81,2025-08-30 03:43:00
+VEH-0484,Arjun MBT Mk-II #74,Vehicle,Maintenance,South Western Command,Low,15.105698,79.79284,21.32,2025-03-22 19:42:00
+VEH-0485,Nishant UAV Carrier #84,Vehicle,Active,Training Command,High,16.965196,95.086041,49.84,2026-03-15 09:23:00
+VEH-0486,Light Strike Vehicle #94,Vehicle,Active,South Western Command,Medium,17.892405,84.553663,77.46,2025-01-03 12:03:00
+EQP-0350,Mine Detector #83,Equipment,Maintenance,Forward Base Alpha,Medium,10.967511,88.573659,24.82,2026-01-02 08:18:00
+EQP-0351,Satellite Comm Unit #42,Equipment,Active,Training Command,Medium,23.893636,89.561983,80.76,2025-11-13 16:28:00
+EQP-0352,Field Radio Set #10,Equipment,Active,South Western Command,High,22.012385,89.056023,49.64,2025-01-24 21:24:00
+WPN-0356,Pechora SAM System #91,Weapon,Active,Eastern Command HQ,High,24.566745,70.190529,10.33,2025-06-25 08:34:00
+VEH-0487,Pinaka MLRS #15,Vehicle,Active,Western Command HQ,Medium,33.95229,89.374797,83.31,2026-03-24 04:37:00
+VEH-0488,Arjun MBT Mk-II #72,Vehicle,Active,Southern Command HQ,Medium,24.245596,90.239434,29.77,2025-09-29 09:44:00
+VEH-0489,BTR-80 APC #90,Vehicle,Maintenance,South Western Command,Medium,32.222484,81.206451,89.04,2025-04-05 10:29:00
+VEH-0490,LRSAM Launcher #43,Vehicle,Active,Eastern Command HQ,Medium,24.986805,95.081416,18.33,2025-11-25 13:27:00
+VEH-0491,Nishant UAV Carrier #07,Vehicle,Maintenance,Northern Command HQ,High,19.463385,84.622866,99.59,2025-09-16 10:50:00
+WPN-0357,MRSAM Battery #74,Weapon,Active,Western Command HQ,High,12.313262,71.12609,58.04,2025-02-27 17:10:00

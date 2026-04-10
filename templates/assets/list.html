@@ -1,0 +1,201 @@
+{% extends 'base.html' %}
+{% block title %}Assets — AAMS{% endblock %}
+{% block page_title %}Asset Management{% endblock %}
+
+{% block content %}
+<!-- ── Toolbar ─────────────────────────────────────────────────────────────── -->
+<div class="section-card mb-4">
+  <div class="d-flex flex-wrap align-items-center gap-2">
+    <form method="get" class="d-flex flex-wrap gap-2 flex-grow-1" id="filterForm">
+      <input type="text" class="form-control military-input flex-grow-1" style="max-width:260px;"
+             name="search" placeholder="&#xF52A; Search ID or name…" value="{{ search }}" id="searchInput" />
+
+      <select name="status" class="form-select military-select" style="max-width:160px;" id="statusFilter">
+        <option value="">All Statuses</option>
+        <option value="Active" {% if status_filter == 'Active' %}selected{% endif %}>Active</option>
+        <option value="Maintenance" {% if status_filter == 'Maintenance' %}selected{% endif %}>Maintenance</option>
+        <option value="Inactive" {% if status_filter == 'Inactive' %}selected{% endif %}>Inactive</option>
+      </select>
+
+      <select name="type" class="form-select military-select" style="max-width:160px;" id="typeFilter">
+        <option value="">All Types</option>
+        <option value="Vehicle" {% if type_filter == 'Vehicle' %}selected{% endif %}>Vehicle</option>
+        <option value="Weapon" {% if type_filter == 'Weapon' %}selected{% endif %}>Weapon</option>
+        <option value="Equipment" {% if type_filter == 'Equipment' %}selected{% endif %}>Equipment</option>
+      </select>
+      
+      <select name="year" class="form-select military-select" style="max-width:120px;" id="yearFilter">
+        <option value="">All Years</option>
+        {% for y in years %}
+        <option value="{{ y }}" {% if year_filter == y|stringformat:"s" %}selected{% endif %}>{{ y }}</option>
+        {% endfor %}
+      </select>
+
+      <button type="submit" class="btn btn-military" id="searchBtn">
+        <i class="bi bi-search"></i>
+      </button>
+      <a href="{% url 'asset_list' %}" class="btn btn-outline-secondary border-military" id="clearBtn">
+        <i class="bi bi-x-circle"></i>
+      </a>
+    </form>
+  </div>
+</div>
+
+<!-- ── Evaluation Context Banner ────────────────────────────────────────── -->
+{% if status_filter or type_filter or year_filter or search %}
+<div class="alert alert-info border-military mb-4 d-flex align-items-center" style="background: rgba(56, 139, 253, 0.1); border: 1px solid rgba(56, 139, 253, 0.4); color: #58a6ff;">
+  <i class="bi bi-info-circle-fill me-2" style="font-size: 1.2rem;"></i>
+  <div class="flex-grow-1">
+    <strong>Evaluation Context:</strong>&nbsp;Active Filters:
+    {% if search %}<span class="badge rounded-pill bg-primary-soft ms-1">Search: "{{ search }}"</span>{% endif %}
+    {% if status_filter %}<span class="badge rounded-pill bg-success-soft ms-1">Status: {{ status_filter }}</span>{% endif %}
+    {% if type_filter %}<span class="badge rounded-pill bg-warning-soft ms-1">Type: {{ type_filter }}</span>{% endif %}
+    {% if year_filter %}<span class="badge rounded-pill bg-info-soft ms-1">Year: {{ year_filter }}</span>{% endif %}
+  </div>
+  <a href="{% url 'asset_list' %}" class="btn btn-sm btn-outline-danger ms-3">
+    <i class="bi bi-x-circle me-1"></i>Clear All
+  </a>
+</div>
+{% endif %}
+
+<!-- ── Summary & Analytics Toggle ────────────────────────────────────────── -->
+<div class="d-flex align-items-center justify-content-between mb-3 px-1">
+  <span class="text-muted small">
+    Showing <strong class="text-light">{{ assets|length }}</strong>
+    of <strong class="text-light">{{ total }}</strong> records
+    (Page {{ page }} / {{ total_pages }})
+  </span>
+  <button class="btn btn-sm btn-military" type="button" data-bs-toggle="collapse" data-bs-target="#analyticsCollapse" aria-expanded="false">
+    <i class="bi bi-bar-chart-line me-1"></i>Toggle Visual Evaluation
+  </button>
+</div>
+
+<!-- ── Collapsible Analytics ────────────────────────────────────────────── -->
+<div class="collapse mb-4" id="analyticsCollapse">
+  <div class="section-card">
+    <div class="row g-3">
+      {% if charts.chart_type %}
+      <div class="col-12 col-md-4">
+        <div class="chart-card-mini">
+          <div class="chart-title-sm">Assets by Type</div>
+          <img src="{{ charts.chart_type }}" class="img-fluid rounded" alt="Type Chart" />
+        </div>
+      </div>
+      {% endif %}
+      {% if charts.chart_status %}
+      <div class="col-12 col-md-4">
+        <div class="chart-card-mini">
+          <div class="chart-title-sm">Status Distribution</div>
+          <img src="{{ charts.chart_status }}" class="img-fluid rounded" alt="Status Chart" />
+        </div>
+      </div>
+      {% endif %}
+      {% if charts.chart_monthly %}
+      <div class="col-12 col-md-4">
+        <div class="chart-card-mini">
+          <div class="chart-title-sm">Monthly Performance</div>
+          <img src="{{ charts.chart_monthly }}" class="img-fluid rounded" alt="Monthly Chart" />
+        </div>
+      </div>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+<!-- ── Table ──────────────────────────────────────────────────────────────── -->
+<div class="section-card mb-4">
+  <div class="table-responsive">
+    <table class="table military-table align-middle mb-0" id="assetTable">
+      <thead>
+        <tr>
+          <th>Asset ID</th>
+          <th>Name</th>
+          <th>Type</th>
+          <th>Status</th>
+          <th>Base Location</th>
+          <th>Priority</th>
+          <th>Latitude</th>
+          <th>Longitude</th>
+          <th>Fuel %</th>
+          <th>Last Updated</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for asset in assets %}
+        <tr class="asset-row">
+          <td><code class="asset-id-code">{{ asset.asset_id }}</code></td>
+          <td class="fw-semibold">{{ asset.name }}</td>
+          <td><span class="type-badge type-{{ asset.type|lower }}">{{ asset.type }}</span></td>
+          <td><span class="status-pill status-{{ asset.status|lower }}">{{ asset.status }}</span></td>
+          <td class="text-muted small">{{ asset.base_location|default:"Unknown" }}</td>
+          <td>
+            {% if asset.maintenance_priority == 'High' %}<span class="badge bg-danger">High</span>
+            {% elif asset.maintenance_priority == 'Medium' %}<span class="badge bg-warning text-dark">Medium</span>
+            {% else %}<span class="badge bg-secondary">Low</span>{% endif %}
+          </td>
+          <td class="text-muted small">{{ asset.latitude|floatformat:4 }}</td>
+          <td class="text-muted small">{{ asset.longitude|floatformat:4 }}</td>
+          <td>
+            <div class="fuel-bar-wrap">
+              <div class="fuel-bar {% if asset.fuel_level < 25 %}fuel-low{% elif asset.fuel_level < 50 %}fuel-mid{% else %}fuel-ok{% endif %}"
+                   style="width:{{ asset.fuel_level }}%"></div>
+            </div>
+            <small class="{% if asset.fuel_level < 25 %}text-danger{% else %}text-muted{% endif %}">
+              {{ asset.fuel_level|floatformat:1 }}%
+            </small>
+          </td>
+          <td class="text-muted small">{{ asset.last_updated }}</td>
+        </tr>
+        {% empty %}
+        <tr>
+          <td colspan="11" class="text-center py-5">
+            <p class="text-muted mt-2">No assets found for the selected criteria.</p>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ── Pagination ─────────────────────────────────────────────────────────── -->
+{% if total_pages > 1 %}
+<nav>
+  <ul class="pagination military-pagination justify-content-center">
+    {% if page > 1 %}
+    <li class="page-item">
+      <a class="page-link" href="?page={{ page|add:"-1" }}&search={{ search }}&status={{ status_filter }}&type={{ type_filter }}&year={{ year_filter }}">
+        <i class="bi bi-chevron-left"></i>
+      </a>
+    </li>
+    {% endif %}
+    {% for p in page_range %}
+    <li class="page-item {% if p == page %}active{% endif %}">
+      <a class="page-link" href="?page={{ p }}&search={{ search }}&status={{ status_filter }}&type={{ type_filter }}&year={{ year_filter }}">{{ p }}</a>
+    </li>
+    {% endfor %}
+    {% if page < total_pages %}
+    <li class="page-item">
+      <a class="page-link" href="?page={{ page|add:"1" }}&search={{ search }}&status={{ status_filter }}&type={{ type_filter }}&year={{ year_filter }}">
+        <i class="bi bi-chevron-right"></i>
+      </a>
+    </li>
+    {% endif %}
+  </ul>
+</nav>
+{% endif %}
+
+{% endblock %}
+
+{% block extra_js %}
+<script>
+  // Auto-submit filters on change
+  ['statusFilter', 'typeFilter', 'yearFilter'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) {
+      el.addEventListener('change', () =>
+        document.getElementById('filterForm').submit());
+    }
+  });
+</script>
+{% endblock %}

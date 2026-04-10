@@ -1,0 +1,87 @@
+{% extends 'base.html' %}
+{% block title %}Login — AAMS{% endblock %}
+
+{% block auth_content %}
+<div class="auth-bg">
+  <div class="auth-particles"></div>
+  <div class="auth-card-wrapper">
+
+    <div class="auth-emblem">
+      <i class="bi bi-shield-fill-check"></i>
+    </div>
+
+    <div class="auth-card">
+      <div class="auth-card-header">
+        <h1 class="auth-title">ARMY ASSET MONITORING</h1>
+        <p class="auth-subtitle">Secure Operator Login</p>
+        <div class="auth-divider"></div>
+      </div>
+
+      <form method="post" action="{% url 'login' %}" id="loginForm" novalidate>
+        {% csrf_token %}
+        <div class="mb-4">
+          <label for="email" class="form-label field-label">
+            <i class="bi bi-envelope-fill me-2"></i>Email Address
+          </label>
+          <input type="email" class="form-control military-input" id="email"
+                 name="email" placeholder="operator@army.mil"
+                 required autocomplete="email" />
+        </div>
+
+        <div class="mb-4">
+          <label for="password" class="form-label field-label">
+            <i class="bi bi-lock-fill me-2"></i>Password
+          </label>
+          <div class="input-group">
+            <input type="password" class="form-control military-input" id="password"
+                   name="password" placeholder="••••••••" required autocomplete="current-password" />
+            <button class="btn btn-outline-secondary border-military" type="button" id="togglePwd">
+              <i class="bi bi-eye" id="eyeIcon"></i>
+            </button>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-military w-100 mt-2" id="loginBtn">
+          <i class="bi bi-box-arrow-in-right me-2"></i>ACCESS SYSTEM
+        </button>
+      </form>
+
+      <div class="auth-footer">
+        <span class="auth-link-text">New operator?</span>
+        <a href="{% url 'register' %}" class="auth-link">Request Access</a>
+      </div>
+    </div>
+
+    <div class="auth-info-bar">
+      <span><i class="bi bi-shield-lock me-1"></i> ENCRYPTED CONNECTION</span>
+      <span><i class="bi bi-clock me-1"></i> <span id="authClock"></span></span>
+      <span><i class="bi bi-geo-alt me-1"></i> SECURED ZONE</span>
+    </div>
+  </div>
+</div>
+
+{% endblock %}
+
+{% block extra_js %}
+<script>
+  // Password toggle
+  document.getElementById('togglePwd').addEventListener('click', function () {
+    const pwd = document.getElementById('password');
+    const icon = document.getElementById('eyeIcon');
+    if (pwd.type === 'password') {
+      pwd.type = 'text';
+      icon.className = 'bi bi-eye-slash';
+    } else {
+      pwd.type = 'password';
+      icon.className = 'bi bi-eye';
+    }
+  });
+
+  // Clock
+  function tick() {
+    const el = document.getElementById('authClock');
+    if (el) el.textContent = new Date().toUTCString().slice(17, 25) + ' UTC';
+  }
+  tick(); setInterval(tick, 1000);
+</script>
+{% endblock %}

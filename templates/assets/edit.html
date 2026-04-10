@@ -1,0 +1,150 @@
+{% extends 'base.html' %}
+{% block title %}Edit Asset — AAMS{% endblock %}
+{% block page_title %}Edit Asset{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-12 col-lg-8 col-xl-7">
+    <div class="section-card">
+      <div class="section-header mb-4">
+        <i class="bi bi-pencil-square me-2 text-warning"></i>
+        Editing: <span class="text-warning">{{ asset.asset_id }}</span>
+      </div>
+
+      <form method="post" action="{% url 'asset_edit' asset.asset_id %}" id="editAssetForm" novalidate>
+        {% csrf_token %}
+        <div class="row g-3">
+
+          <!-- Asset ID (read-only) -->
+          <div class="col-12 col-sm-6">
+            <label class="form-label field-label">
+              <i class="bi bi-hash me-1"></i>Asset ID
+            </label>
+            <input type="text" class="form-control military-input" value="{{ asset.asset_id }}"
+                   disabled readonly />
+            <input type="hidden" name="asset_id" value="{{ asset.asset_id }}" />
+          </div>
+
+          <!-- Name -->
+          <div class="col-12 col-sm-6">
+            <label for="name" class="form-label field-label">
+              <i class="bi bi-tag-fill me-1"></i>Asset Name <span class="text-danger">*</span>
+            </label>
+            <input type="text" class="form-control military-input" id="name"
+                   name="name" value="{{ asset.name }}" required />
+          </div>
+
+          <!-- Type -->
+          <div class="col-12 col-sm-6">
+            <label for="type" class="form-label field-label">
+              <i class="bi bi-diagram-3-fill me-1"></i>Asset Type <span class="text-danger">*</span>
+            </label>
+            <select class="form-select military-select" id="type" name="type" required>
+              <option value="Vehicle"   {% if asset.type == 'Vehicle'   %}selected{% endif %}>Vehicle</option>
+              <option value="Weapon"    {% if asset.type == 'Weapon'    %}selected{% endif %}>Weapon</option>
+              <option value="Equipment" {% if asset.type == 'Equipment' %}selected{% endif %}>Equipment</option>
+            </select>
+          </div>
+
+          <!-- Status -->
+          <div class="col-12 col-sm-6">
+            <label for="status" class="form-label field-label">
+              <i class="bi bi-activity me-1"></i>Status <span class="text-danger">*</span>
+            </label>
+            <select class="form-select military-select" id="status" name="status" required>
+              <option value="Active"      {% if asset.status == 'Active'      %}selected{% endif %}>Active</option>
+              <option value="Maintenance" {% if asset.status == 'Maintenance' %}selected{% endif %}>Maintenance</option>
+              <option value="Inactive"    {% if asset.status == 'Inactive'    %}selected{% endif %}>Inactive</option>
+            </select>
+          </div>
+
+          <!-- Base Location -->
+          <div class="col-12 col-sm-6">
+            <label for="base_location" class="form-label field-label">
+              <i class="bi bi-building me-1"></i>Base Location <span class="text-danger">*</span>
+            </label>
+            <input type="text" class="form-control military-input" id="base_location"
+                   name="base_location" value="{{ asset.base_location|default:'' }}" required />
+          </div>
+
+          <!-- Maintenance Priority -->
+          <div class="col-12 col-sm-6">
+            <label for="maintenance_priority" class="form-label field-label">
+              <i class="bi bi-exclamation-square me-1"></i>Maintenance Priority <span class="text-danger">*</span>
+            </label>
+            <select class="form-select military-select" id="maintenance_priority" name="maintenance_priority" required>
+              <option value="Low" {% if asset.maintenance_priority == 'Low' %}selected{% endif %}>Low</option>
+              <option value="Medium" {% if asset.maintenance_priority == 'Medium' %}selected{% endif %}>Medium</option>
+              <option value="High" {% if asset.maintenance_priority == 'High' %}selected{% endif %}>High</option>
+            </select>
+          </div>
+
+          <!-- Latitude -->
+          <div class="col-12 col-sm-4">
+            <label for="latitude" class="form-label field-label">
+              <i class="bi bi-geo-fill me-1"></i>Latitude
+            </label>
+            <input type="number" step="0.000001" class="form-control military-input"
+                   id="latitude" name="latitude" value="{{ asset.latitude }}" />
+          </div>
+
+          <!-- Longitude -->
+          <div class="col-12 col-sm-4">
+            <label for="longitude" class="form-label field-label">
+              <i class="bi bi-geo-fill me-1"></i>Longitude
+            </label>
+            <input type="number" step="0.000001" class="form-control military-input"
+                   id="longitude" name="longitude" value="{{ asset.longitude }}" />
+          </div>
+
+          <!-- Fuel -->
+          <div class="col-12 col-sm-4">
+            <label for="fuel_level" class="form-label field-label">
+              <i class="bi bi-fuel-pump-fill me-1"></i>Fuel Level (%)
+            </label>
+            <input type="number" step="0.1" min="0" max="100"
+                   class="form-control military-input" id="fuel_level"
+                   name="fuel_level" value="{{ asset.fuel_level }}" required />
+          </div>
+
+          <!-- Fuel bar -->
+          <div class="col-12">
+            <label class="form-label field-label">Fuel Preview</label>
+            <div class="fuel-bar-wrap-lg">
+              <div class="fuel-bar fuel-ok" id="fuelPreviewBar"
+                   style="width:{{ asset.fuel_level }}%"></div>
+            </div>
+            <small class="text-muted" id="fuelPreviewLabel">{{ asset.fuel_level }}%</small>
+          </div>
+
+          <!-- Buttons -->
+          <div class="col-12 d-flex gap-3 mt-2">
+            <button type="submit" class="btn btn-warning-military flex-grow-1" id="submitEditBtn">
+              <i class="bi bi-save me-2"></i>Save Changes
+            </button>
+            <a href="{% url 'asset_list' %}" class="btn btn-outline-secondary border-military flex-grow-1">
+              <i class="bi bi-arrow-left me-2"></i>Cancel
+            </a>
+          </div>
+
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+  const fuelInput = document.getElementById('fuel_level');
+  const fuelBar = document.getElementById('fuelPreviewBar');
+  const fuelLabel = document.getElementById('fuelPreviewLabel');
+  function updateFuelBar() {
+    const v = parseFloat(fuelInput.value) || 0;
+    fuelBar.style.width = v + '%';
+    fuelLabel.textContent = v.toFixed(1) + '%';
+    fuelBar.className = 'fuel-bar ' + (v < 25 ? 'fuel-low' : v < 50 ? 'fuel-mid' : 'fuel-ok');
+  }
+  fuelInput.addEventListener('input', updateFuelBar);
+</script>
+{% endblock %}

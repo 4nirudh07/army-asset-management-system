@@ -1,0 +1,329 @@
+{% extends 'base.html' %}
+{% block title %}Dashboard — AAMS{% endblock %}
+{% block page_title %}Command Dashboard{% endblock %}
+
+{% block content %}
+<!-- ── Toolbar ─────────────────────────────────────────────────────────────── -->
+<div class="section-card mb-4">
+  <div class="d-flex flex-wrap align-items-center gap-2">
+    <form method="get" class="d-flex flex-wrap gap-2 flex-grow-1" id="filterForm">
+      <input type="text" class="form-control military-input flex-grow-1" style="max-width:260px;"
+             name="search" placeholder="&#xF52A; Search ID or name…" value="{{ search }}" id="searchInput" />
+
+      <select name="status" class="form-select military-select" style="max-width:160px;" id="statusFilter">
+        <option value="">All Statuses</option>
+        <option value="Active" {% if status_filter == 'Active' %}selected{% endif %}>Active</option>
+        <option value="Maintenance" {% if status_filter == 'Maintenance' %}selected{% endif %}>Maintenance</option>
+        <option value="Inactive" {% if status_filter == 'Inactive' %}selected{% endif %}>Inactive</option>
+      </select>
+
+      <select name="type" class="form-select military-select" style="max-width:160px;" id="typeFilter">
+        <option value="">All Types</option>
+        <option value="Vehicle" {% if type_filter == 'Vehicle' %}selected{% endif %}>Vehicle</option>
+        <option value="Weapon" {% if type_filter == 'Weapon' %}selected{% endif %}>Weapon</option>
+        <option value="Equipment" {% if type_filter == 'Equipment' %}selected{% endif %}>Equipment</option>
+      </select>
+      
+      <select name="year" class="form-select military-select" style="max-width:120px;" id="yearFilter">
+        <option value="">All Years</option>
+        {% for y in years %}
+        <option value="{{ y }}" {% if year_filter == y|stringformat:"s" %}selected{% endif %}>{{ y }}</option>
+        {% endfor %}
+      </select>
+
+      <button type="submit" class="btn btn-military" id="searchBtn">
+        <i class="bi bi-search"></i>
+      </button>
+      <a href="{% url 'dashboard' %}" class="btn btn-outline-secondary border-military" id="clearBtn">
+        <i class="bi bi-x-circle"></i>
+      </a>
+    </form>
+  </div>
+</div>
+
+<!-- ── Evaluation Context Banner ────────────────────────────────────────── -->
+{% if status_filter or type_filter or year_filter or search %}
+<div class="alert alert-info border-military mb-4 d-flex align-items-center" style="background: rgba(56, 139, 253, 0.1); border: 1px solid rgba(56, 139, 253, 0.4); color: #58a6ff;">
+  <i class="bi bi-info-circle-fill me-2" style="font-size: 1.2rem;"></i>
+  <div class="flex-grow-1">
+    <strong>Evaluation Context:</strong>&nbsp;Active Filters:
+    {% if search %}<span class="badge rounded-pill bg-primary-soft ms-1">Search: "{{ search }}"</span>{% endif %}
+    {% if status_filter %}<span class="badge rounded-pill bg-success-soft ms-1">Status: {{ status_filter }}</span>{% endif %}
+    {% if type_filter %}<span class="badge rounded-pill bg-warning-soft ms-1">Type: {{ type_filter }}</span>{% endif %}
+    {% if year_filter %}<span class="badge rounded-pill bg-info-soft ms-1">Year: {{ year_filter }}</span>{% endif %}
+  </div>
+  <a href="{% url 'dashboard' %}" class="btn btn-sm btn-outline-danger ms-3">
+    <i class="bi bi-x-circle me-1"></i>Clear All
+  </a>
+</div>
+{% endif %}
+
+<!-- ── KPI Cards ─────────────────────────────────────────────────────────── -->
+<div class="row g-3 mb-4">
+  <div class="col-6 col-xl-3">
+    <div class="kpi-card kpi-blue">
+      <div class="kpi-icon"><i class="bi bi-boxes"></i></div>
+      <div class="kpi-body">
+        <div class="kpi-value">{{ analytics.total|default:"0" }}</div>
+        <div class="kpi-label">Total Assets</div>
+      </div>
+    </div>
+  </div>
+  <div class="col-6 col-xl-3">
+    <div class="kpi-card kpi-green">
+      <div class="kpi-icon"><i class="bi bi-check-circle-fill"></i></div>
+      <div class="kpi-body">
+        <div class="kpi-value">{{ analytics.active|default:"0" }}</div>
+        <div class="kpi-label">Active Assets</div>
+      </div>
+    </div>
+  </div>
+  <div class="col-6 col-xl-3">
+    <div class="kpi-card kpi-orange">
+      <div class="kpi-icon"><i class="bi bi-tools"></i></div>
+      <div class="kpi-body">
+        <div class="kpi-value">{{ analytics.maintenance|default:"0" }}</div>
+        <div class="kpi-label">In Maintenance</div>
+      </div>
+    </div>
+  </div>
+  <div class="col-6 col-xl-3">
+    <div class="kpi-card kpi-red">
+      <div class="kpi-icon"><i class="bi bi-x-circle-fill"></i></div>
+      <div class="kpi-body">
+        <div class="kpi-value">{{ analytics.inactive|default:"0" }}</div>
+        <div class="kpi-label">Inactive Assets</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Second row KPIs ────────────────────────────────────────────────────── -->
+<div class="row g-3 mb-4">
+  <div class="col-6 col-xl-3">
+    <div class="kpi-card kpi-purple">
+      <div class="kpi-icon"><i class="bi bi-fuel-pump-fill"></i></div>
+      <div class="kpi-body">
+        <div class="kpi-value">{{ analytics.avg_fuel|default:"0" }}%</div>
+        <div class="kpi-label">Avg Fuel Level</div>
+        <div style="font-size: 8px; color: #8b949e; margin-top: 2px;">Min: {{ analytics.min_fuel }}% | Max: {{ analytics.max_fuel }}%</div>
+      </div>
+    </div>
+  </div>
+  <div class="col-6 col-xl-3">
+    <div class="kpi-card kpi-red">
+      <div class="kpi-icon"><i class="bi bi-exclamation-triangle-fill"></i></div>
+      <div class="kpi-body">
+        <div class="kpi-value">{{ analytics.low_fuel_count|default:"0" }}</div>
+        <div class="kpi-label">Low Fuel Alerts</div>
+      </div>
+    </div>
+  </div>
+  <div class="col-6 col-xl-3">
+    <div class="kpi-card kpi-blue">
+      <div class="kpi-icon"><i class="bi bi-wrench-adjustable"></i></div>
+      <div class="kpi-body">
+        <div class="kpi-value">{{ analytics.maintenance_frequency|default:"0" }}</div>
+        <div class="kpi-label">Maintenance Freq.</div>
+      </div>
+    </div>
+  </div>
+  <div class="col-6 col-xl-3">
+    <div class="kpi-card kpi-green">
+      <div class="kpi-icon"><i class="bi bi-broadcast"></i></div>
+      <div class="kpi-body">
+        <div class="kpi-value">LIVE</div>
+        <div class="kpi-label">System Status</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── Alerts Panel ───────────────────────────────────────────────────────── -->
+{% if alerts %}
+<div class="section-card mb-4">
+  <div class="section-header">
+    <i class="bi bi-bell-fill text-danger me-2"></i>
+    <span>Active Alerts</span>
+    <span class="badge bg-danger ms-2">{{ alerts|length }}</span>
+    <a href="{% url 'simulate' %}" class="btn btn-sm btn-military ms-auto">
+      <i class="bi bi-broadcast me-1"></i>Run Simulation
+    </a>
+  </div>
+  <div class="alerts-list">
+    {% for alert in alerts %}
+    <div class="alert-item alert-item-{{ alert.severity }}">
+      <div class="alert-icon">
+        {% if alert.type == 'LOW_FUEL' %}<i class="bi bi-fuel-pump-fill"></i>
+        {% elif alert.type == 'INACTIVE' %}<i class="bi bi-pause-circle-fill"></i>
+        {% else %}<i class="bi bi-geo-alt-fill"></i>{% endif %}
+      </div>
+      <div class="alert-body">
+        <span class="alert-badge badge-{{ alert.severity }}">{{ alert.type }}</span>
+        <span class="alert-msg">{{ alert.message }}</span>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+{% else %}
+<div class="section-card mb-4">
+  <div class="section-header">
+    <i class="bi bi-bell-fill text-success me-2"></i>
+    <span>Active Alerts</span>
+    <a href="{% url 'simulate' %}" class="btn btn-sm btn-military ms-auto">
+      <i class="bi bi-broadcast me-1"></i>Run Simulation
+    </a>
+  </div>
+  <div class="no-alerts">
+    <i class="bi bi-shield-check"></i>
+    <p>No active alerts — All systems nominal</p>
+  </div>
+</div>
+{% endif %}
+
+<!-- ── Charts ─────────────────────────────────────────────────────────────── -->
+<div class="section-header mb-3">
+  <i class="bi bi-bar-chart-fill me-2"></i>Analytics & Visualizations
+</div>
+<div class="row g-3 mb-4">
+  {% if charts.chart_type %}
+  <div class="col-12 col-lg-6">
+    <div class="chart-card">
+      <div class="chart-title"><i class="bi bi-bar-chart me-2"></i>Assets by Type</div>
+      <img src="{{ charts.chart_type }}" alt="Assets by Type" class="chart-img" />
+    </div>
+  </div>
+  {% endif %}
+  {% if charts.chart_status %}
+  <div class="col-12 col-lg-6">
+    <div class="chart-card">
+      <div class="chart-title"><i class="bi bi-pie-chart me-2"></i>Status Distribution</div>
+      <img src="{{ charts.chart_status }}" alt="Status Distribution" class="chart-img" />
+    </div>
+  </div>
+  {% endif %}
+  {% if charts.chart_activity %}
+  <div class="col-12 col-lg-6">
+    <div class="chart-card">
+      <div class="chart-title"><i class="bi bi-graph-up me-2"></i>Activity Over Time</div>
+      <img src="{{ charts.chart_activity }}" alt="Activity" class="chart-img" />
+    </div>
+  </div>
+  {% endif %}
+  {% if charts.chart_fuel %}
+  <div class="col-12 col-lg-6">
+    <div class="chart-card">
+      <div class="chart-title"><i class="bi bi-geo-alt me-2"></i>Fuel Level vs Location</div>
+      <img src="{{ charts.chart_fuel }}" alt="Fuel vs Location" class="chart-img" />
+    </div>
+  </div>
+  {% endif %}
+  {% if charts.chart_boxplot %}
+  <div class="col-12 col-lg-6">
+    <div class="chart-card">
+      <div class="chart-title"><i class="bi bi-box me-2"></i>Fuel Variance (Boxplot)</div>
+      <img src="{{ charts.chart_boxplot }}" alt="Fuel Boxplot" class="chart-img" />
+    </div>
+  </div>
+  {% endif %}
+  {% if charts.chart_monthly %}
+  <div class="col-12 col-lg-6">
+    <div class="chart-card">
+      <div class="chart-title"><i class="bi bi-calendar-event me-2"></i>Monthly Performance Evaluation</div>
+      <img src="{{ charts.chart_monthly }}" alt="Monthly Trends" class="chart-img" />
+    </div>
+  </div>
+  {% endif %}
+  {% if not charts %}
+  <div class="col-12">
+    <div class="section-card text-center py-5">
+      <i class="bi bi-bar-chart" style="font-size:3rem;color:#30363d;"></i>
+      <p class="text-muted mt-3">No chart data. Load a dataset first.</p>
+      <a href="/load-data/" class="btn btn-military">Load Dataset</a>
+    </div>
+  </div>
+  {% endif %}
+</div>
+
+<!-- ── Asset Type Breakdown Table ─────────────────────────────────────────── -->
+<div class="row g-3 mb-4">
+  <div class="col-12 col-lg-6">
+    <div class="section-card h-100">
+      <div class="section-header mb-3">
+        <i class="bi bi-list-ul me-2"></i>Assets by Type
+      </div>
+      <table class="table military-table mb-0">
+        <thead>
+          <tr><th>Type</th><th>Count</th><th>%</th></tr>
+        </thead>
+        <tbody>
+          {% for type, count in analytics.assets_by_type.items %}
+          <tr>
+            <td><span class="type-badge type-{{ type|lower }}">{{ type }}</span></td>
+            <td>{{ count }}</td>
+            <td>
+              {% if analytics.total %}
+              {{ count|floatformat:0 }}
+              {% endif %}
+            </td>
+          </tr>
+          {% empty %}
+          <tr><td colspan="3" class="text-center text-muted">No data</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="col-12 col-lg-6">
+    <div class="section-card h-100">
+      <div class="section-header mb-3">
+        <i class="bi bi-activity me-2"></i>Status Breakdown
+      </div>
+      <table class="table military-table mb-0">
+        <thead>
+          <tr><th>Status</th><th>Count</th><th>Bar</th></tr>
+        </thead>
+        <tbody>
+          {% for status, count in analytics.assets_by_status.items %}
+          <tr>
+            <td><span class="status-pill status-{{ status|lower }}">{{ status }}</span></td>
+            <td>{{ count }}</td>
+            <td>
+              {% if analytics.total %}
+              <div class="mini-bar">
+                <div class="mini-bar-fill status-bar-{{ status|lower }}"
+                     style="width:{% widthratio count analytics.total 100 %}%"></div>
+              </div>
+              {% endif %}
+            </td>
+          </tr>
+          {% empty %}
+          <tr><td colspan="3" class="text-center text-muted">No data</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+  // Auto-refresh dashboard every 60 seconds unless we are interacting with filters
+  setTimeout(() => {
+    if (!document.activeElement.closest('#filterForm')) {
+        location.reload();
+    }
+  }, 60000);
+
+  // Auto-submit filters on change
+  ['statusFilter', 'typeFilter', 'yearFilter'].forEach(id => {
+    const el = document.getElementById(id);
+    if (el) {
+        el.addEventListener('change', () =>
+            document.getElementById('filterForm').submit());
+    }
+  });
+</script>
+{% endblock %}
